@@ -1,0 +1,377 @@
+# Ashen-Pact — ChatGPT Candidate Set (40 Cards)
+
+**Submission:** ChatGPT  
+**Set:** AP-CG-001 to AP-CG-040  
+**Status:** First design proposal; all numerical values and effects are initial playtest values, not final balance.  
+**Distribution:** 18 Monsters · 8 Spells · 7 Traps · 7 Support  
+**Design note:** Archetypes are mandatory identity tags. Several cards intentionally support more than one archetype. All AP costs are paid from the controller's AP pool. Unless stated otherwise, a card's effect is once per turn.
+
+---
+
+## Monsters (18)
+
+### AP-CG-001 — Sunscar Pharaoh
+- **Type:** Monster
+- **Archetype:** Ancient Egyptian, Royal Undead
+- **Rarity:** Legendary
+- **ATK / DEF:** 32 / 38
+- **Summon:** Normal or Special; **AP cost:** 18
+- **Effect:** Once per turn, pay 6 AP: choose one other Ancient Egyptian Monster you control. It gains 8 ATK until the End Phase. If Sunscar Pharaoh is sent from the field to the Graveyard, you may return one Ancient Egyptian Spell from your Graveyard to your hand.
+- **Lore:** A ruler whose crown still commands the dead beneath the desert.
+
+### AP-CG-002 — Asterion, Labyrinth Warden
+- **Type:** Monster
+- **Archetype:** Greek Mythology, Beast, Labyrinth
+- **Rarity:** Epic
+- **ATK / DEF:** 35 / 42
+- **Summon:** Normal or Special; **AP cost:** 20
+- **Effect:** While in Defense Position, the first time each turn an opponent's Monster attacks another Monster you control, you may redirect that attack to Asterion. If Asterion survives that battle, gain 4 AP.
+- **Lore:** The maze does not imprison him; it protects the world from him.
+
+### AP-CG-003 — Cinderwing Hatchling
+- **Type:** Monster
+- **Archetype:** Dragon, Emberkin
+- **Rarity:** Common
+- **ATK / DEF:** 18 / 14
+- **Summon:** Normal or Special; **AP cost:** 8
+- **Effect:** If you control another Dragon, Cinderwing Hatchling gains 5 ATK. When destroyed by battle, deal 4 damage to the opponent.
+- **Lore:** Small enough to hide in a helmet, hot enough to melt its owner’s sword.
+
+### AP-CG-004 — Valkyrie of the Last Dawn
+- **Type:** Monster
+- **Archetype:** Norse Mythology, Valkyrie, Celestial
+- **Rarity:** Epic
+- **ATK / DEF:** 29 / 30
+- **Summon:** Normal or Special; **AP cost:** 17
+- **Effect:** When Special Summoned, you may pay 5 AP to give another face-up Monster you control 6 DEF until the End Phase. If this card destroys a Monster by battle, gain 3 AP.
+- **Lore:** She chooses the fallen who still have one promise left to keep.
+
+### AP-CG-005 — The Hollow Bell-Ringer
+- **Type:** Monster
+- **Archetype:** Gothic, Undead, Cursed Relics
+- **Rarity:** Rare
+- **ATK / DEF:** 22 / 28
+- **Summon:** Normal or Special; **AP cost:** 12
+- **Effect:** Once per turn, pay 4 AP: one opposing face-up Monster loses 5 ATK until the End Phase. If that Monster is destroyed this turn, its controller loses 3 additional HP.
+- **Lore:** Each toll removes a memory from the living.
+
+### AP-CG-006 — Jade-Tusk Colossus
+- **Type:** Monster
+- **Archetype:** Ancient Beasts, Earth, Guardian
+- **Rarity:** Rare
+- **ATK / DEF:** 27 / 40
+- **Summon:** Normal or Special; **AP cost:** 17
+- **Effect:** While this card is in Defense Position, your other Monsters cannot be chosen as targets by opponent's card effects that specifically target a Monster. This protection does not stop attacks.
+- **Lore:** A walking shrine carved by a civilization swallowed by vines.
+
+### AP-CG-007 — Nyxveil Seer
+- **Type:** Monster
+- **Archetype:** Greek Mythology, Shadow, Oracle
+- **Rarity:** Rare
+- **ATK / DEF:** 20 / 24
+- **Summon:** Normal or Special; **AP cost:** 11
+- **Effect:** Once per turn, pay 5 AP: look at the top 2 cards of your Deck. Return them in either order. You cannot reveal or move them to your hand with this effect.
+- **Lore:** She sees two possible futures and quietly hides the worse one.
+
+### AP-CG-008 — Ironroot Duelist
+- **Type:** Monster
+- **Archetype:** Verdant Order, Warrior, Nature
+- **Rarity:** Common
+- **ATK / DEF:** 24 / 21
+- **Summon:** Normal or Special; **AP cost:** 11
+- **Effect:** If this card attacks a Monster with higher ATK, you may pay 4 AP before damage calculation; this card gains 5 ATK for that battle only.
+- **Lore:** A patient swordsman whose blade grows from the oldest tree.
+
+### AP-CG-009 — Moth of the Unwritten Name
+- **Type:** Monster
+- **Archetype:** Fae, Spirit, Dream
+- **Rarity:** Rare
+- **ATK / DEF:** 16 / 26
+- **Summon:** Normal or Special; **AP cost:** 10
+- **Effect:** When flipped face-up, choose one opposing face-up Monster. It cannot change battle position until the end of its controller's next turn.
+- **Lore:** Those who see its wings forget what they came to say.
+
+### AP-CG-010 — Obsidian Gear-Sentinel
+- **Type:** Monster
+- **Archetype:** Alchemy, Construct, Relic-Tech
+- **Rarity:** Rare
+- **ATK / DEF:** 26 / 33
+- **Summon:** Normal or Special; **AP cost:** 16
+- **Effect:** Once per turn, you may pay 3 AP to prevent this card from being destroyed by a Spell effect. This does not prevent battle destruction.
+- **Lore:** An ancient machine that still follows the final order of a vanished alchemist.
+
+### AP-CG-011 — Saint of the Quiet Flame
+- **Type:** Monster
+- **Archetype:** Sacred Order, Healer, Human
+- **Rarity:** Epic
+- **ATK / DEF:** 19 / 32
+- **Summon:** Normal or Special; **AP cost:** 15
+- **Effect:** Once per turn, pay 6 AP: restore 7 HP to yourself. You cannot activate this effect if your HP is already 100.
+- **Lore:** Her flame burns only pain, never flesh.
+
+### AP-CG-012 — Riftjaw Basilisk
+- **Type:** Monster
+- **Archetype:** Reptilian, Void, Ancient Beasts
+- **Rarity:** Epic
+- **ATK / DEF:** 34 / 25
+- **Summon:** Normal or Special; **AP cost:** 19
+- **Effect:** When this card is flipped face-up, choose one opposing face-up Monster; it loses 7 ATK until the End Phase. This effect does not activate if it is revealed by being attacked.
+- **Lore:** Its gaze opens a crack where certainty used to be.
+
+### AP-CG-013 — Khepri's Dawn Scarab
+- **Type:** Monster
+- **Archetype:** Ancient Egyptian, Sacred Insects
+- **Rarity:** Common
+- **ATK / DEF:** 15 / 20
+- **Summon:** Normal or Special; **AP cost:** 8
+- **Effect:** When summoned, if you control another Ancient Egyptian card, gain 4 AP. This effect can be used only once per turn.
+- **Lore:** It carries a new sunrise on a shell of gold.
+
+### AP-CG-014 — Frostbound Jarl
+- **Type:** Monster
+- **Archetype:** Norse, Ice, Warrior
+- **Rarity:** Rare
+- **ATK / DEF:** 28 / 31
+- **Summon:** Normal or Special; **AP cost:** 16
+- **Effect:** Once per turn, pay 5 AP: one opposing Monster loses 4 ATK and 4 DEF until the End Phase.
+- **Lore:** His oath is older than the glacier that entombed his kingdom.
+
+### AP-CG-015 — The Candlewick Imp
+- **Type:** Monster
+- **Archetype:** Demon, Mischief, Cursed Relics
+- **Rarity:** Common
+- **ATK / DEF:** 13 / 17
+- **Summon:** Normal or Special; **AP cost:** 7
+- **Effect:** When this card is destroyed by battle, you may draw 1 card, then discard 1 card. If you do, lose 2 HP.
+- **Lore:** It steals a little luck from everyone who tries to stamp it out.
+
+### AP-CG-016 — Thalassa, Tidebound Oracle
+- **Type:** Monster
+- **Archetype:** Greek Mythology, Sea, Oracle
+- **Rarity:** Epic
+- **ATK / DEF:** 25 / 34
+- **Summon:** Normal or Special; **AP cost:** 17
+- **Effect:** Once per turn, pay 5 AP: switch one opposing face-up Monster's battle position. This effect cannot change a Monster that changed position this turn.
+- **Lore:** The sea answers her questions with storms.
+
+### AP-CG-017 — Grave-Market Broker
+- **Type:** Monster
+- **Archetype:** Undead, Merchant, Graveyard
+- **Rarity:** Rare
+- **ATK / DEF:** 21 / 23
+- **Summon:** Normal or Special; **AP cost:** 12
+- **Effect:** Once per turn, pay 4 AP: choose one Monster in your Graveyard with an AP summon cost of 10 or less; place it on the bottom of your Deck.
+- **Lore:** Nothing is truly lost if someone is willing to name a price.
+
+### AP-CG-018 — Starforged Chimera
+- **Type:** Monster
+- **Archetype:** Celestial Beasts, Greek Mythology, Fusion
+- **Rarity:** Legendary
+- **ATK / DEF:** 39 / 36
+- **Summon:** Fusion Summon using 2 different Beast Monsters you control; **AP cost:** 24
+- **Effect:** Once per turn, pay 8 AP: choose one opposing face-up Monster. It loses 6 ATK until the End Phase. If this card was Fusion Summoned, it may make one additional attack this turn by paying 10 AP.
+- **Lore:** Three ancient instincts share one body beneath a sky of falling stars.
+
+---
+
+## Spells (8)
+
+### AP-CG-019 — Weigh the Heart
+- **Type:** Spell — Normal
+- **Archetype:** Ancient Egyptian, Judgment
+- **Rarity:** Rare
+- **AP cost:** 9
+- **Effect:** Choose one face-up Monster on the field. Its controller must pay 5 AP. If they cannot, that Monster loses 8 ATK until the End Phase.
+- **Flavor:** Every soul has a cost; not every soul can pay.
+
+### AP-CG-020 — Labyrinth of Borrowed Steps
+- **Type:** Spell — Continuous
+- **Archetype:** Greek Mythology, Labyrinth, Illusion
+- **Rarity:** Epic
+- **AP cost:** 13
+- **Effect:** Once per turn, when an opponent's Monster changes battle position, you may pay 3 AP; that Monster cannot attack during its controller's next Battle Phase. Send this card to the Graveyard if you cannot pay an upkeep cost of 2 AP during your Upkeep Phase.
+- **Flavor:** Every exit leads to the room you just left.
+
+### AP-CG-021 — Dragonwake Surge
+- **Type:** Spell — Normal
+- **Archetype:** Dragon, Emberkin
+- **Rarity:** Common
+- **AP cost:** 7
+- **Effect:** One face-up Dragon you control gains 9 ATK until the End Phase. After resolution, send this card to the Graveyard.
+- **Flavor:** A single breath can turn a skirmish into a legend.
+
+### AP-CG-022 — Verdant Reclamation
+- **Type:** Spell — Normal
+- **Archetype:** Verdant Order, Nature, Recovery
+- **Rarity:** Rare
+- **AP cost:** 10
+- **Effect:** Return one Monster with 20 or less ATK from your Graveyard to your hand. You cannot Normal Summon that Monster this turn.
+- **Flavor:** The forest remembers every seed.
+
+### AP-CG-023 — Mirror of the Second Moon
+- **Type:** Spell — Normal
+- **Archetype:** Fae, Dream, Reflection
+- **Rarity:** Epic
+- **AP cost:** 12
+- **Effect:** Choose one face-up Monster you control and one opposing face-up Monster. Until the End Phase, the first Monster copies the second Monster's current ATK, but not its effects or DEF.
+- **Flavor:** The reflection is sometimes more dangerous than the original.
+
+### AP-CG-024 — Alchemist's Red Equation
+- **Type:** Spell — Normal
+- **Archetype:** Alchemy, Transmutation
+- **Rarity:** Rare
+- **AP cost:** 8
+- **Effect:** Pay up to 8 additional AP. Choose one face-up Monster you control; it gains ATK equal to the additional AP paid until the End Phase. You cannot pay more AP than you have.
+- **Flavor:** The equation is simple. The price is not.
+
+### AP-CG-025 — Lanterns for the Lost
+- **Type:** Spell — Normal
+- **Archetype:** Sacred Order, Spirit, Graveyard
+- **Rarity:** Common
+- **AP cost:** 6
+- **Effect:** Reveal the top 3 cards of your Deck. Add one revealed Support card to your hand, if any; place the rest on the bottom of your Deck in any order.
+- **Flavor:** Even the dead deserve a road home.
+
+### AP-CG-026 — Eclipse over the Throne
+- **Type:** Spell — Normal
+- **Archetype:** Ancient Egyptian, Shadow, Royal
+- **Rarity:** Legendary
+- **AP cost:** 18
+- **Effect:** Until the End Phase, all face-up Monsters lose 5 ATK, except Ancient Egyptian Monsters you control. You may activate this card only if you control an Ancient Egyptian card.
+- **Flavor:** The sun kneels, but only for a moment.
+
+---
+
+## Traps (7)
+
+### AP-CG-027 — Sandglass Ambush
+- **Type:** Trap — Normal
+- **Archetype:** Ancient Egyptian, Desert
+- **Rarity:** Common
+- **AP cost:** 7
+- **Trigger:** When an opponent declares an attack.
+- **Effect:** The attacking Monster loses 8 ATK for that battle. If it is destroyed in that battle, its controller loses 3 additional HP.
+- **Flavor:** The desert waits longer than its prey.
+
+### AP-CG-028 — Oathbreaker’s Chain
+- **Type:** Trap — Normal
+- **Archetype:** Sacred Order, Curses, Warrior
+- **Rarity:** Rare
+- **AP cost:** 9
+- **Trigger:** When an opponent activates a Monster effect that targets one of your Monsters.
+- **Effect:** Negate that effect unless its controller pays 6 additional AP. If they pay, the effect resolves normally.
+- **Flavor:** A broken promise becomes a stronger chain.
+
+### AP-CG-029 — Basilisk's Shattered Gaze
+- **Type:** Trap — Normal
+- **Archetype:** Reptilian, Void
+- **Rarity:** Rare
+- **AP cost:** 8
+- **Trigger:** When an opponent's Monster is flipped face-up.
+- **Effect:** That Monster loses 7 ATK until the End Phase. If it is in Attack Position, it cannot declare an attack this turn.
+- **Flavor:** The first thing it sees is the last thing it trusts.
+
+### AP-CG-030 — Tomb-Seal Protocol
+- **Type:** Trap — Normal
+- **Archetype:** Ancient Egyptian, Relic, Protection
+- **Rarity:** Epic
+- **AP cost:** 11
+- **Trigger:** When one of your Monsters would be destroyed by a card effect.
+- **Effect:** Negate that destruction. That Monster cannot attack during your next turn.
+- **Flavor:** The seal preserves the body, not the ambition.
+
+### AP-CG-031 — Thorns beneath the Snow
+- **Type:** Trap — Normal
+- **Archetype:** Verdant Order, Ice, Nature
+- **Rarity:** Common
+- **AP cost:** 6
+- **Trigger:** When an opponent's Monster attacks a face-up Monster you control.
+- **Effect:** The attacking Monster loses 6 ATK for that battle. If your Monster survives, it gains 4 DEF until the end of your next turn.
+- **Flavor:** Winter hides what the roots have prepared.
+
+### AP-CG-032 — Debt Collector's Knock
+- **Type:** Trap — Normal
+- **Archetype:** Undead, Merchant, Curses
+- **Rarity:** Rare
+- **AP cost:** 8
+- **Trigger:** When your opponent spends 10 or more AP to activate a single card or effect.
+- **Effect:** Your opponent loses 5 HP. You gain 3 AP.
+- **Flavor:** Every extravagant purchase attracts attention.
+
+### AP-CG-033 — A Door That Wasn't There
+- **Type:** Trap — Normal
+- **Archetype:** Fae, Dream, Illusion
+- **Rarity:** Epic
+- **AP cost:** 10
+- **Trigger:** When an opponent declares a direct attack.
+- **Effect:** End that attack without damage. Then, if you control a face-up Monster, you may switch it to Defense Position.
+- **Flavor:** The shortest path is sometimes a wall.
+
+---
+
+## Support (7)
+
+### AP-CG-034 — Surveyor's Compass
+- **Type:** Support
+- **Archetype:** Explorer Guild, Relics
+- **Rarity:** Common
+- **AP cost:** 5
+- **Effect:** Reveal the top 2 cards of your Deck. Put one on top and the other on the bottom.
+- **Flavor:** It points toward what you need, not what you want.
+
+### AP-CG-035 — Emergency AP Cell
+- **Type:** Support
+- **Archetype:** Relic-Tech, Alchemy
+- **Rarity:** Common
+- **AP cost:** 0
+- **Effect:** Send this card from your hand to the Graveyard: gain 6 AP. You can activate only one Emergency AP Cell per turn.
+- **Flavor:** A little stored lightning for a very bad day.
+
+### AP-CG-036 — Chronicle of Fallen Names
+- **Type:** Support
+- **Archetype:** Undead, Archive, Graveyard
+- **Rarity:** Rare
+- **AP cost:** 7
+- **Effect:** Choose one Monster in your Graveyard. Until the end of this turn, you may reveal it to satisfy an archetype/material requirement that specifically names its archetype. This does not count as controlling or summoning that Monster.
+- **Flavor:** A name remembered can still open a sealed door.
+
+### AP-CG-037 — Tactical Formation
+- **Type:** Support
+- **Archetype:** Warrior, Military
+- **Rarity:** Common
+- **AP cost:** 6
+- **Effect:** Choose up to 2 face-up Monsters you control. Each gains 3 ATK until the End Phase. If they share an archetype, each gains 2 additional ATK.
+- **Flavor:** Two blades are stronger when they strike as one.
+
+### AP-CG-038 — Dice of the Unquiet
+- **Type:** Support
+- **Archetype:** Fate, Cursed Relics
+- **Rarity:** Epic
+- **AP cost:** 8
+- **Effect:** After you roll your D40, you may activate this card to add or subtract 5 from that result before it is added to your AP pool. You cannot use this card to make the result lower than 1 or higher than 40.
+- **Flavor:** Fate can be nudged. It cannot be bribed twice.
+
+### AP-CG-039 — Field Medic's Satchel
+- **Type:** Support
+- **Archetype:** Healer, Explorer Guild
+- **Rarity:** Common
+- **AP cost:** 5
+- **Effect:** Restore 5 HP. If you control a Sacred Order or Healer Monster, restore 2 additional HP. You cannot exceed 100 HP.
+- **Flavor:** The smallest kit can save the grandest hero.
+
+### AP-CG-040 — Archive of Unfinished Wars
+- **Type:** Support
+- **Archetype:** Archive, Ancient Relics, Strategy
+- **Rarity:** Legendary
+- **AP cost:** 12
+- **Effect:** Once per duel, choose one Spell or Trap in your Graveyard and return it to your hand. You cannot activate a card with that name during the same turn you retrieve it.
+- **Flavor:** History is never finished while someone remembers the battle.
+
+---
+
+## First-pass design notes
+- The set deliberately samples multiple independent archetypes rather than forcing a single faction distribution.
+- Some cards reference timing, targeting, flipping, or archetype/material checks that need precise glossary definitions in later rules passes.
+- Fusion Summon materials, face-down reveal timing, Trap response windows, and once-per-turn wording should be playtested before final publication.
+- AP costs and stat bands are initial proposals. Do not treat rarity as a direct measure of power.
+- This is the unedited ChatGPT submission. Preserve it as a separate candidate set during the 200-card comparison.
