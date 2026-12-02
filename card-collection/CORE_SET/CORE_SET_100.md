@@ -1,8 +1,8 @@
 # Ashen-Pact — Randomly Selected Core 100
 
-**Selection method:** Uniform random draw of 100 distinct integers from 1–300, supplied by the project owner.
-**Interpretation:** This is the owner's selected initial 100-card candidate pool. Placement is recorded, but individual balance review and final playable-card approval remain pending.
-**Important:** Random selection is not a quality ranking and does not imply that every card is balanced or ready to ship.
+**Selection method:** 100 distinct integers randomly selected from 1–300 and supplied by the project owner.
+**Placement:** Provisional initial Core Set candidate pool. Individual review and final playable approval remain pending.
+**Important:** This is a random sample, not a quality ranking or a balance approval.
 
 ## Contributor distribution
 
@@ -18,16 +18,15 @@
 
 ## Source integrity notes
 
-- **Meta AI:** The repository's AP1000 V2 source contains compact card summaries only. The 14 selected entries are preserved as summaries; full effect text, lore, and detailed rulings must be recovered or rewritten before implementation.
-- **Gemini:** `GEM-006 — Molten Confluence` and `GEM-037 — Alchemical Transmutation` appear as title-only headings in the available V2 source. Their detailed card text is missing. They remain in the selected pool but are marked incomplete; adjacent card text has not been assigned to them.
-- Original candidate files remain unchanged. DeepSeek and Meta AI IDs use their normalized `DS-` and `MA-` prefixes.
+- **Meta AI:** The available AP1000 V2 file contains compact summaries only. All 14 selected entries are retained as summaries; full effect text, lore, and detailed rulings must be recovered or completed before implementation.
+- **Gemini:** `GEM-006 — Molten Confluence` and `GEM-037 — Alchemical Transmutation` are title-only headings in the available V2 source. Their card details are missing; no adjacent card text has been assigned to them.
+- Original candidate files remain unchanged. DeepSeek and Meta AI IDs use the normalized `DS-` and `MA-` prefixes.
 
 ## ChatGPT — 17 cards
 
 ### AP-CG-001 — Sunscar Pharaoh
 > Lottery number: **1** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-001 — Sunscar Pharaoh
 - **Type:** Monster
 - **Archetype:** Ancient Egyptian, Royal Undead
 - **Rarity:** Legendary
@@ -39,7 +38,6 @@
 ### AP-CG-002 — Asterion, Labyrinth Warden
 > Lottery number: **2** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-002 — Asterion, Labyrinth Warden
 - **Type:** Monster
 - **Archetype:** Greek Mythology, Beast, Labyrinth
 - **Rarity:** Epic
@@ -51,7 +49,6 @@
 ### AP-CG-005 — The Hollow Bell-Ringer
 > Lottery number: **5** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-005 — The Hollow Bell-Ringer
 - **Type:** Monster
 - **Archetype:** Gothic, Undead, Cursed Relics
 - **Rarity:** Rare
@@ -63,7 +60,6 @@
 ### AP-CG-006 — Jade-Tusk Colossus
 > Lottery number: **6** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-006 — Jade-Tusk Colossus
 - **Type:** Monster
 - **Archetype:** Ancient Beasts, Earth, Guardian
 - **Rarity:** Rare
@@ -75,7 +71,6 @@
 ### AP-CG-009 — Moth of the Unwritten Name
 > Lottery number: **9** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-009 — Moth of the Unwritten Name
 - **Type:** Monster
 - **Archetype:** Fae, Spirit, Dream
 - **Rarity:** Rare
@@ -87,7 +82,6 @@
 ### AP-CG-017 — Grave-Market Broker
 > Lottery number: **17** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-017 — Grave-Market Broker
 - **Type:** Monster
 - **Archetype:** Undead, Merchant, Graveyard
 - **Rarity:** Rare
@@ -99,7 +93,6 @@
 ### AP-CG-018 — Starforged Chimera
 > Lottery number: **18** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-018 — Starforged Chimera
 - **Type:** Monster
 - **Archetype:** Celestial Beasts, Greek Mythology, Fusion
 - **Rarity:** Legendary
@@ -115,7 +108,6 @@
 ### AP-CG-020 — Labyrinth of Borrowed Steps
 > Lottery number: **20** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-020 — Labyrinth of Borrowed Steps
 - **Type:** Spell — Continuous
 - **Archetype:** Greek Mythology, Labyrinth, Illusion
 - **Rarity:** Epic
@@ -126,7 +118,6 @@
 ### AP-CG-022 — Verdant Reclamation
 > Lottery number: **22** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-022 — Verdant Reclamation
 - **Type:** Spell — Normal
 - **Archetype:** Verdant Order, Nature, Recovery
 - **Rarity:** Rare
@@ -137,7 +128,6 @@
 ### AP-CG-030 — Tomb-Seal Protocol
 > Lottery number: **30** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-030 — Tomb-Seal Protocol
 - **Type:** Trap — Normal
 - **Archetype:** Ancient Egyptian, Relic, Protection
 - **Rarity:** Epic
@@ -149,7 +139,6 @@
 ### AP-CG-035 — Emergency AP Cell
 > Lottery number: **35** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-035 — Emergency AP Cell
 - **Type:** Relic
 - **Archetype:** Relic-Tech, Alchemy
 - **Rarity:** Common
@@ -160,7 +149,6 @@
 ### AP-CG-040 — Archive of Unfinished Wars
 > Lottery number: **40** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-040 — Archive of Unfinished Wars
 - **Type:** Relic
 - **Archetype:** Archive, Ancient Relics, Strategy
 - **Rarity:** Legendary
@@ -177,7 +165,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### AP-CG-041 — Crown of the Drowned King
 > Lottery number: **41** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-041 — Crown of the Drowned King
 - **Type:** Relic — Equipment
 - **Archetype:** Undead, Royal Relics, Sea
 - **Rarity:** Legendary
@@ -189,7 +176,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### AP-CG-043 — Emberheart Crucible
 > Lottery number: **43** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-043 — Emberheart Crucible
 - **Type:** Relic — Continuous
 - **Archetype:** Alchemy, Dragon, Emberkin
 - **Rarity:** Rare
@@ -200,7 +186,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### AP-CG-044 — Atlas of Vanished Roads
 > Lottery number: **44** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-044 — Atlas of Vanished Roads
 - **Type:** Relic — Normal
 - **Archetype:** Explorer Guild, Archive, Ancient Relics
 - **Rarity:** Rare
@@ -211,7 +196,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### AP-CG-047 — Pharaoh's Scale
 > Lottery number: **47** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-047 — Pharaoh's Scale
 - **Type:** Relic — Normal
 - **Archetype:** Ancient Egyptian, Judgment, Royal Relics
 - **Rarity:** Epic
@@ -222,7 +206,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### AP-CG-050 — The Unmaking Key
 > Lottery number: **50** · Source: `card-candidates/chatgpt/40_CARDS.md`
 
-### AP-CG-050 — The Unmaking Key
 - **Type:** Relic — Quick
 - **Archetype:** Void, Ancient Relics, Seals
 - **Rarity:** Legendary
@@ -243,7 +226,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-005 — Ashen Regent Malvorath
 > Lottery number: **55** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-005 — Ashen Regent Malvorath
 - **Type:** Monster
 - **Archetype:** Ashen Pact, Demons
 - **Rarity:** Legendary
@@ -261,7 +243,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-010 — Sandwrapped Sentinel
 > Lottery number: **60** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-010 — Sandwrapped Sentinel
 - **Type:** Monster
 - **Archetype:** Sunken Sun, Undead
 - **Rarity:** Common
@@ -276,7 +257,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-015 — Ankh of the Second Breath
 > Lottery number: **65** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-015 — Ankh of the Second Breath
 - **Type:** Relic
 - **Classification:** Quick
 - **Archetype:** Sunken Sun, Sacred Order
@@ -296,7 +276,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-016 — Rimewhisker Lynx
 > Lottery number: **66** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-016 — Rimewhisker Lynx
 - **Type:** Monster
 - **Archetype:** Frostbound, Beasts
 - **Rarity:** Common
@@ -311,7 +290,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-017 — Glacier Mammoth
 > Lottery number: **67** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-017 — Glacier Mammoth
 - **Type:** Monster
 - **Archetype:** Frostbound, Beasts
 - **Rarity:** Common
@@ -326,7 +304,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-018 — Winter's Reckoner
 > Lottery number: **68** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-018 — Winter's Reckoner
 - **Type:** Monster
 - **Archetype:** Frostbound
 - **Rarity:** Epic
@@ -341,7 +318,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-019 — Auroral Empress Vyrnholt
 > Lottery number: **69** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-019 — Auroral Empress Vyrnholt
 - **Type:** Monster
 - **Archetype:** Frostbound, Royal
 - **Rarity:** Legendary
@@ -359,7 +335,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-020 — Permafrost Snare
 > Lottery number: **70** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-020 — Permafrost Snare
 - **Type:** Trap
 - **Classification:** Normal
 - **Archetype:** Frostbound
@@ -378,7 +353,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-022 — Rimeheart Shard
 > Lottery number: **72** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-022 — Rimeheart Shard
 - **Type:** Relic
 - **Classification:** Equipment
 - **Archetype:** Frostbound
@@ -394,7 +368,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-024 — Rootweaver Dryad
 > Lottery number: **74** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-024 — Rootweaver Dryad
 - **Type:** Monster
 - **Archetype:** Verdant Court, Nature
 - **Rarity:** Rare
@@ -409,7 +382,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-027 — Briar Snare
 > Lottery number: **77** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-027 — Briar Snare
 - **Type:** Trap
 - **Classification:** Normal
 - **Archetype:** Verdant Court, Nature
@@ -428,7 +400,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-030 — Quicksilver Homunculus
 > Lottery number: **80** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-030 — Quicksilver Homunculus
 - **Type:** Monster
 - **Archetype:** Cogwork Reliquary, Alchemy
 - **Rarity:** Rare
@@ -443,7 +414,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-037 — Void Maw, the Unstarred
 > Lottery number: **87** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-037 — Void Maw, the Unstarred
 - **Type:** Monster
 - **Archetype:** Hollow Choir, Void
 - **Rarity:** Epic
@@ -461,7 +431,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-038 — Silence Between Notes
 > Lottery number: **88** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-038 — Silence Between Notes
 - **Type:** Trap
 - **Classification:** Normal
 - **Archetype:** Hollow Choir, Shadow
@@ -480,7 +449,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-039 — Dread Crescendo
 > Lottery number: **89** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-039 — Dread Crescendo
 - **Type:** Spell
 - **Classification:** Normal
 - **Archetype:** Hollow Choir, Shadow
@@ -498,7 +466,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-044 — Sanctuary Writ
 > Lottery number: **94** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-044 — Sanctuary Writ
 - **Type:** Trap
 - **Classification:** Normal
 - **Archetype:** Aurelian Order
@@ -517,7 +484,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 ### CL-045 — Halo of Unbroken Vows
 > Lottery number: **95** · Source: `card-candidates/claude/50_CARDS.md`
 
-### CL-045 — Halo of Unbroken Vows
 - **Type:** Relic
 - **Classification:** Equipment
 - **Archetype:** Aurelian Order, Angels
@@ -534,8 +500,6 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 
 ### DS-002 — Ember Herald
 > Lottery number: **102** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-002 — Ember Herald
 
 · Type: Monster
 · Archetype: Ashen Court
@@ -556,8 +520,6 @@ Design Notes: Primary consistency engine for Ashen Court. The 150 HP cost is rea
 ### DS-003 — Ashen Drake
 > Lottery number: **103** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-003 — Ashen Drake
-
 · Type: Monster
 · Archetype: Ashen Court
 · Rarity: Rare
@@ -576,8 +538,6 @@ Design Notes: A mid-cost reliable beater with a repeatable, HP-priced burn. Over
 
 ### DS-005 — Choir Acolyte
 > Lottery number: **105** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-005 — Choir Acolyte
 
 · Type: Monster
 · Archetype: Tidebound Choir
@@ -598,8 +558,6 @@ Design Notes: Simple cantrip body. Encourages building wide with Tidebound. DEF 
 ### DS-006 — Tide Caller
 > Lottery number: **106** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-006 — Tide Caller
-
 · Type: Monster
 · Archetype: Tidebound Choir
 · Rarity: Rare
@@ -618,8 +576,6 @@ Design Notes: Repeatable bounce for a modest AP tax. Cannot attack if used, so i
 
 ### DS-012 — Bloomweaver
 > Lottery number: **112** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-012 — Bloomweaver
 
 · Type: Monster
 · Archetype: Verdant Pact
@@ -640,8 +596,6 @@ Design Notes: Slow but consistent token engine. Unlike Rootling, it repeats — 
 ### DS-016 — Wraith Sovereign
 > Lottery number: **116** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-016 — Wraith Sovereign
-
 · Type: Monster
 · Archetype: Ossuary Wardens
 · Rarity: Epic
@@ -660,8 +614,6 @@ Design Notes: Ossuary's recursion boss. The once-per-turn destruction shield is 
 
 ### DS-024 — Tidal Reverie
 > Lottery number: **124** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-024 — Tidal Reverie
 
 · Type: Spell
 · Archetype: Tidebound Choir
@@ -684,8 +636,6 @@ Design Notes: Cheap consistency for Tidebound. "Draw 2, discard 1" is a filtered
 ### DS-026 — Verdant Growth
 > Lottery number: **126** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-026 — Verdant Growth
-
 · Type: Spell
 · Archetype: Verdant Pact
 · Rarity: Common
@@ -707,8 +657,6 @@ Design Notes: Cheapest token spawner. Pure swarm fuel. Pairs with Verdant Alpha 
 ### DS-028 — Ossuary Rite
 > Lottery number: **128** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-028 — Ossuary Rite
-
 · Type: Spell
 · Archetype: Ossuary Wardens
 · Rarity: Rare
@@ -729,8 +677,6 @@ Design Notes: Generic revive. Halved stats keep it fair — a 600/450 boss retur
 
 ### DS-029 — Gravewind
 > Lottery number: **129** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-029 — Gravewind
 
 · Type: Spell
 · Archetype: Ossuary Wardens
@@ -754,8 +700,6 @@ Design Notes: Slow but relentless recursion. Provides one free summon per turn f
 ### DS-033 — Cinder Veil
 > Lottery number: **133** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-033 — Cinder Veil
-
 · Type: Trap
 · Archetype: Ashen Court
 · Rarity: Common
@@ -776,8 +720,6 @@ Design Notes: A straightforward combat trap. Negates the attack AND burns. Small
 
 ### DS-035 — Tidal Barrier
 > Lottery number: **135** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-035 — Tidal Barrier
 
 · Type: Trap
 · Archetype: Tidebound Choir
@@ -802,8 +744,6 @@ Design Notes: Repeatable direct-attack deterrent. Effectively nullifies one atta
 ### DS-036 — Chorus Echo
 > Lottery number: **136** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-036 — Chorus Echo
-
 · Type: Trap
 · Archetype: Tidebound Choir
 · Rarity: Epic
@@ -825,8 +765,6 @@ Design Notes: Hard counter. Requires a Tidebound monster on-board, so it can't b
 ### DS-037 — Rooted Defense
 > Lottery number: **137** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-037 — Rooted Defense
-
 · Type: Trap
 · Archetype: Verdant Pact
 · Rarity: Common
@@ -847,8 +785,6 @@ Design Notes: A defensive combat trick. Converts Verdant's attackers into unkill
 
 ### DS-039 — Vault Lockdown
 > Lottery number: **139** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-039 — Vault Lockdown
 
 · Type: Trap
 · Archetype: Cindervault
@@ -873,8 +809,6 @@ Design Notes: AP tax. 75 AP per turn is significant in a 500 AP economy — it's
 ### DS-042 — Emberfang Blade
 > Lottery number: **142** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-042 — Emberfang Blade
-
 · Type: Relic
 · Archetype: Ashen Court
 · Rarity: Rare
@@ -896,8 +830,6 @@ Design Notes: Massive ATK boost on a cheap body. Turns Cinder Squire (180/120) i
 
 ### DS-046 — Thornmantle
 > Lottery number: **146** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
-
-DS-046 — Thornmantle
 
 · Type: Relic
 · Archetype: Verdant Pact
@@ -921,8 +853,6 @@ Design Notes: Defensive equipment with punishing reflect. On a Thornback Beast (
 ### DS-050 — Forgeheart Gear
 > Lottery number: **150** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`
 
-DS-050 — Forgeheart Gear
-
 · Type: Relic
 · Archetype: Cindervault
 · Rarity: Rare
@@ -944,14 +874,13 @@ Design Notes: AP-on-kill engine. On a Furnace Colossus (660/540 → 810/540 with
 
 ### GEM-006 — Molten Confluence
 > Lottery number: **156** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
-> **Source status:** INCOMPLETE: source contains title only; card effect/details missing
+> **Source status:** Title only; card type, cost, effect, and lore are missing.
 
-**Card record incomplete.** Only the card title is present in the source file. No cost, type, effect, lore, or other card text has been inferred.
+**Card record incomplete.** Only the title is present. No missing card text has been inferred.
 
 ### GEM-008 — Kindle the Pyre
 > Lottery number: **158** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-008 — Kindle the Pyre
 ￼ Type: Spell
 ￼ Archetype: Pyreborn
 ￼ Rarity: Common
@@ -964,7 +893,6 @@ GEM-008 — Kindle the Pyre
 ### GEM-011 — Brazier of Rekindling
 > Lottery number: **161** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-011 — Brazier of Rekindling
 ￼ Type: Relic
 ￼ Archetype: Pyreborn
 ￼ Rarity: Epic
@@ -977,7 +905,6 @@ GEM-011 — Brazier of Rekindling
 ### GEM-017 — Bulwark Formation
 > Lottery number: **167** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-017 — Bulwark Formation
 ￼ Type: Spell
 ￼ Archetype: Aegis Citadel
 ￼ Rarity: Common
@@ -990,7 +917,6 @@ GEM-017 — Bulwark Formation
 ### GEM-018 — Citadel's Decree
 > Lottery number: **168** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-018 — Citadel's Decree
 ￼ Type: Spell
 ￼ Archetype: Aegis Citadel / Sacred Order
 ￼ Rarity: Rare
@@ -1003,7 +929,6 @@ GEM-018 — Citadel's Decree
 ### GEM-023 — Gravebound Reaper
 > Lottery number: **173** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-023 — Gravebound Reaper
 ￼ Type: Monster
 ￼ Archetype: Ashen Crypt / Undead
 ￼ Rarity: Common
@@ -1018,7 +943,6 @@ GEM-023 — Gravebound Reaper
 ### GEM-024 — Marrow Stitcher
 > Lottery number: **174** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-024 — Marrow Stitcher
 ￼ Type: Monster
 ￼ Archetype: Ashen Crypt / Spirits
 ￼ Rarity: Rare
@@ -1033,7 +957,6 @@ GEM-024 — Marrow Stitcher
 ### GEM-029 — Crypt Mist
 > Lottery number: **179** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-029 — Crypt Mist
 ￼ Type: Trap
 ￼ Archetype: Ashen Crypt / Shadow
 ￼ Rarity: Common
@@ -1047,7 +970,6 @@ GEM-029 — Crypt Mist
 ### GEM-034 — Starlight Conduit
 > Lottery number: **184** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-034 — Starlight Conduit
 ￼ Type: Monster
 ￼ Archetype: Chronoweave / Celestial
 ￼ Rarity: Rare
@@ -1062,7 +984,6 @@ GEM-034 — Starlight Conduit
 ### GEM-035 — Aurelia, Oracle of the Astrolabe
 > Lottery number: **185** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-035 — Aurelia, Oracle of the Astrolabe
 ￼ Type: Monster
 ￼ Archetype: Chronoweave / Celestial
 ￼ Rarity: Legendary
@@ -1077,7 +998,6 @@ GEM-035 — Aurelia, Oracle of the Astrolabe
 ### GEM-036 — Codex of Celestial Alignment
 > Lottery number: **186** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-036 — Codex of Celestial Alignment
 ￼ Type: Spell
 ￼ Archetype: Chronoweave / Celestial
 ￼ Rarity: Rare
@@ -1089,14 +1009,13 @@ GEM-036 — Codex of Celestial Alignment
 
 ### GEM-037 — Alchemical Transmutation
 > Lottery number: **187** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
-> **Source status:** INCOMPLETE: source contains title only; card effect/details missing
+> **Source status:** Title only; card type, cost, effect, and lore are missing.
 
-**Card record incomplete.** Only the card title is present in the source file. No cost, type, effect, lore, or other card text has been inferred.
+**Card record incomplete.** Only the title is present. No missing card text has been inferred.
 
 ### GEM-039 — Temporal Paradox
 > Lottery number: **189** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-039 — Temporal Paradox
 ￼ Type: Trap
 ￼ Archetype: Chronoweave
 ￼ Rarity: Epic
@@ -1110,7 +1029,6 @@ GEM-039 — Temporal Paradox
 ### GEM-044 — Hexblade Phantom
 > Lottery number: **194** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-044 — Hexblade Phantom
 ￼ Type: Monster
 ￼ Archetype: Veilthorn / Spirits
 ￼ Rarity: Rare
@@ -1125,7 +1043,6 @@ GEM-044 — Hexblade Phantom
 ### GEM-046 — Briar Snare
 > Lottery number: **196** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-046 — Briar Snare
 ￼ Type: Trap
 ￼ Archetype: Veilthorn / Nature
 ￼ Rarity: Common
@@ -1139,7 +1056,6 @@ GEM-046 — Briar Snare
 ### GEM-048 — Mirror of Shattered Pacts
 > Lottery number: **198** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`
 
-GEM-048 — Mirror of Shattered Pacts
 ￼ Type: Trap
 ￼ Archetype: Veilthorn / Shadow
 ￼ Rarity: Epic
@@ -1154,85 +1070,85 @@ GEM-048 — Mirror of Shattered Pacts
 
 ### MA-001 — Ember Squire
 > Lottery number: **201** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-001 Ember Squire* - Common 150 AP 900/1200 - Equipment ile +300 ATK, yok olursa kart çek
 
 ### MA-005 — Frostveil Wallkeeper
 > Lottery number: **205** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-005 Frostveil Wallkeeper* - Rare 300 AP 600/2600 - Frost'lular saldıramaz
 
 ### MA-009 — Ashen Lich Marrow
 > Lottery number: **209** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-009 Ashen Lich Marrow* - Epic Ritual 650 AP 2000/2000 - Her End Phase Graveyard'dan kart ekle
 
 ### MA-010 — Aetheric Acolyte
 > Lottery number: **210** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-010 Aetheric Acolyte* - Common 175 AP 1000/1000 - Tribute olunca 250 AP verir
 
 ### MA-014 — Pactbound Scholar
 > Lottery number: **214** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-014 Pactbound Scholar* - Rare 325 AP 1200/1500 - 400 HP -> 200 AP
 
 ### MA-016 — Ashen Drake Whelp
 > Lottery number: **216** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-016 Ashen Drake Whelp* - Common 200 AP 1200/900 - Yok olunca deckten Dragon'u mezara
 
 ### MA-018 — Gravebound Ferryman
 > Lottery number: **218** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-018 Gravebound Ferryman* - Common 225 AP 1100/1300 - Graveyard'dan Common arar
 
 ### MA-020 — Void Hound
 > Lottery number: **220** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-020 Void Hound* - Common 175 AP 1300/700 - 300 HP öde engellenemez direct
 
 ### MA-026 — Ashen Pact Scroll
 > Lottery number: **226** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-026 Ashen Pact Scroll* - Rare Spell 500 AP Fusion - Void+Aetheric ise yok edilemez
 
 ### MA-032 — Void Bargain
 > Lottery number: **232** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-032 Void Bargain* - Epic Spell 0 AP - 1200 HP -> 550 AP + kart, o tur Battle yok
 
 ### MA-034 — Shatter Relic
 > Lottery number: **234** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-034 Shatter Relic* - Rare Spell 175 AP - Relic/Continuous yok et + draw
 
 ### MA-038 — Aetheric Counter Seal
 > Lottery number: **238** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-038 Aetheric Counter Seal* - Epic Trap 400 AP - Spell/Relic negate + 200 AP kaybettir
 
 ### MA-046 — Grave Titan
 > Lottery number: **246** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-046 Grave Titan* - Epic Special 875 AP 2700/2300 - Rakip mezar banish + 100_hasar
 
 ### MA-048 — Rite of Celestial Judgment
 > Lottery number: **248** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`
-> **Source status:** SUMMARY ONLY: V2 source contains a compact summary, not full effect/lore text
+> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.
 
 *MA-048 Rite of Celestial Judgment* - Epic Ritual Spell 700 AP - Solen için, 3000 altıysa -200 AP
 
@@ -1241,7 +1157,7 @@ GEM-048 — Mirror of Shattered Pacts
 ### QW-005 — Ashborn Ember Pact
 > Lottery number: **255** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-005 — Ashborn Ember PactType: Spell (Normal)Archetype: AshbornRarity: CommonAP Cost: 150 APEffect:
+Type: Spell (Normal)Archetype: AshbornRarity: CommonAP Cost: 150 APEffect:
 Kendi sahandaki bir Ashborn yaratığını feda et. Rakibin sahasındaki bir yaratığı yok et. Yok edilen yaratığın ATK değeri feda edilen yaratığın ATK değerinden yüksekse, aradaki farkın yarısı kadar (aşağı yuvarla) rakip HP kaybeder.Kullanım sonrası Graveyard'a gider.Lore:
 "Kül, küle. Ateş, ateşe. Anlaşma mühürlendi."Design Notes:
 Ashborn'un temel removal büyüsü. Eşit veya düşük ATK'lı bir hedefi temizlerken ek maliyet yok; daha güçlü bir hedefi alırken ek HP hasarı ödersiniz. 150 AP düşük bir maliyet, ancak bir yaratık feda etmek şartı dengeyi sağlar. Aggro destede Cinderling feda ederek 600-800 ATK'lı bir yaratığı temizleyebilirsiniz.
@@ -1249,7 +1165,7 @@ Ashborn'un temel removal büyüsü. Eşit veya düşük ATK'lı bir hedefi temiz
 ### QW-007 — Ashen Crown
 > Lottery number: **257** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-007 — Ashen CrownType: Relic (Equipment)Archetype: Ashborn / RoyalRarity: EpicAP Cost: 500 AP (aktivasyon + kuşanma)Equip Target: Yalnızca bir Ashborn yaratığına takılabilir.Effect:
+Type: Relic (Equipment)Archetype: Ashborn / RoyalRarity: EpicAP Cost: 500 AP (aktivasyon + kuşanma)Equip Target: Yalnızca bir Ashborn yaratığına takılabilir.Effect:
 Kuşanan yaratığın ATK ve DEF değerleri +400 artar.
 Kuşanan yaratık yok edildiğinde, rakip oyuncu 500 HP kaybeder.
 Kuşanan yaratık sahadan ayrıldığında (yok edilme, ele dönüş, deste altına gömülme vb.) bu Relic Graveyard'a gider.
@@ -1260,7 +1176,7 @@ Ashborn'un ekipman Relic'i. +400 ATK/DEF önemli bir bonus. Yok edilme cezası (
 ### QW-010 — Voidweaver Eclipse Serpent
 > Lottery number: **260** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-010 — Voidweaver Eclipse SerpentType: MonsterArchetype: Voidweaver / ShadowRarity: EpicAP Cost: 750 AP (çağırma)ATK / DEF: 1600 / 1100Summon Method: Special SummonSummon Requirements: Kendi elinden 1 Voidweaver yaratığını at (discard) + 750 AP öde. Bu kart Special Summon olarak çağrılır; Normal Summon hakkını kullanmaz.Effect:
+Type: MonsterArchetype: Voidweaver / ShadowRarity: EpicAP Cost: 750 AP (çağırma)ATK / DEF: 1600 / 1100Summon Method: Special SummonSummon Requirements: Kendi elinden 1 Voidweaver yaratığını at (discard) + 750 AP öde. Bu kart Special Summon olarak çağrılır; Normal Summon hakkını kullanmaz.Effect:
 Summon Effect: Çağrıldığında, rakibin elini gör ve elinden 1 kart seçip Graveyard'a at.
 Quick Effect (rakibin turunda, 1 kez): 200 AP öde. Bu tur rakibin bir yaratığının efektini iptal et. Bu efekt yalnızca rakibin bir efekt aktive ettiğinde tetiklenebilir.Lore:
 Güneşin yutulduğu anda doğan yılan, ışığın olmadığı yerde hüküm sürer. Bakışı, iradeyi siler.Design Notes:
@@ -1269,7 +1185,7 @@ Voidweaver'ın büyük tehdidi. El atma + efekt iptal kombinasyonu, kontrol stra
 ### QW-013 — Mirror of Unmaking
 > Lottery number: **263** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-013 — Mirror of UnmakingType: Relic (Quick)Archetype: VoidweaverRarity: RareAP Cost: 350 AP (aktivasyon)Effect:
+Type: Relic (Quick)Archetype: VoidweaverRarity: RareAP Cost: 350 AP (aktivasyon)Effect:
 Quick Relic – Aktivasyon Penceresi: Rakip bir Spell veya Trap kartı aktive ettiğinde, o efekt çözülmeye başlamadan önce aktive edilebilir.
 Rakibin aktive ettiği Spell veya Trap'ın efektini iptal et ve o kartı Graveyard'a gönder. Ardından kendi elinden 1 kartı Graveyard'a at (zorunlu maliyet).
 Kullanım sonrası Graveyard'a gider.Lore:
@@ -1279,7 +1195,7 @@ Voidweaver'ın counter aracı. Spell/Trap iptal eder ancak 1 kart discard zorunl
 ### QW-016 — Tidewrought Leviathan
 > Lottery number: **266** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-016 — Tidewrought LeviathanType: MonsterArchetype: Tidewrought / WaterRarity: LegendaryAP Cost: 1200 AP (çağırma)ATK / DEF: 2800 / 2400Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 2 Tidewrought yaratığı feda et + 1200 AP öde.Effect:
+Type: MonsterArchetype: Tidewrought / WaterRarity: LegendaryAP Cost: 1200 AP (çağırma)ATK / DEF: 2800 / 2400Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 2 Tidewrought yaratığı feda et + 1200 AP öde.Effect:
 Passive: Bu yaratık sahada olduğu sürece, rakip yaratıklarının ATK değerleri -300 azalır (minimum 0).
 Summon Effect: Çağrıldığında, rakibin sahasındaki tüm yaratıkları Defense Position'a çevir.
 Quick Effect (tur başına 1 kez): 300 AP öde. Bu tur bu yaratık bir ek saldırı yapabilir.Lore:
@@ -1289,7 +1205,7 @@ Tidewrought'un nihai silahı. 2800 ATK ile 3000 HP'nin neredeyse tamamını tek 
 ### QW-017 — Riptide Shift
 > Lottery number: **267** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-017 — Riptide ShiftType: Spell (Normal)Archetype: TidewroughtRarity: CommonAP Cost: 150 APEffect:
+Type: Spell (Normal)Archetype: TidewroughtRarity: CommonAP Cost: 150 APEffect:
 Rakibin sahasındaki bir yaratığı hedef al. O yaratığı Defense Position'a çevir ve ATK değerini bir sonraki turunun sonuna kadar -400 azalt. Eğer yaratık zaten Defense Position'daysa, yalnızca -400 ATK efekti uygulanır.Kullanım sonrası Graveyard'a gider.Lore:
 Akıntı yön değiştirdiğinde, en güçlü yüzücü bile sürüklenir.Design Notes:
 Tidewrought tempo büyüsü. Rakibin saldırı hazırlığını bozar. -400 ATK, 3000 HP ölçeğinde anlamlı bir azalma. 150 AP ucuz. Tek hedefli olması sınırlılık.
@@ -1297,7 +1213,7 @@ Tidewrought tempo büyüsü. Rakibin saldırı hazırlığını bozar. -400 ATK,
 ### QW-019 — Tidewrought Current
 > Lottery number: **269** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-019 — Tidewrought CurrentType: Spell (Continuous)Archetype: TidewroughtRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:
+Type: Spell (Continuous)Archetype: TidewroughtRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:
 Sahada kaldığı sürece:Kendi Tidewrought yaratıklarının DEF değerleri +200 artar.Rakip, Battle Phase'de en fazla 2 yaratıkla saldırı yapabilir (normalde her yaratık bir kez saldırabilir; bu kart toplam saldırı sayısını 2 ile sınırlar).Kendi Main Phase'inde 100 AP ödeyerek bir Tidewrought yaratığının konumunu değiştirebilirsin (tur başına 1 kez).Lore:
 Akıntı hiç durmaz. Onun ritmine uyanlar korunur; karşı koyanlar sürüklenir.Design Notes:
 Tidewrought'un sürekli alan kontrolü. DEF bonusu + saldırı sınırlaması güçlü bir savunma paketi. 50 AP upkeep, uzun vadede AP ekonomisini zorlar. Rakibin bu kartı yok etmesi (Nullmage, removal spell) öncelikli hedef olur.
@@ -1305,7 +1221,7 @@ Tidewrought'un sürekli alan kontrolü. DEF bonusu + saldırı sınırlaması g�
 ### QW-020 — Iron Covenant Automaton
 > Lottery number: **270** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-020 — Iron Covenant AutomatonType: MonsterArchetype: Iron Covenant / ConstructsRarity: CommonAP Cost: 200 AP (çağırma)ATK / DEF: 500 / 500Summon Method: Normal SummonSummon Requirements: Yok.Effect:
+Type: MonsterArchetype: Iron Covenant / ConstructsRarity: CommonAP Cost: 200 AP (çağırma)ATK / DEF: 500 / 500Summon Method: Normal SummonSummon Requirements: Yok.Effect:
 Bu yaratık sahada olduğu sürece, kendi Equipment Relic kartlarının aktivasyon AP maliyeti 50 azalır (minimum 0'a düşmez).
 Bu yaratık yok edildiğinde, kendi sahandaki bir Equipment Relic'i Graveyard'a göndermek yerine eline geri alabilirsin.Lore:
 Demir antlaşmanın ilk ürünü. Basit, dayanıklı ve sadık. Efendisinin silahını asla yere düşürmez.Design Notes:
@@ -1314,7 +1230,7 @@ Iron Covenant'un temel sinerji kartı. Equipment Relic maliyetini düşürür ve
 ### QW-021 — Iron Covenant Forge Warden
 > Lottery number: **271** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-021 — Iron Covenant Forge WardenType: MonsterArchetype: Iron Covenant / ConstructsRarity: RareAP Cost: 450 AP (çağırma)ATK / DEF: 900 / 1000Summon Method: Normal SummonSummon Requirements: Yok.Effect:
+Type: MonsterArchetype: Iron Covenant / ConstructsRarity: RareAP Cost: 450 AP (çağırma)ATK / DEF: 900 / 1000Summon Method: Normal SummonSummon Requirements: Yok.Effect:
 Main Phase Effect (tur başına 1 kez): 150 AP öde. Kendi Graveyard'ındaki bir Equipment Relic kartını eline geri al.
 Passive: Bu yaratık bir Equipment Relic kuşanmışsa, ATK ve DEF değerleri +200 artar.Lore:
 Ocağın bekçisi, dövülmüş çeliği tanır. Onun ellerinde her silah ikinci bir hayat bulur.Design Notes:
@@ -1323,7 +1239,7 @@ Iron Covenant'un geri dönüşüm motoru. Graveyard'dan Equipment Relic kurtarı
 ### QW-023 — Forge Ignition
 > Lottery number: **273** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-023 — Forge IgnitionType: Spell (Normal)Archetype: Iron CovenantRarity: CommonAP Cost: 200 APEffect:
+Type: Spell (Normal)Archetype: Iron CovenantRarity: CommonAP Cost: 200 APEffect:
 Kendi sahandaki bir yaratığı hedef al. O yaratığa kendi elinden bir Equipment Relic kuşan (normal kuşanma AP maliyetini öde). Ardından o yaratığın ATK değerini bu tur +300 artır.Kullanım sonrası Graveyard'a gider.Lore:
 Ocağın ateşi yandığında, demir şekil alır. Şekil, güce dönüşür.Design Notes:
 Iron Covenant'un tempo büyüsü. Equipment kuşanma + geçici ATK artışı. 200 AP + Equipment'ın kendi maliyeti toplam yatırım. Savaş öncesi kullanılarak beklenmedik hasar oluşturulabilir.
@@ -1331,7 +1247,7 @@ Iron Covenant'un tempo büyüsü. Equipment kuşanma + geçici ATK artışı. 20
 ### QW-024 — Iron Covenant Warplate
 > Lottery number: **274** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-024 — Iron Covenant WarplateType: Relic (Equipment)Archetype: Iron CovenantRarity: CommonAP Cost: 200 AP (kuşanma)Equip Target: Herhangi bir Monster'a takılabilir.Effect:
+Type: Relic (Equipment)Archetype: Iron CovenantRarity: CommonAP Cost: 200 AP (kuşanma)Equip Target: Herhangi bir Monster'a takılabilir.Effect:
 Kuşanan yaratığın ATK ve DEF değerleri +300 artar.
 Kuşanan yaratık yok edildiğinde bu Relic Graveyard'a gider.
 Kuşanan yaratık sahadan başka bir şekilde ayrılırsa (ele dönüş, deste altına gömülme vb.) bu Relic de Graveyard'a gider.Lore:
@@ -1341,7 +1257,7 @@ Basit ama etkili Equipment Relic. +300 ATK/DEF, 3000 HP ölçeğinde anlamlı. 2
 ### QW-027 — Gravebound Wraith Lord
 > Lottery number: **277** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-027 — Gravebound Wraith LordType: MonsterArchetype: Gravebound / UndeadRarity: EpicAP Cost: 650 AP (çağırma)ATK / DEF: 1400 / 1000Summon Method: Special SummonSummon Requirements: Kendi Graveyard'ından 2 Gravebound yaratığı sürgün et (oyundan çıkar) + 650 AP öde.Effect:
+Type: MonsterArchetype: Gravebound / UndeadRarity: EpicAP Cost: 650 AP (çağırma)ATK / DEF: 1400 / 1000Summon Method: Special SummonSummon Requirements: Kendi Graveyard'ından 2 Gravebound yaratığı sürgün et (oyundan çıkar) + 650 AP öde.Effect:
 Summon Effect: Çağrıldığında, kendi Graveyard'ından 1 Gravebound yaratığını Defense Position'da Special Summon et. Bu summon, tur başına 2 çağırma sınırına dahil edilmez.
 Passive: Kendi Graveyard'ında her Gravebound kartı için bu yaratığın ATK değeri +100 artar (maksimum +500).Lore:
 Ölülerin lordu, tahtını kemiklerden inşa eder. Her sadık kul, onun gücüne güç katar.Design Notes:
@@ -1350,7 +1266,7 @@ Gravebound'un merkezi. Graveyard'dan yaratık geri getirir ve Graveyard büyükl
 ### QW-028 — Gravebound Bone Colossus
 > Lottery number: **278** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-028 — Gravebound Bone ColossusType: MonsterArchetype: Gravebound / UndeadRarity: RareAP Cost: 500 AP (çağırma)ATK / DEF: 1100 / 1300Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 1 Gravebound yaratığı feda et + 500 AP öde.Effect:
+Type: MonsterArchetype: Gravebound / UndeadRarity: RareAP Cost: 500 AP (çağırma)ATK / DEF: 1100 / 1300Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 1 Gravebound yaratığı feda et + 500 AP öde.Effect:
 Passive: Bu yaratık yok edildiğinde, Graveyard'a gitmek yerine kendi sahana face-down Defense Position'da geri döner. Bu efekt yalnızca bir kez kullanılabilir; ikinci yok edilişte normal şekilde Graveyard'a gider.
 Main Phase Effect (tur başına 1 kez): 100 AP öde. Kendi Graveyard'ındaki bir Monster kartını hedef al ve onu sürgün et (oyundan çıkar). Bu yaratığın DEF değerini sürgün edilen kartın DEF değeri kadar artır (tur sonuna kadar).Lore:
 Kemiklerden örülmüş dev, yıkıldığında yeniden ayağa kalkar. Ölüm, onun için yalnızca bir duraksamadır.Design Notes:
@@ -1359,7 +1275,7 @@ Gravebound'un dayanıklı tankı. Bir kez yok edilmeye karşı dirençli. DEF ma
 ### QW-029 — Rite of Unburial
 > Lottery number: **279** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-029 — Rite of UnburialType: Spell (Normal)Archetype: GraveboundRarity: RareAP Cost: 350 APEffect:
+Type: Spell (Normal)Archetype: GraveboundRarity: RareAP Cost: 350 APEffect:
 Kendi Graveyard'ından ATK değeri 800 veya altında olan bir Monster'ı Special Summon et. Bu summon, tur başına 2 çağırma sınırına dahil edilmez. Çağrılan yaratık bu tur saldırı yapamaz.Kullanım sonrası Graveyard'a gider.Lore:
 Toprak açılır, kemikler yürür. Ölüm, bir son değil; bir virgüldür.Design Notes:
 Gravebound'un temel geri dönüş büyüsü. 800 ATK sınırı, büyük yaratıkları geri getirmeyi engeller. Saldırı yasağı, hemen savaş avantajı sağlamasını önler. 350 AP makul. Summon sınırını aşması güçlü; bu nedenle ATK sınırı ve saldırı yasağı ile dengelenir.
@@ -1367,7 +1283,7 @@ Gravebound'un temel geri dönüş büyüsü. 800 ATK sınırı, büyük yaratık
 ### QW-035 — Divine Sanction
 > Lottery number: **285** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-035 — Divine SanctionType: Spell (Normal)Archetype: Celestial OrderRarity: RareAP Cost: 300 APEffect:
+Type: Spell (Normal)Archetype: Celestial OrderRarity: RareAP Cost: 300 APEffect:
 Rakibin sahasındaki ATK değeri en yüksek yaratığı hedef al. O yaratığı yok et. Rakip, yok edilen yaratığın ATK değerinin üçte biri kadar (aşağı yuvarla) HP kaybeder.
 Eğer kendi sahanızda bir Celestial Order yaratığı varsa, buSpell'in AP maliyeti 100 azalır (200 AP olur).Kullanım sonrası Graveyard'a gider.Lore:
 Işık, adaleti sorgulamaz. Yalnızca uygular.Design Notes:
@@ -1376,7 +1292,7 @@ Celestial Order'un removal büyüsü. En yüksek ATK'lı hedefi alır; rakibin e
 ### QW-043 — Ashen Veil
 > Lottery number: **293** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-043 — Ashen VeilType: Trap (Normal)Archetype: Nötr / ShadowRarity: CommonAP Cost: 150 AP (kurma maliyeti)Trigger: Kendi yaratığın bir rakip yaratığın saldırısına hedef olduğunda aktive edilebilir.Effect:
+Type: Trap (Normal)Archetype: Nötr / ShadowRarity: CommonAP Cost: 150 AP (kurma maliyeti)Trigger: Kendi yaratığın bir rakip yaratığın saldırısına hedef olduğunda aktive edilebilir.Effect:
 Saldırıyı iptal et. Hedef alınan yaratığı face-down Defense Position'a çevir. Rakip bu tur o yaratığa tekrar saldırı yapamaz.
 Çözülme sonrası Graveyard'a gider.Lore:
 Kül perdesi iner. Görünmez olan, vurulamaz.Design Notes:
@@ -1385,7 +1301,7 @@ Basit savunma tuzağı. Saldırıyı iptal eder ve yaratığı gizler. Face-down
 ### QW-045 — Fae Whisperwind
 > Lottery number: **295** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-045 — Fae WhisperwindType: MonsterArchetype: Fae / NatureRarity: RareAP Cost: 300 AP (çağırma)ATK / DEF: 500 / 600Summon Method: Normal SummonSummon Requirements: Yok.Effect:
+Type: MonsterArchetype: Fae / NatureRarity: RareAP Cost: 300 AP (çağırma)ATK / DEF: 500 / 600Summon Method: Normal SummonSummon Requirements: Yok.Effect:
 Main Phase Effect (tur başına 1 kez): 150 AP öde. Kendi destenin en üst 3 kartına bak. Birini eline al, birini destenin en altına yerleştir, birini Graveyard'a gönder.
 Passive: Bu yaratık sahada olduğu sürece, kendi Normal Spell kartlarının AP maliyeti 50 azalır (minimum 0'a düşmez).Lore:
 Rüzgârın fısıltısını duyan peri, yaprakların arasından geleceği okur. "Şunu al, bunu bırak," der.Design Notes:
@@ -1394,7 +1310,7 @@ Deste filtreleme ve Spell maliyeti indirimi. 150 AP ile desteyi tarar; istediği
 ### QW-046 — Alchemist's Crucible
 > Lottery number: **296** · Source: `card-candidates/qwen/qwen50.md`
 
-QW-046 — Alchemist's CrucibleType: Relic (Continuous)Archetype: AlchemyRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:
+Type: Relic (Continuous)Archetype: AlchemyRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:
 Sahada kaldığı sürece:Kendi Main Phase'inde 200 AP öde ve elinden 1 kartı sürgün et (oyundan çıkar). 1 kart çek. (Tur başına 1 kez.)Kendi End Phase'inde, bu tur sürgün edilen kart sayısını say. 2 veya daha fazla kart sürgün edildiyse, 100 HP geri kazan.Lore:
 Simyacının potası, her şeyi dönüştürür. Kül altına, kart bilgiye, bilgi güce.Design Notes:
 El döngüsü ve sürgün sinerjisi. 200 AP ile bir kartı sürgün edip yenisini çekmek, el kalitesini artırır. Sürgün edilen kartlar Graveyard'a gitmediği için Graveyard etkileşimli kartlarla çelişmez. Upkeep 50 AP makul. End Phase HP kazancı küçük bir bonus.
