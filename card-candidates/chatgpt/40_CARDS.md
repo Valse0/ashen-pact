@@ -1,9 +1,12 @@
-# Ashen-Pact — ChatGPT Candidate Set (40 Cards)
+# Ashen-Pact — ChatGPT Candidate Set (40 + 10 Relics)
 
 **Submission:** ChatGPT  
-**Set:** AP-CG-001 to AP-CG-040  
+**Core set:** AP-CG-001 to AP-CG-040  
+**Relic bonus set:** AP-CG-041 to AP-CG-050 (up to 10 additional cards; exempt from the 40-card challenge limit)  
 **Status:** First design proposal; all numerical values and effects are initial playtest values, not final balance.  
-**Distribution:** 18 Monsters · 8 Spells · 7 Traps · 7 Support  
+**Core distribution:** 18 Monsters · 8 Spells · 7 Traps · 7 Relics  
+**Bonus distribution:** 10 additional Relics  
+**Total submitted:** 50 cards (40-card core + 10-card Relic bonus)  
 **Design note:** Archetypes are mandatory identity tags. Several cards intentionally support more than one archetype. All AP costs are paid from the controller's AP pool. Unless stated otherwise, a card's effect is once per turn.
 
 ---
@@ -229,7 +232,7 @@
 - **Archetype:** Sacred Order, Spirit, Graveyard
 - **Rarity:** Common
 - **AP cost:** 6
-- **Effect:** Reveal the top 3 cards of your Deck. Add one revealed Support card to your hand, if any; place the rest on the bottom of your Deck in any order.
+- **Effect:** Reveal the top 3 cards of your Deck. Add one revealed Relic card to your hand, if any; place the rest on the bottom of your Deck in any order.
 - **Flavor:** Even the dead deserve a road home.
 
 ### AP-CG-026 — Eclipse over the Throne
@@ -309,10 +312,10 @@
 
 ---
 
-## Support (7)
+## Relics — Core Set (7)
 
 ### AP-CG-034 — Surveyor's Compass
-- **Type:** Support
+- **Type:** Relic
 - **Archetype:** Explorer Guild, Relics
 - **Rarity:** Common
 - **AP cost:** 5
@@ -335,13 +338,13 @@
 - **Effect:** Choose one Monster in your Graveyard. Until the end of this turn, you may reveal it to satisfy an archetype/material requirement that specifically names its archetype. This does not count as controlling or summoning that Monster.
 - **Flavor:** A name remembered can still open a sealed door.
 
-### AP-CG-037 — Tactical Formation
+### AP-CG-037 — Banner of the Unbroken Line
 - **Type:** Support
-- **Archetype:** Warrior, Military
+- **Archetype:** Warrior, Military, Battle Relics
 - **Rarity:** Common
 - **AP cost:** 6
-- **Effect:** Choose up to 2 face-up Monsters you control. Each gains 3 ATK until the End Phase. If they share an archetype, each gains 2 additional ATK.
-- **Flavor:** Two blades are stronger when they strike as one.
+- **Effect:** Activate this Relic in an open Spell/Trap/Relic Zone. While it remains face-up, once per turn you may pay 3 AP to give up to 2 face-up Warrior Monsters you control 3 ATK until the End Phase. If they share an archetype, each gains 2 additional ATK.
+- **Flavor:** Two blades are stronger when they march beneath one banner.
 
 ### AP-CG-038 — Dice of the Unquiet
 - **Type:** Support
@@ -368,6 +371,95 @@
 - **Flavor:** History is never finished while someone remembers the battle.
 
 ---
+
+## Relic Bonus Set (10 additional cards)
+
+These ten cards are supplemental to the 40-card challenge submission and are intentionally exempt from its limit. They bring the ChatGPT candidate total to 50, but do not change the 40-card requirement for other contributors.
+
+### AP-CG-041 — Crown of the Drowned King
+- **Type:** Relic — Equipment
+- **Archetype:** Undead, Royal Relics, Sea
+- **Rarity:** Legendary
+- **AP cost:** 12
+- **Equip:** Equip to one face-up Monster you control.
+- **Effect:** The equipped Monster gains 5 ATK and 8 DEF. Once per turn, when it destroys a Monster by battle, you may pay 4 AP to gain 4 HP. If this Relic leaves the field, destroy the equipped Monster only if its controller chooses to; otherwise unequip it.
+- **Flavor:** The tide returns every crown, but never its rightful owner.
+
+### AP-CG-042 — Aegis of the First Dawn
+- **Type:** Relic — Equipment
+- **Archetype:** Sacred Order, Celestial, Protection
+- **Rarity:** Epic
+- **AP cost:** 10
+- **Equip:** Equip to one face-up Monster you control.
+- **Effect:** The equipped Monster gains 4 DEF. Once per turn, when it would be destroyed by an opponent's card effect, you may pay 5 AP; prevent that destruction, then send this Relic to the Graveyard.
+- **Flavor:** Its light has endured every darkness that thought itself eternal.
+
+### AP-CG-043 — Emberheart Crucible
+- **Type:** Relic — Continuous
+- **Archetype:** Alchemy, Dragon, Emberkin
+- **Rarity:** Rare
+- **AP cost:** 9
+- **Effect:** While face-up in your Relic Zone, once per turn you may pay 3 AP; one face-up Dragon or Emberkin Monster you control gains 5 ATK until the End Phase. During your Upkeep Phase, you may pay 2 AP to keep this card active; otherwise send it to the Graveyard.
+- **Flavor:** A furnace that burns hotter when fed a little courage.
+
+### AP-CG-044 — Atlas of Vanished Roads
+- **Type:** Relic — Normal
+- **Archetype:** Explorer Guild, Archive, Ancient Relics
+- **Rarity:** Rare
+- **AP cost:** 7
+- **Effect:** Reveal the top 4 cards of your Deck. Add one Relic or Spell among them to your hand, then place the remaining revealed cards on the bottom of your Deck in any order. After resolution, send this card to the Graveyard.
+- **Flavor:** Every lost road is still written somewhere.
+
+### AP-CG-045 — Hourglass of the Last Second
+- **Type:** Relic — Quick
+- **Archetype:** Fate, Time, Cursed Relics
+- **Rarity:** Epic
+- **AP cost:** 11
+- **Activation:** You may activate this card when an opponent declares an attack.
+- **Effect:** Pay 4 additional AP; reduce the attacking Monster's ATK by 8 for that battle. If this causes its ATK to become lower than the attacked Monster's relevant battle value, resolve the battle normally using the reduced ATK. After resolution, send this card to the Graveyard.
+- **Flavor:** It does not stop time. It steals one decisive heartbeat.
+
+### AP-CG-046 — Moon-Silver Binding Ring
+- **Type:** Relic — Equipment
+- **Archetype:** Fae, Moon, Enchantment
+- **Rarity:** Rare
+- **AP cost:** 8
+- **Equip:** Equip to one face-up Monster you control.
+- **Effect:** The equipped Monster gains 3 ATK. Once per turn, pay 4 AP: choose one opposing face-up Monster; it cannot change battle position until the End Phase.
+- **Flavor:** A promise worn as jewelry can become a prison.
+
+### AP-CG-047 — Pharaoh's Scale
+- **Type:** Relic — Normal
+- **Archetype:** Ancient Egyptian, Judgment, Royal Relics
+- **Rarity:** Epic
+- **AP cost:** 10
+- **Effect:** Choose one face-up Monster on the field. Until the End Phase, whenever its controller pays AP for a card or effect, that controller loses 1 HP for every 3 AP paid (rounded down). After resolution, send this card to the Graveyard.
+- **Flavor:** The scales weigh more than gold; they weigh every choice.
+
+### AP-CG-048 — Stormcaller Totem
+- **Type:** Relic — Continuous
+- **Archetype:** Norse, Storm, Totem
+- **Rarity:** Rare
+- **AP cost:** 8
+- **Effect:** While face-up in your Relic Zone, once per turn when you summon a Norse or Storm Monster, you may pay 3 AP; that Monster gains 4 ATK until the End Phase. This effect cannot target a Monster that has already received this bonus this turn.
+- **Flavor:** The old gods still answer when the thunder is called by name.
+
+### AP-CG-049 — Vessel of Borrowed Souls
+- **Type:** Relic — Normal
+- **Archetype:** Undead, Spirit, Graveyard
+- **Rarity:** Legendary
+- **AP cost:** 13
+- **Effect:** Choose one Monster in your Graveyard with an AP summon cost of 12 or less; return it to your hand. You cannot summon that Monster this turn. After resolution, send this card to the Graveyard.
+- **Flavor:** No soul is kept forever; some are merely held until called.
+
+### AP-CG-050 — The Unmaking Key
+- **Type:** Relic — Quick
+- **Archetype:** Void, Ancient Relics, Seals
+- **Rarity:** Legendary
+- **AP cost:** 14
+- **Activation:** You may activate this card in response to an opponent activating a Continuous Spell, Trap, or Relic.
+- **Effect:** Pay 5 additional AP; negate that card's effect until the End Phase. If the negated card is still face-up at the End Phase, its controller may pay 5 AP; if they do not, send it to the Graveyard. After resolution, send this card to the Graveyard.
+- **Flavor:** It opens locks, seals destinies, and leaves nothing unchanged.
 
 ## First-pass design notes
 - The set deliberately samples multiple independent archetypes rather than forcing a single faction distribution.
