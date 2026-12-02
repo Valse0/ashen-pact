@@ -399,9 +399,9 @@ GEM-033 — Aether Golem
 ￼ ATK / DEF: 1150 / 1300
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 250 AP ödeyerek elden Normal Summon yapılır.
-￼ Effect: Bu kart kendi AP Phase aşamanda sahanda açık duruyorsa ve four 0–250 dice zar atış sonucun 10 veya daha düşük gelirse (yeniden atış öncesi veya sonrası nihai sonuç olarak), tur başına bir kez +125 AP ek bonus kazan.
+￼ Effect: Bu kart kendi AP Phase aşamanda sahanda açık duruyorsa ve dört zarın toplamı 250 AP veya daha düşük gelirse (yeniden atış öncesi veya sonrası nihai sonuç olarak), tur başına bir kez +125 AP ek bonus kazan.
 ￼ Lore: Zaman düzensiz aktığında bu eter devi çatlakları kendi çekirdeğiyle mühürler.
-￼ Design Notes: four 0–250 dice sisteminde %25 olasılıkla gerçekleşen düşük zar riskine karşı sigorta görevi görür ve 1300 DEF ile sağlam bir orta saha gövdesi sunar.
+￼ Design Notes: dört zar toplamının 250 AP veya daha düşük gelme olasılığı yaklaşık %4.27 olan düşük zar riskine karşı sigorta görevi görür ve 1300 DEF ile sağlam bir orta saha gövdesi sunar.
 GEM-034 — Starlight Conduit
 ￼ Type: Monster
 ￼ Archetype: Chronoweave / Celestial
@@ -423,7 +423,7 @@ GEM-035 — Aurelia, Oracle of the Astrolabe
 ￼ Summon Requirements: Yalnızca "Codex of Celestial Alignment" (⁠GEM-036⁠) büyüsü aktive edilerek, toplam AP çağırma maliyeti en az 350 AP olan yaratıkları elinden ve/veya sahandan feda edip 525 AP ödenerek elinden Ritual Summon yapılabilir (tur başına 2 çağırma sınırına dahildir).
 ￼ Effect: Tur başına bir kez, Main Phase 1 sırasında 150 AP ödeyerek aktive edilebilir: Destenin en üstündeki 3 karta bak, 1 tanesini eline al (el sınırı 7 karttır), kalanları istediğin sırayla destenin üstüne veya altına yerleştir. Ayrıca düello başına bir kez, rakibin bir Trap kartı aktive ettiğinde 200 AP ödeyerek o Trap'in aktivasyonunu engelleyip Graveyard'a gönderebilirsin.
 ￼ Lore: Kırk yıldızın kesişimini gören kâhin, pusuların henüz kurulmadan dağılacağını bilir.
-￼ Design Notes: Hem 2200/2100 dengeli istatistiklere sahip bir boss hem de tek kullanımlık Trap engelleme güvencesidir. Feda koşulunda toplam Summon AP maliyeti ≥ 14 şartı (⁠GEM-033⁠ + ⁠GEM-032⁠ gibi) Chronoweave'in yüksek/orta maliyetli yapısıyla örtüşür.
+￼ Design Notes: Hem 2200/2100 dengeli istatistiklere sahip bir boss hem de tek kullanımlık Trap engelleme güvencesidir. Feda koşulunda toplam Summon AP maliyeti ≥ 350 AP şartı (⁠GEM-033⁠ + ⁠GEM-032⁠ gibi) Chronoweave'in yüksek/orta maliyetli yapısıyla örtüşür.
 GEM-036 — Codex of Celestial Alignment
 ￼ Type: Spell
 ￼ Archetype: Chronoweave / Celestial
@@ -440,7 +440,7 @@ GEM-038 — Distilled Aether
 ￼ Rarity: Epic
 ￼ AP Cost: 175 AP
 ￼ Classification: Continuous
-￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 175 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Hedef: Oyuncunun AP rezervi. Etki: Kendi AP Phase aşamanda four 0–250 dice zarın ve mevcut AP rezervinin toplamı 1500 AP sınırını aştığında, taşan miktarın en fazla 250 AP'lik kısmı kaybolmak yerine bu kartın üzerinde "Aether Charge" olarak depolanır (bu kart üzerinde aynı anda en fazla 300 AP birikebilir). Tur başına bir kez, Main Phase 1 veya 2 sırasında bu kartın üzerindeki tüm veya bir kısım AP'yi kendi AP rezervine aktarabilirsin (1500 AP sınırını aşamaz). Etki Süresi: Sahada kaldığı sürece sürekli. Kullanım Sonrası: Yok edildiğinde üzerindeki AP silinir ve kart Graveyard'a gider.
+￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 175 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Hedef: Oyuncunun AP rezervi. Etki: Kendi AP Phase aşamanda dört zarın toplamı ile mevcut AP rezervinin toplamı 1500 AP sınırını aştığında, taşan miktarın en fazla 250 AP'lik kısmı kaybolmak yerine bu kartın üzerinde "Aether Charge" olarak depolanır (bu kart üzerinde aynı anda en fazla 300 AP birikebilir). Tur başına bir kez, Main Phase 1 veya 2 sırasında bu kartın üzerindeki tüm veya bir kısım AP'yi kendi AP rezervine aktarabilirsin (1500 AP sınırını aşamaz). Etki Süresi: Sahada kaldığı sürece sürekli. Kullanım Sonrası: Yok edildiğinde üzerindeki AP silinir ve kart Graveyard'a gider.
 ￼ Lore: Taşan eter şişelenmezse buharlaşır; şişelenirse en karanlık turun kurtarıcısı olur.
 ￼ Design Notes: 1500 AP tavanı nedeniyle boşa gidecek yüksek zarları kurtaran, ancak doğrudan sınırsız AP üretmeyen zarif bir rezerv yönetimi aracıdır.
 GEM-039 — Temporal Paradox
@@ -450,7 +450,7 @@ GEM-039 — Temporal Paradox
 ￼ AP Cost: 200 AP
 ￼ Classification: Normal
 ￼ Trigger: Rakibin bir saldırı beyan ettiğinde veya bir Spell/Trap efekti aktive ettiğinde, senin rezervinde aktivasyon bedeli ödendikten sonra en az 250 AP kalabiliyorsa (aktivasyon öncesi en az 450 AP).
-￼ Effect: Aktivasyon Zamanı: Tepki penceresinde (kurulduğu tur aktive edilemez). Hedef: Tetikleyen rakip saldırısı veya Spell/Trap kartı ile rakibin bir sonraki AP Phase aşaması. Etki: 200 AP öde; o saldırıyı veya Spell/Trap efektini engelle (Spell/Trap ise Graveyard'a gönder). Ek olarak, rakibinin bir sonraki AP Phase aşamasında atacağı four 0–250 dice zar sonucu 8 azalır (sonuç en az 1 olur). Etki Süresi: Bir sonraki rakip AP Phase'ine kadar. Kullanım Sonrası: Graveyard'a gider.
+￼ Effect: Aktivasyon Zamanı: Tepki penceresinde (kurulduğu tur aktive edilemez). Hedef: Tetikleyen rakip saldırısı veya Spell/Trap kartı ile rakibin bir sonraki AP Phase aşaması. Etki: 200 AP öde; o saldırıyı veya Spell/Trap efektini engelle (Spell/Trap ise Graveyard'a gönder). Ek olarak, rakibinin bir sonraki AP Phase aşamasında atacağı dört zarın toplamı 200 AP azalır (sonuç en az 0 olur). Etki Süresi: Bir sonraki rakip AP Phase'ine kadar. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Zaman çizgisi büküldüğünde hamle hiç yapılmamış sayılır, ama bedeli ertesi sabah ödenir.
 ￼ Design Notes: Hem bir hamleyi durdurur hem de rakibin sıradaki ekonomisini 200 AP kırpar. Çalışabilmesi için aktivasyon sonrası en az 250 AP rezerv şartı taşıdığından oyuncuyu tüm AP'sini turunda harcamamaya iter.
 GEM-040 — Hourglass of Borrowed Fate
@@ -459,18 +459,18 @@ GEM-040 — Hourglass of Borrowed Fate
 ￼ Rarity: Legendary
 ￼ AP Cost: 125 AP
 ￼ Classification: Quick
-￼ Effect: Aktivasyon Zamanı: Quick Relic — kendi AP Phase aşamanda four 0–250 dice zarını attıktan hemen sonra elinden, veya önceden Spell / Trap / Relic Zone alanına face-down yerleştirdiysen rakibinin AP Phase aşamasında rakip four 0–250 dice zarını attıktan hemen sonra (tur başına en fazla bir kez) aktive edilebilir. Etki: 125 AP öde; aktif oyuncunun dört zarından birini seçip yeniden attır; yeni sonuç kabul edilir ve o oyuncu yeni sonucu kabul etmek zorundadır (bu efekt oyuncunun düello başına bir kez olan kişisel yeniden atış hakkını tüketmez; ancak kişisel yeniden atış hakkı daha önce kullanıldıysa bile tetiklenebilir). Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
+￼ Effect: Aktivasyon Zamanı: Quick Relic — kendi AP Phase aşamanda dört zarını attıktan hemen sonra elinden, veya önceden Spell / Trap / Relic Zone alanına face-down yerleştirdiysen rakibinin AP Phase aşamasında rakip dört zarını attıktan hemen sonra (tur başına en fazla bir kez) aktive edilebilir. Etki: 125 AP öde; aktif oyuncunun dört zarından birini seçip yeniden attır; yeni sonuç kabul edilir ve o oyuncu yeni sonucu kabul etmek zorundadır (bu efekt oyuncunun düello başına bir kez olan kişisel yeniden atış hakkını tüketmez; ancak kişisel yeniden atış hakkı daha önce kullanıldıysa bile tetiklenebilir). Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Kum saati ters çevrildiğinde kader kendi sözünden döner; ne şanslı ne de talihsiz olan güvende kalır.
-￼ Design Notes: four 0–250 dice sistemine doğrudan temas eden ikonik Legendary Relic'tir. Rakibin 38–40 gibi yıkıcı bir zarını bozabileceği gibi, kendi düşük zarını da ikinci bir şansla kurtarabilir. Tek kullanımlık olması nedeniyle oyunu tek başına kilitlemez.
+￼ Design Notes: four 0–250 dice sistemine doğrudan temas eden ikonik Legendary Relic'tir. Rakibin 240–250 aralığındaki yüksek bir zarını yeniden attırabileceği gibi, kendi düşük zarını da ikinci bir şansla kurtarabilir. Tek kullanımlık olması nedeniyle oyunu tek başına kilitlemez.
 GEM-041 — Astrolabe of the Fortieth Star
 ￼ Type: Relic
 ￼ Archetype: Chronoweave
 ￼ Rarity: Rare
 ￼ AP Cost: 150 AP (Activation), 100 AP (Effect)
 ￼ Classification: Continuous
-￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 150 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Etki: Kendi AP Phase aşamanda nihai four 0–250 dice zar sonucun 30 veya daha yüksekse (tur başına bir kez), 1 kart çek (el sınırı 7) ve 150 HP kazan. Ayrıca tur başına bir kez, Main Phase 1 sırasında 100 AP ödeyerek destenin en üstündeki 2 kartın sırasını yeniden düzenleyebilirsin. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.
+￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 150 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Etki: Kendi AP Phase aşamanda dört zarının toplamı 600 AP veya daha yüksekse (tur başına bir kez), 1 kart çek (el sınırı 7) ve 150 HP kazan. Ayrıca tur başına bir kez, Main Phase 1 sırasında 100 AP ödeyerek destenin en üstündeki 2 kartın sırasını yeniden düzenleyebilirsin. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.
 ￼ Lore: Kırkıncı yıldız doğduğunda pusulanın iğnesi hazineyi ve şifayı aynı anda gösterir.
-￼ Design Notes: four 0–250 dice atışında %27.5 olasılığa sahip yüksek zar dilimini ek kart ve HP ödülüyle taçlandırırken, düşük zarlarda da 100 AP karşılığı üst deste düzenleme işlevi sunar.
+￼ Design Notes: dört zar toplamının 600 AP veya daha yüksek olma olasılığı yaklaşık %25.34 olan yüksek sonuç dilimini ek kart ve HP ödülüyle taçlandırırken, düşük zarlarda da 100 AP karşılığı üst deste düzenleme işlevi sunar.
 GEM-042 — Nightshade Stalker
 ￼ Type: Monster
 ￼ Archetype: Veilthorn / Shadow
