@@ -1,0 +1,786 @@
+[
+  {
+    "id": "AP-CG-001",
+    "name": "Sunscar Pharaoh",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **1** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Ancient Egyptian, Royal Undead\n- **Rarity:** Legendary\n- **ATK / DEF:** 960 / 1140\n- **Summon:** Normal or Special; **AP cost:** 450\n- **Effect:** Once per turn, pay 150 AP: choose one other Ancient Egyptian Monster you control. It gains 240 ATK until the End Phase. If Sunscar Pharaoh is sent from the field to the Graveyard, you may return one Ancient Egyptian Spell from your Graveyard to your hand.\n- **Lore:** A ruler whose crown still commands the dead beneath the desert.\n"
+  },
+  {
+    "id": "AP-CG-002",
+    "name": "Asterion, Labyrinth Warden",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **2** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Greek Mythology, Beast, Labyrinth\n- **Rarity:** Epic\n- **ATK / DEF:** 1050 / 1260\n- **Summon:** Normal or Special; **AP cost:** 500\n- **Effect:** While in Defense Position, the first time each turn an opponent's Monster attacks another Monster you control, you may redirect that attack to Asterion. If Asterion survives that battle, gain 100 AP.\n- **Lore:** The maze does not imprison him; it protects the world from him.\n"
+  },
+  {
+    "id": "AP-CG-005",
+    "name": "The Hollow Bell-Ringer",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **5** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Gothic, Undead, Cursed Relics\n- **Rarity:** Rare\n- **ATK / DEF:** 660 / 840\n- **Summon:** Normal or Special; **AP cost:** 300\n- **Effect:** Once per turn, pay 100 AP: one opposing face-up Monster loses 150 ATK until the End Phase. If that Monster is destroyed this turn, its controller loses 90 additional HP.\n- **Lore:** Each toll removes a memory from the living.\n"
+  },
+  {
+    "id": "AP-CG-006",
+    "name": "Jade-Tusk Colossus",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **6** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Ancient Beasts, Earth, Guardian\n- **Rarity:** Rare\n- **ATK / DEF:** 810 / 1200\n- **Summon:** Normal or Special; **AP cost:** 425\n- **Effect:** While this card is in Defense Position, your other Monsters cannot be chosen as targets by opponent's card effects that specifically target a Monster. This protection does not stop attacks.\n- **Lore:** A walking shrine carved by a civilization swallowed by vines.\n"
+  },
+  {
+    "id": "AP-CG-009",
+    "name": "Moth of the Unwritten Name",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **9** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Fae, Spirit, Dream\n- **Rarity:** Rare\n- **ATK / DEF:** 480 / 780\n- **Summon:** Normal or Special; **AP cost:** 250\n- **Effect:** When flipped face-up, choose one opposing face-up Monster. It cannot change battle position until the end of its controller's next turn.\n- **Lore:** Those who see its wings forget what they came to say.\n"
+  },
+  {
+    "id": "AP-CG-017",
+    "name": "Grave-Market Broker",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **17** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Undead, Merchant, Graveyard\n- **Rarity:** Rare\n- **ATK / DEF:** 630 / 690\n- **Summon:** Normal or Special; **AP cost:** 300\n- **Effect:** Once per turn, pay 100 AP: choose one Monster in your Graveyard with an AP summon cost of 250 or less; place it on the bottom of your Deck.\n- **Lore:** Nothing is truly lost if someone is willing to name a price.\n"
+  },
+  {
+    "id": "AP-CG-018",
+    "name": "Starforged Chimera",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **18** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Celestial Beasts, Greek Mythology, Fusion\n- **Rarity:** Legendary\n- **ATK / DEF:** 1170 / 1080\n- **Summon:** Fusion Summon using 2 different Beast Monsters you control; **AP cost:** 600\n- **Effect:** Once per turn, pay 200 AP: choose one opposing face-up Monster. It loses 180 ATK until the End Phase. If this card was Fusion Summoned, it may make one additional attack this turn by paying 250 AP.\n- **Lore:** Three ancient instincts share one body beneath a sky of falling stars.\n\n---\n\n## Spells (8)\n"
+  },
+  {
+    "id": "AP-CG-020",
+    "name": "Labyrinth of Borrowed Steps",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **20** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Spell — Continuous\n- **Archetype:** Greek Mythology, Labyrinth, Illusion\n- **Rarity:** Epic\n- **AP cost:** 325\n- **Effect:** Once per turn, when an opponent's Monster changes battle position, you may pay 75 AP; that Monster cannot attack during its controller's next Battle Phase. Send this card to the Graveyard if you cannot pay an upkeep cost of 50 AP during your Upkeep Phase.\n- **Flavor:** Every exit leads to the room you just left.\n"
+  },
+  {
+    "id": "AP-CG-022",
+    "name": "Verdant Reclamation",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **22** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Spell — Normal\n- **Archetype:** Verdant Order, Nature, Recovery\n- **Rarity:** Rare\n- **AP cost:** 250\n- **Effect:** Return one Monster with 600 or less ATK from your Graveyard to your hand. You cannot Normal Summon that Monster this turn.\n- **Flavor:** The forest remembers every seed.\n"
+  },
+  {
+    "id": "AP-CG-030",
+    "name": "Tomb-Seal Protocol",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **30** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Trap — Normal\n- **Archetype:** Ancient Egyptian, Relic, Protection\n- **Rarity:** Epic\n- **AP cost:** 275\n- **Trigger:** When one of your Monsters would be destroyed by a card effect.\n- **Effect:** Negate that destruction. That Monster cannot attack during your next turn.\n- **Flavor:** The seal preserves the body, not the ambition.\n"
+  },
+  {
+    "id": "AP-CG-035",
+    "name": "Emergency AP Cell",
+    "contributor": "ChatGPT",
+    "type": "Relic",
+    "provenance": "original",
+    "rawText": "> Lottery number: **35** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Relic\n- **Archetype:** Relic-Tech, Alchemy\n- **Rarity:** Common\n- **AP cost:** 0\n- **Effect:** Send this card from your hand to the Graveyard: gain 150 AP. You can activate only one Emergency AP Cell per turn.\n- **Flavor:** A little stored lightning for a very bad day.\n"
+  },
+  {
+    "id": "AP-CG-040",
+    "name": "Archive of Unfinished Wars",
+    "contributor": "ChatGPT",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **40** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Relic\n- **Archetype:** Archive, Ancient Relics, Strategy\n- **Rarity:** Legendary\n- **AP cost:** 300\n- **Effect:** Once per duel, choose one Spell or Trap in your Graveyard and return it to your hand. You cannot activate a card with that name during the same turn you retrieve it.\n- **Flavor:** History is never finished while someone remembers the battle.\n\n---\n\n## Relic Bonus Set (10 additional cards)\n\nThese ten Relics complete the 50-card ChatGPT submission. They are part of the same candidate pool as the main set.\n"
+  },
+  {
+    "id": "AP-CG-041",
+    "name": "Crown of the Drowned King",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **41** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Relic — Equipment\n- **Archetype:** Undead, Royal Relics, Sea\n- **Rarity:** Legendary\n- **AP cost:** 300\n- **Equip:** Equip to one face-up Monster you control.\n- **Effect:** The equipped Monster gains 150 ATK and 240 DEF. Once per turn, when it destroys a Monster by battle, you may pay 100 AP to gain 120 HP. If this Relic leaves the field, destroy the equipped Monster only if its controller chooses to; otherwise unequip it.\n- **Flavor:** The tide returns every crown, but never its rightful owner.\n"
+  },
+  {
+    "id": "AP-CG-043",
+    "name": "Emberheart Crucible",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **43** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Relic — Continuous\n- **Archetype:** Alchemy, Dragon, Emberkin\n- **Rarity:** Rare\n- **AP cost:** 225\n- **Effect:** While face-up in your Relic Zone, once per turn you may pay 75 AP; one face-up Dragon or Emberkin Monster you control gains 150 ATK until the End Phase. During your Upkeep Phase, you may pay 50 AP to keep this card active; otherwise send it to the Graveyard.\n- **Flavor:** A furnace that burns hotter when fed a little courage.\n"
+  },
+  {
+    "id": "AP-CG-044",
+    "name": "Atlas of Vanished Roads",
+    "contributor": "ChatGPT",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **44** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Relic — Normal\n- **Archetype:** Explorer Guild, Archive, Ancient Relics\n- **Rarity:** Rare\n- **AP cost:** 175\n- **Effect:** Reveal the top 4 cards of your Deck. Add one Relic or Spell among them to your hand, then place the remaining revealed cards on the bottom of your Deck in any order. After resolution, send this card to the Graveyard.\n- **Flavor:** Every lost road is still written somewhere.\n"
+  },
+  {
+    "id": "AP-CG-047",
+    "name": "Pharaoh's Scale",
+    "contributor": "ChatGPT",
+    "type": "Monster",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **47** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Relic — Normal\n- **Archetype:** Ancient Egyptian, Judgment, Royal Relics\n- **Rarity:** Epic\n- **AP cost:** 250\n- **Effect:** Choose one face-up Monster on the field. Until the End Phase, whenever its controller pays AP for a card or effect, that controller loses 900 HP for every 75 AP paid (rounded down). After resolution, send this card to the Graveyard.\n- **Flavor:** The scales weigh more than gold; they weigh every choice.\n"
+  },
+  {
+    "id": "AP-CG-050",
+    "name": "The Unmaking Key",
+    "contributor": "Claude",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **50** · Source: `card-candidates/chatgpt/40_CARDS.md`\n\n- **Type:** Relic — Quick\n- **Archetype:** Void, Ancient Relics, Seals\n- **Rarity:** Legendary\n- **AP cost:** 350\n- **Activation:** You may activate this card in response to an opponent activating a Continuous Spell, Trap, or Relic.\n- **Effect:** Pay 125 additional AP; negate that card's effect until the End Phase. If the negated card is still face-up at the End Phase, its controller may pay 125 AP; if they do not, send it to the Graveyard. After resolution, send this card to the Graveyard.\n- **Flavor:** It opens locks, seals destinies, and leaves nothing unchanged.\n\n## First-pass design notes\n- The set deliberately samples multiple independent archetypes rather than forcing a single faction distribution.\n- Some cards reference timing, targeting, flipping, or archetype/material checks that need precise glossary definitions in later rules passes.\n- Fusion Summon materials, face-down reveal timing, Trap response windows, and once-per-turn wording should be playtested before final publication.\n- AP costs and stat bands are initial proposals. Do not treat rarity as a direct measure of power.\n- This is the ChatGPT 50-card submission. Preserve it as a separate candidate set during the cross-AI comparison.\n\n## Claude — 17 cards\n"
+  },
+  {
+    "id": "CL-005",
+    "name": "Ashen Regent Malvorath",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **55** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Ashen Pact, Demons\n- **Rarity:** Legendary\n- **AP Cost:** 750\n- **ATK / DEF:** 2400 / 1600\n- **Summon Method:** Tribute Summon\n- **Summon Requirements:** 2 Tribute (en az biri Ashen Pact yaratığı) ve 500 HP öde. HP ödenemiyorsa çağırma yapılamaz.\n- **Effect:**\n  1. Senin HP'n 1500 veya altındaysa bu kart +400 ATK kazanır.\n  2. Upkeep (100 AP). Ödenmezse Graveyard'a gider.\n  3. Bu kart savaşta bir yaratığı yok ettiğinde rakip ayrıca 500 etki hasarı alır.\n- **Lore:** Kral olmak için tahtını değil, kendi canını rehin verdi.\n- **Design Notes:** Arketipin kapanışı. Güçlü tarafı HP düştükçe artması; zayıf tarafı HP bedeli, 2 Tribute ve Upkeep. Rakibin tek bir tuzağı (Cinderfall'un tersi gibi) tüm yatırımı alabilir.\n"
+  },
+  {
+    "id": "CL-010",
+    "name": "Sandwrapped Sentinel",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **60** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Sunken Sun, Undead\n- **Rarity:** Common\n- **AP Cost:** 150\n- **ATK / DEF:** 700 / 1000\n- **Summon Method:** Normal Summon\n- **Summon Requirements:** Yok.\n- **Effect:** Bu kart savaşta yok edilip Graveyard'a gönderildiğinde, o turun End Phase'inde 150 AP öde: Bu kartı Defense Position'da Special Summon et. Bu şekilde çağrılmışsa sahadan ayrıldığında oyundan çıkarılır (Banish). (Tur başına 1 kez; her kopya yalnızca bir kez geri döner.)\n- **Lore:** Sargıları çürüdü, nöbeti çürümedi.\n- **Design Notes:** İkinci hayatı olan engel yaratığı. Banish koşulu, sonsuz geri dönüşü engeller. Tribute fodder olarak da değerli.\n"
+  },
+  {
+    "id": "CL-015",
+    "name": "Ankh of the Second Breath",
+    "contributor": "Claude",
+    "type": "Relic",
+    "provenance": "original",
+    "rawText": "> Lottery number: **65** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Relic\n- **Classification:** Quick\n- **Archetype:** Sunken Sun, Sacred Order\n- **Rarity:** Epic\n- **AP Cost:** 300\n- **Effect:**\n  - **Aktivasyon zamanı:** Elden aktive edilebilir; bir Sunken Sun yaratığın savaşta yok edileceği anda.\n  - **Hedef:** Savaştaki Sunken Sun yaratığı.\n  - **Etki:** O yaratığın yok edilmesini ve ondan kaynaklanan savaş hasarını iptal et.\n  - **Süre:** Anlık.\n  - **Sonrası:** Banish (oyundan çıkar). Alan işgal etmez.\n- **Lore:** Bir anahtar kapıyı iki kez açmaz, ama bir kez herkese yeter.\n- **Design Notes:** Quick Relic örneği: hazırda AP bekletmeyi gerektirir. Tek kullanımlık olduğu için tekrarlanamaz. Rakibe karşılık verme şansı vermeyen bir \"iptal\" olduğundan pahalı tutuldu.\n\n---\n"
+  },
+  {
+    "id": "CL-016",
+    "name": "Rimewhisker Lynx",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **66** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Frostbound, Beasts\n- **Rarity:** Common\n- **AP Cost:** 100\n- **ATK / DEF:** 500 / 400\n- **Summon Method:** Normal Summon\n- **Summon Requirements:** Yok.\n- **Effect:** Bu kart bir savaşa girdiğinde (saldırırken veya saldırıya uğrarken), hasar hesabından önce karşıdaki yaratığa 1 Frost Marker koy. (AP maliyeti 0.)\n- **Lore:** Pençesi dokunduğu yeri mavi bir çiçeğe çevirir.\n- **Design Notes:** Küçük gövdeyle büyük baskı: tek marker bile küçük ATK farklarını belirler. Ortalama yaratıklara karşı etkili, devlere karşı sembolik.\n"
+  },
+  {
+    "id": "CL-017",
+    "name": "Glacier Mammoth",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **67** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Frostbound, Beasts\n- **Rarity:** Common\n- **AP Cost:** 250\n- **ATK / DEF:** 1100 / 1400\n- **Summon Method:** Normal Summon\n- **Summon Requirements:** Yok.\n- **Effect:** Bu kart Defense Position'dayken saldırıya uğradığında, hasar hesabından önce saldıran yaratığa 2 Frost Marker koy.\n- **Lore:** Yürüdükçe geride dondurulmuş nehirler bırakır.\n- **Design Notes:** Savunma duvarı. Saldıranı kalıcı olarak zayıflatır, bu yüzden rakip saldırmakta tereddüt eder. Yüksek ATK'lı yaratıklar karşısında hâlâ yok olabilir.\n"
+  },
+  {
+    "id": "CL-018",
+    "name": "Winter's Reckoner",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **68** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Frostbound\n- **Rarity:** Epic\n- **AP Cost:** 500\n- **ATK / DEF:** 1700 / 1000\n- **Summon Method:** Tribute Summon\n- **Summon Requirements:** Sahandan 1 Tribute.\n- **Effect:** Bu kart Tribute Summon edildiğinde 100 AP öde: Rakibin tüm yaratıklarına 1 Frost Marker koy.\n- **Lore:** Kış sayılır, gelen her ay bir yaratığın yaşamını eksiltir.\n- **Design Notes:** Tek hamlelik toplu baskı. Zayıf ATK'lı sürüleri eritebilir (Verdant Court). AP + Tribute maliyeti sayesinde tek başına oyun bitirmez.\n"
+  },
+  {
+    "id": "CL-019",
+    "name": "Auroral Empress Vyrnholt",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **69** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Frostbound, Royal\n- **Rarity:** Legendary\n- **AP Cost:** 900\n- **ATK / DEF:** 2400 / 1900\n- **Summon Method:** Tribute Summon\n- **Summon Requirements:** 2 Tribute (en az biri Frostbound yaratığı).\n- **Effect:**\n  1. Upkeep (100 AP). Ödenmezse Graveyard'a gider.\n  2. Üzerinde Frost Marker bulunan rakip yaratıklar saldıramaz.\n  3. Tur başına 1 kez, 200 AP öde: Rakibin 1 yaratığına 1 Frost Marker koy.\n- **Lore:** Auroranın ışığı ısıtmaz; hapseder.\n- **Design Notes:** Kontrol arketipinin finali. Güçlü: marker'lı yaratıklar tamamen susar. Zayıf: yüksek Upkeep, Epic–Legendary maliyeti ve efekt kaldırma. Dikkat: Whiteout ile birleşimi (Bölüm 6).\n"
+  },
+  {
+    "id": "CL-020",
+    "name": "Permafrost Snare",
+    "contributor": "Claude",
+    "type": "Trap",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **70** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Trap\n- **Classification:** Normal\n- **Archetype:** Frostbound\n- **Rarity:** Rare\n- **AP Cost:** 200\n- **Trigger:** Rakibin bir yaratığı saldırı bildirdiğinde.\n- **Effect:**\n  - **Aktivasyon zamanı:** Saldırı bildirimi.\n  - **Hedef:** Saldıran yaratık.\n  - **Etki:** Hedefe 2 Frost Marker koy ve saldırıyı iptal et (yaratık yine de bu tur saldırmış sayılır).\n  - **Süre:** Anlık (markerlar kalıcı).\n  - **Sonrası:** Graveyard.\n- **Lore:** Buz, sabırlı bir avcıdır.\n- **Design Notes:** Saldırıyı durduran ve kalıcı iz bırakan tuzak. Marker'lar bu kartı normal \"saldırı iptali\" tuzaklarından üstün yapar.\n"
+  },
+  {
+    "id": "CL-022",
+    "name": "Rimeheart Shard",
+    "contributor": "Claude",
+    "type": "Spell",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **72** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Relic\n- **Classification:** Equipment\n- **Archetype:** Frostbound\n- **Rarity:** Rare\n- **AP Cost:** 150\n- **Equip Target:** Bir Frostbound yaratığı.\n- **Effect:** Takılı yaratık +300 ATK kazanır. Takılı yaratık bir savaşa girdiğinde, hasar hesabından sonra karşıdaki yaratık hayattaysa ona 1 Frost Marker koy. Takılı yaratık sahadan ayrılırsa bu Relic Graveyard'a gider. (1 Spell/Trap/Relic Zone işgal eder.)\n- **Lore:** Buzulun kalbi hâlâ atıyor; yalnızca yavaş.\n- **Design Notes:** Frostbound'a gelen basit ama etkili Equipment. Küçük yaratıkları Marker taşıyıcısına çevirir.\n\n---\n"
+  },
+  {
+    "id": "CL-024",
+    "name": "Rootweaver Dryad",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **74** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Verdant Court, Nature\n- **Rarity:** Rare\n- **AP Cost:** 200\n- **ATK / DEF:** 700 / 1000\n- **Summon Method:** Normal Summon\n- **Summon Requirements:** Yok.\n- **Effect:** Tur başına 1 kez, 50 AP öde: Kendi sahandaki 1 yaratığın pozisyonunu değiştir (Battle Phase'te, saldırı yaptıktan sonra da olur). Bu efekt face-down yaratığı face-up yapmaz.\n- **Lore:** Kökleri savaş alanının altında birbirine dolanır; hangisi kimin, bilinmez.\n- **Design Notes:** \"Saldır ve savunmaya geç\" oyununu mümkün kılan arketip motoru. Kural istisnası: normalde saldırı sonrası pozisyon değiştirme olmaz; bu kart bunu bilinçli bir bedelle sağlar.\n"
+  },
+  {
+    "id": "CL-027",
+    "name": "Briar Snare",
+    "contributor": "Claude",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **77** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Trap\n- **Classification:** Normal\n- **Archetype:** Verdant Court, Nature\n- **Rarity:** Common\n- **AP Cost:** 150\n- **Trigger:** Rakibin bir yaratığı saldırı bildirdiğinde.\n- **Effect:**\n  - **Aktivasyon zamanı:** Saldırı bildirimi.\n  - **Hedef:** Saldıran yaratık.\n  - **Etki:** Saldırıyı iptal et ve saldıran yaratığı Defense Position'a çevir.\n  - **Süre:** Anlık.\n  - **Sonrası:** Graveyard.\n- **Lore:** Çalılar saldırgana yol vermez; yalnızca dolanır.\n- **Design Notes:** Ucuz ve temel savunma tuzağı. Kalıcı bir zararı yok, ama saldıranı Defense'e çevirerek bir sonraki turda hedef hâline getirir.\n"
+  },
+  {
+    "id": "CL-030",
+    "name": "Quicksilver Homunculus",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **80** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Cogwork Reliquary, Alchemy\n- **Rarity:** Rare\n- **AP Cost:** 250\n- **ATK / DEF:** 800 / 800\n- **Summon Method:** Normal Summon\n- **Summon Requirements:** Yok.\n- **Effect:** Main Phase'te, tur başına 1 kez (AP maliyeti 0): Bu yaratığa takılı 1 Equipment Relic'i Graveyard'a gönder; 250 AP kazan (AP üst sınırı aşılamaz).\n- **Lore:** Simya, eski bir silahı bile bir sonraki sözlüğe dönüştürür.\n- **Design Notes:** Equipment'ı AP'ye dönüştüren motor. Tipik Equipment 150–250 AP olduğundan net kazanç küçüktür ama kart avantajı kaybedilir; yan etkisi yok.\n"
+  },
+  {
+    "id": "CL-037",
+    "name": "Void Maw, the Unstarred",
+    "contributor": "Claude",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **87** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Monster\n- **Archetype:** Hollow Choir, Void\n- **Rarity:** Epic\n- **AP Cost:** 600\n- **ATK / DEF:** 1800 / 700\n- **Summon Method:** Tribute Summon\n- **Summon Requirements:** 1 Tribute (Hollow Choir, Shadow veya Spirits yaratığı).\n- **Effect:**\n  1. Upkeep (50 AP).\n  2. Bu kart sahadayken hiçbir oyuncu kart efektleriyle Graveyard'dan kart çağıramaz, elinize alamaz veya Graveyard'daki bir kartı hedef alamaz. (Kartlar normal şekilde Graveyard'a gitmeye devam eder.)\n  3. Bu kart savaşta bir yaratığı yok ettiğinde, o yaratık Graveyard yerine Banish edilir.\n- **Lore:** Yıldızlar ona dokunmaz; çünkü o yıldızlardan önce vardı.\n- **Design Notes:** Graveyard karşıtı kart; Sunken Sun'ı doğrudan hedef alır ama sahibinin kendi Graveyard kartlarını da etkiler (simetrik). Düşük DEF ve Upkeep'i zayıflığıdır.\n"
+  },
+  {
+    "id": "CL-038",
+    "name": "Silence Between Notes",
+    "contributor": "Claude",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **88** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Trap\n- **Classification:** Normal\n- **Archetype:** Hollow Choir, Shadow\n- **Rarity:** Epic\n- **AP Cost:** 350\n- **Trigger:** Rakip bir Spell, Trap veya Relic'i aktive ettiğinde (AP maliyeti ödendikten sonra).\n- **Effect:**\n  - **Aktivasyon zamanı:** Rakibin aktivasyonuna karşılık olarak.\n  - **Hedef:** Aktive edilen kart.\n  - **Etki:** Aktivasyonu iptal et ve o kartı Graveyard'a gönder. Rakip ödediği AP'yi geri alamaz.\n  - **Süre:** Anlık.\n  - **Sonrası:** Graveyard.\n- **Lore:** Notaların arasındaki sessizlik en çok duyulandır.\n- **Design Notes:** Pahalı ama güçlü karşı kart. Rakip turunda 350 AP bekletmek zorunludur; bu da arketipin AP baskısıyla çelişen bir bedeldir.\n"
+  },
+  {
+    "id": "CL-039",
+    "name": "Dread Crescendo",
+    "contributor": "Claude",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **89** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Spell\n- **Classification:** Normal\n- **Archetype:** Hollow Choir, Shadow\n- **Rarity:** Rare\n- **AP Cost:** 150\n- **Effect:**\n  - **Aktivasyon zamanı:** Main Phase 1; yalnızca sahanda Hollow Choir yaratığı varken.\n  - **Hedef:** Rakibin AP rezervi.\n  - **Etki:** Rakibin AP rezervi seninkinden fazlaysa rakip 400 AP kaybeder; değilse 200 AP kaybeder.\n  - **Süre:** Anlık.\n  - **Sonrası:** Graveyard.\n- **Lore:** Bir koro susarsa, kalan herkes duyulur.\n- **Design Notes:** AP biriktiren rakibi cezalandırır; AP harcayan rakibe karşı zayıf. Yalnızca bir kez etkili olduğundan döngü oluşmaz.\n"
+  },
+  {
+    "id": "CL-044",
+    "name": "Sanctuary Writ",
+    "contributor": "Claude",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **94** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Trap\n- **Classification:** Normal\n- **Archetype:** Aurelian Order\n- **Rarity:** Rare\n- **AP Cost:** 200\n- **Trigger:** Rakip doğrudan saldırı bildirdiğinde.\n- **Effect:**\n  - **Aktivasyon zamanı:** Doğrudan saldırı bildirimi.\n  - **Hedef:** Saldıran yaratık.\n  - **Etki:** Saldırıyı iptal et, saldıran yaratığı Defense Position'a çevir ve onun ATK'sının yarısı kadar HP kazan (50'ye yuvarla).\n  - **Süre:** Anlık.\n  - **Sonrası:** Graveyard.\n- **Lore:** Kapıyı yazılı bir söz korur; kılıç yalnızca ona saygı duyar.\n- **Design Notes:** Büyük doğrudan hasarı hem engeller hem iyileşmeye çevirir. Sahada yaratığı olan rakibe karşı tetiklenmez.\n"
+  },
+  {
+    "id": "CL-045",
+    "name": "Halo of Unbroken Vows",
+    "contributor": "DeepSeek",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **95** · Source: `card-candidates/claude/50_CARDS.md`\n\n- **Type:** Relic\n- **Classification:** Equipment\n- **Archetype:** Aurelian Order, Angels\n- **Rarity:** Rare\n- **AP Cost:** 200\n- **Equip Target:** Bir Aurelian Order yaratığı.\n- **Effect:** Takılı yaratık +200 ATK ve +200 DEF kazanır, rakibin efektleriyle hedef alınamaz ve her End Phase'inde sana 100 HP kazandırır. Takılı yaratık sahadan ayrılırsa bu Relic Graveyard yerine eline döner. (1 Spell/Trap/Relic Zone işgal eder.)\n- **Lore:** Halka kırılmaz; yalnızca başka başlara geçer.\n- **Design Notes:** Yeniden kullanılabilir koruma. Efekt hedeflemesine karşı güçlü, ama alan kaldırma (area effect) kartlarına karşı savunmasız.\n\n---\n\n## DeepSeek — 18 cards\n"
+  },
+  {
+    "id": "DS-002",
+    "name": "Ember Herald",
+    "contributor": "DeepSeek",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **102** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Monster\n· Archetype: Ashen Court\n· Rarity: Rare\n· AP Cost: 100 AP\n· ATK / DEF: 300 / 210\n· Summon Method: Normal Summon\n· Summon Requirements: None\n\nEffect: When this card is Normal Summoned, you may pay 150 HP to add 1 \"Ashen Court\" Spell from your Deck to your hand.\n\nLore: \"He carries the cinders of a hundred burned proclamations.\"\n\nDesign Notes: Primary consistency engine for Ashen Court. The 150 HP cost is real (5% of starting life), so this card is a commitment. Pairs with Ember Pact and Ashfall Requiem.\n\n---\n"
+  },
+  {
+    "id": "DS-003",
+    "name": "Ashen Drake",
+    "contributor": "DeepSeek",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **103** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Monster\n· Archetype: Ashen Court\n· Rarity: Rare\n· AP Cost: 150 AP\n· ATK / DEF: 480 / 330\n· Summon Method: Normal Summon\n· Summon Requirements: None\n\nEffect: Once per turn, you may pay 120 HP: inflict 120 damage to your opponent.\n\nLore: \"Its breath is the color of a dying sun.\"\n\nDesign Notes: A mid-cost reliable beater with a repeatable, HP-priced burn. Over five turns it deals 600 damage for 600 HP — a net-neutral trade. The card is stronger the more you can afford to lose HP.\n\n---\n"
+  },
+  {
+    "id": "DS-005",
+    "name": "Choir Acolyte",
+    "contributor": "DeepSeek",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **105** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Monster\n· Archetype: Tidebound Choir\n· Rarity: Common\n· AP Cost: 75 AP\n· ATK / DEF: 180 / 270\n· Summon Method: Normal Summon\n· Summon Requirements: None\n\nEffect: When this card is Normal Summoned, if you control another \"Tidebound Choir\" monster, draw 1 card.\n\nLore: \"Her hymn is a single note, held for a thousand years.\"\n\nDesign Notes: Simple cantrip body. Encourages building wide with Tidebound. DEF 270 makes her a decent early blocker.\n\n---\n"
+  },
+  {
+    "id": "DS-006",
+    "name": "Tide Caller",
+    "contributor": "DeepSeek",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **106** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Monster\n· Archetype: Tidebound Choir\n· Rarity: Rare\n· AP Cost: 100 AP\n· ATK / DEF: 270 / 360\n· Summon Method: Normal Summon\n· Summon Requirements: None\n\nEffect: Once per turn, you may pay 75 AP: return 1 monster your opponent controls to their hand. This effect cannot be activated if this card attacked this turn.\n\nLore: \"The tide does not ask. It simply takes back what was always its own.\"\n\nDesign Notes: Repeatable bounce for a modest AP tax. Cannot attack if used, so it's a pure control piece. Bouncing an opponent's big monster denies damage and forces re-summons (which costs them AP and a summon slot).\n\n---\n"
+  },
+  {
+    "id": "DS-012",
+    "name": "Bloomweaver",
+    "contributor": "DeepSeek",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **112** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Monster\n· Archetype: Verdant Pact\n· Rarity: Rare\n· AP Cost: 75 AP\n· ATK / DEF: 240 / 300\n· Summon Method: Normal Summon\n· Summon Requirements: None\n\nEffect: Once per turn, you may Special Summon 1 \"Root Token\" (Monster / Verdant Pact / ATK 90 / DEF 120 / Level 1) in Defense Position. Token summoning from this effect does not count against your summon limit.\n\nLore: \"She weaves roots the way other courts weave banners.\"\n\nDesign Notes: Slow but consistent token engine. Unlike Rootling, it repeats — making it a priority target for opponents. DEF 300 gives it staying power.\n\n---\n"
+  },
+  {
+    "id": "DS-016",
+    "name": "Wraith Sovereign",
+    "contributor": "DeepSeek",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **116** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Monster\n· Archetype: Ossuary Wardens\n· Rarity: Epic\n· AP Cost: 175 AP\n· ATK / DEF: 540 / 450\n· Summon Method: Special Summon\n· Summon Requirements: Tribute 2 \"Ossuary Wardens\" monsters you control OR banish 3 \"Ossuary Wardens\" cards from your Graveyard. This card counts as your Special Summon for the turn.\n\nEffect: When this card is Special Summoned, Special Summon 1 \"Ossuary Wardens\" monster from your Graveyard with its effects negated. While this card is face-up on the field, \"Ossuary Wardens\" monsters you control cannot be destroyed by card effects once per turn.\n\nLore: \"Where the Sovereign walks, death is a suggestion.\"\n\nDesign Notes: Ossuary's recursion boss. The once-per-turn destruction shield is strong but limited — it doesn't stop battle destruction, so the opponent can still swing over it.\n\n---\n"
+  },
+  {
+    "id": "DS-024",
+    "name": "Tidal Reverie",
+    "contributor": "DeepSeek",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **124** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Spell\n· Archetype: Tidebound Choir\n· Rarity: Common\n· AP Cost: 75 AP\n· Classification: Normal Spell\n· Activation: Main Phase 1 or 2, if you control at least 1 \"Tidebound Choir\" monster.\n\nEffect: Draw 2 cards, then discard 1 card from your hand.\n\nDuration: Instant.\nAfter Resolution: Send to Graveyard.\n\nLore: \"The tide brings gifts to those who listen.\"\n\nDesign Notes: Cheap consistency for Tidebound. \"Draw 2, discard 1\" is a filtered draw that doesn't grow the hand. Encourages Tidebound players to dig for key traps.\n\n---\n"
+  },
+  {
+    "id": "DS-026",
+    "name": "Verdant Growth",
+    "contributor": "DeepSeek",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **126** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Spell\n· Archetype: Verdant Pact\n· Rarity: Common\n· AP Cost: 50 AP\n· Classification: Normal Spell\n· Activation: Main Phase 1 or 2.\n\nEffect: Special Summon 2 \"Root Tokens\" (Monster / Verdant Pact / ATK 90 / DEF 120 / Level 1) in Defense Position. These summons do not count against your summon limit.\n\nDuration: Instant.\nAfter Resolution: Send to Graveyard.\n\nLore: \"The Pact does not ask the forest's permission. The forest is the Pact.\"\n\nDesign Notes: Cheapest token spawner. Pure swarm fuel. Pairs with Verdant Alpha (need 2 tokens to tribute).\n\n---\n"
+  },
+  {
+    "id": "DS-028",
+    "name": "Ossuary Rite",
+    "contributor": "DeepSeek",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **128** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Spell\n· Archetype: Ossuary Wardens\n· Rarity: Rare\n· AP Cost: 100 AP\n· Classification: Normal Spell\n· Activation: Main Phase 1 or 2.\n\nEffect: Target 1 monster in your Graveyard; Special Summon it in Defense Position with its ATK and DEF halved (rounded down). Its effects are negated. That monster is banished when it leaves the field.\n\nDuration: Instant.\nAfter Resolution: Send to Graveyard.\n\nLore: \"Bones remember how to stand. That is enough.\"\n\nDesign Notes: Generic revive. Halved stats keep it fair — a 600/450 boss returns as a 300/225 body. The banish clause prevents re-revival abuse.\n\n---\n"
+  },
+  {
+    "id": "DS-029",
+    "name": "Gravewind",
+    "contributor": "DeepSeek",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **129** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Spell\n· Archetype: Ossuary Wardens\n· Rarity: Epic\n· AP Cost: 125 AP\n· Classification: Continuous Spell\n· Activation: Main Phase 1 or 2.\n\nEffect: Once per turn, during your End Phase, you may Special Summon 1 \"Ossuary Wardens\" monster from your Graveyard. That monster is banished during the End Phase of the next turn.\n\nDuration: Continuous.\nUpkeep: None.\nAfter Resolution: Stays on field until removed.\n\nLore: \"The wind carries names. The Ossuary answers.\"\n\nDesign Notes: Slow but relentless recursion. Provides one free summon per turn from the Graveyard without an AP cost. The banish clause means each monster can only be used once per recursion. Balanced by delaying the summon to the End Phase (so it can't attack that turn) and by being removable.\n\n---\n"
+  },
+  {
+    "id": "DS-033",
+    "name": "Cinder Veil",
+    "contributor": "DeepSeek",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **133** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Trap\n· Archetype: Ashen Court\n· Rarity: Common\n· AP Cost: 75 AP\n· Classification: Normal Trap\n· Trigger: When your opponent declares an attack against a face-up \"Ashen Court\" monster you control.\n· Activation: During the Battle Phase.\n\nEffect: Negate the attack. Then inflict 120 damage to your opponent.\n\nAfter Resolution: Send to Graveyard.\n\nLore: \"Smoke is the court's oldest shield.\"\n\nDesign Notes: A straightforward combat trap. Negates the attack AND burns. Small but efficient — 75 AP for a negation + 120 damage. Encourages Ashen Court to play proactively and punish opponents who swing.\n\n---\n"
+  },
+  {
+    "id": "DS-035",
+    "name": "Tidal Barrier",
+    "contributor": "DeepSeek",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **135** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Trap\n· Archetype: Tidebound Choir\n· Rarity: Rare\n· AP Cost: 125 AP\n· Classification: Continuous Trap\n· Trigger: When your opponent declares a direct attack.\n· Activation: During the Battle Phase.\n\nEffect: Negate that attack and return the attacking monster to its owner's hand. This card can only be activated once per turn.\n\nDuration: Continuous.\nUpkeep: None.\nAfter Resolution: Stays on field until removed.\n\nLore: \"The tide never crashes. It only pushes back.\"\n\nDesign Notes: Repeatable direct-attack deterrent. Effectively nullifies one attack per turn against an empty board. Does nothing against non-attack decks and does nothing if you already have blockers. Excellent against aggro, dead against control.\n\n---\n"
+  },
+  {
+    "id": "DS-036",
+    "name": "Chorus Echo",
+    "contributor": "DeepSeek",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **136** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Trap\n· Archetype: Tidebound Choir\n· Rarity: Epic\n· AP Cost: 100 AP\n· Classification: Normal Trap\n· Trigger: When your opponent activates a Spell, Trap, or Relic card effect while you control a \"Tidebound Choir\" monster.\n· Activation: Any Phase.\n\nEffect: Negate that activation and destroy that card.\n\nAfter Resolution: Send to Graveyard.\n\nLore: \"Every song has an answer. The Chorus's answer arrives too late — and that is enough.\"\n\nDesign Notes: Hard counter. Requires a Tidebound monster on-board, so it can't be played reactively out of nowhere. Standard negation trap balance.\n\n---\n"
+  },
+  {
+    "id": "DS-037",
+    "name": "Rooted Defense",
+    "contributor": "DeepSeek",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **137** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Trap\n· Archetype: Verdant Pact\n· Rarity: Common\n· AP Cost: 50 AP\n· Classification: Normal Trap\n· Trigger: When your opponent declares an attack, if you control at least 1 \"Verdant Pact\" monster.\n· Activation: During the Battle Phase.\n\nEffect: All \"Verdant Pact\" monsters you control gain DEF equal to their ATK until the end of this turn.\n\nAfter Resolution: Send to Graveyard.\n\nLore: \"The roots do not block the blow. They absorb it.\"\n\nDesign Notes: A defensive combat trick. Converts Verdant's attackers into unkillable walls for one battle. On a Thornback Beast (360/300 → 360/660) it forces a bad trade. Cheap and defensive.\n\n---\n"
+  },
+  {
+    "id": "DS-039",
+    "name": "Vault Lockdown",
+    "contributor": "DeepSeek",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **139** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Trap\n· Archetype: Cindervault\n· Rarity: Epic\n· AP Cost: 125 AP\n· Classification: Continuous Trap\n· Trigger: During your opponent's AP Phase, when they roll their four 0–250 dice.\n· Activation: During your opponent's AP Phase.\n\nEffect: Your opponent loses 75 AP after rolling. This effect applies every turn this card remains face-up.\n\nDuration: Continuous.\nUpkeep: Pay 50 AP during your Upkeep Phase, or this card is destroyed.\nAfter Resolution: Stays on field until removed.\n\nLore: \"The Vault does not seal doors. It seals time.\"\n\nDesign Notes: AP tax. 75 AP per turn is significant in a 500 AP economy — it's roughly 15% of their average income. Doubly powerful because the opponent must plan around the deficit. Balanced by the self-upkeep cost (50 AP per turn) — net drain is small but real, and the card is removable.\n\n---\n"
+  },
+  {
+    "id": "DS-042",
+    "name": "Emberfang Blade",
+    "contributor": "DeepSeek",
+    "type": "Relic",
+    "provenance": "original",
+    "rawText": "> Lottery number: **142** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Relic\n· Archetype: Ashen Court\n· Rarity: Rare\n· AP Cost: 100 AP\n· Classification: Equipment Relic\n· Equip Target: Any face-up \"Ashen Court\" monster you control.\n· Activation: Main Phase 1 or 2.\n\nEffect: The equipped monster gains 300 ATK. When the equipped monster destroys a monster by battle, inflict 120 damage to your opponent. If the equipped monster leaves the field, destroy this card.\n\nDuration: While equipped.\nAfter Resolution: Stays on the equipped monster.\n\nLore: \"The blade is older than the court. The court is older than the kingdom. The kingdom is ash.\"\n\nDesign Notes: Massive ATK boost on a cheap body. Turns Cinder Squire (180/120) into a 480/120 threat. The 120-damage trigger makes every kill profitable. Balanced by requiring a face-up Ashen Court monster and being removable.\n\n---\n"
+  },
+  {
+    "id": "DS-046",
+    "name": "Thornmantle",
+    "contributor": "DeepSeek",
+    "type": "Relic",
+    "provenance": "original",
+    "rawText": "> Lottery number: **146** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Relic\n· Archetype: Verdant Pact\n· Rarity: Rare\n· AP Cost: 100 AP\n· Classification: Equipment Relic\n· Equip Target: Any face-up \"Verdant Pact\" monster you control.\n· Activation: Main Phase 1 or 2.\n\nEffect: The equipped monster gains 180 DEF. When the equipped monster is attacked, inflict 120 damage to the attacking monster's controller after damage calculation. If the equipped monster leaves the field, destroy this card.\n\nDuration: While equipped.\nAfter Resolution: Stays on the equipped monster.\n\nLore: \"The forest's armor is made of wounds.\"\n\nDesign Notes: Defensive equipment with punishing reflect. On a Thornback Beast (360/300 → 360/480 with reflect 120+120=240 damage to attacker) it's a brutal attacker deterrent. Pairs perfectly with Rooted Defense.\n\n---\n"
+  },
+  {
+    "id": "DS-050",
+    "name": "Forgeheart Gear",
+    "contributor": "Gemini",
+    "type": "Relic",
+    "provenance": "original",
+    "rawText": "> Lottery number: **150** · Source: `card-candidates/deepseek/deepseek_AP1000_V2.md`\n\n· Type: Relic\n· Archetype: Cindervault\n· Rarity: Rare\n· AP Cost: 75 AP\n· Classification: Equipment Relic\n· Equip Target: Any face-up \"Cindervault\" monster you control.\n· Activation: Main Phase 1 or 2.\n\nEffect: The equipped monster gains 150 ATK. When the equipped monster destroys a monster by battle, gain 100 AP. If the equipped monster leaves the field, destroy this card.\n\nDuration: While equipped.\nAfter Resolution: Stays on the equipped monster.\n\nLore: \"Every kill feeds the engine. Every engine hungers for more.\"\n\nDesign Notes: AP-on-kill engine. On a Furnace Colossus (660/540 → 810/540 with gear) this becomes a relentless snowball. The 100 AP return is substantial. Balanced by requiring Cindervault monsters specifically (limiting splashability) and by being removable.\n\n## Gemini — 16 cards\n"
+  },
+  {
+    "id": "GEM-008",
+    "name": "Kindle the Pyre",
+    "contributor": "Gemini",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **158** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Spell\n￼ Archetype: Pyreborn\n￼ Rarity: Common\n￼ AP Cost: 100 AP\n￼ Classification: Normal\n￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 (tur başına bir kez). Hedef: Elindeki veya destendeki 1 \"Pyreborn\" kartı. Etki: 100 AP öde, seçilen \"Pyreborn\" kartını Graveyard'a gönder (desteden seçtiysen desteni karıştır) ve rakibine 150 HP hasar ver; eğer gönderilen kart bir Monster ise +75 AP kazan (maksimum 1500 AP sınırını aşamaz). Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.\n￼ Lore: Küçük bir kıvılcım, doğru rüzgârla koca bir orduyu uyandırabilir.\n￼ Design Notes: Net maliyeti yaratık gönderildiğinde yalnızca 25 AP'ye inen bu kart, ⁠GEM-003⁠ Special Summon koşulunu ve ⁠GEM-011⁠ mezarlık havuzunu ilk turdan hazırlamak için tasarlanmış verimli bir destek büyüsüdür.\n"
+  },
+  {
+    "id": "GEM-011",
+    "name": "Brazier of Rekindling",
+    "contributor": "Gemini",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **161** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Relic\n￼ Archetype: Pyreborn\n￼ Rarity: Epic\n￼ AP Cost: 225 AP (Activation), 150 AP (Effect)\n￼ Classification: Continuous\n￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 225 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Etki: Tur başına bir kez, Main Phase 1 sırasında Graveyard'ında en az 2 \"Pyreborn\" kartı varsa 150 AP ödeyerek Graveyard'ındaki 1 \"Pyreborn\" yaratığı eline alabilirsin (el sınırı 7 karttır). Bu açık Relic rakibin bir kart efektiyle yok edilirse rakibine 300 HP hasar ver. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.\n￼ Lore: Sönen küller bu sunakta toplandıkça ejderhaların nefesi asla tamamen dinmez.\n￼ Design Notes: Pyreborn'un kaynak tükenmesi zayıflığını telafi eden geç oyun motorudur. Her geri dönüşüm 150 AP gerektirdiği ve çağrılan yaratığın kendi AP maliyeti de ödeneceği için sonsuz geri çağırma döngüsü oluşturmaz.\n"
+  },
+  {
+    "id": "GEM-017",
+    "name": "Bulwark Formation",
+    "contributor": "Gemini",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **167** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Spell\n￼ Archetype: Aegis Citadel\n￼ Rarity: Common\n￼ AP Cost: 125 AP\n￼ Classification: Normal\n￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2. Hedef: Sahandaki açık tüm \"Aegis Citadel\" yaratıklar. Etki: 125 AP öde; sahandaki açık tüm \"Aegis Citadel\" yaratıklar rakibinin bir sonraki End Phase'ine kadar +400 DEF kazanır. Eğer şu anda Defense Position konumunda en az 2 yaratık kontrol ediyorsan 1 kart çek (el sınırı 7 karttır). Etki Süresi: Rakibin End Phase'ine kadar. Kullanım Sonrası: Graveyard'a gider.\n￼ Lore: Borazan tek bir nota çaldığında tüm tabur kalkanlarını birbirine kilitler.\n￼ Design Notes: Savunma duvarını geçici olarak yükselterek rakibi saldırı hesaplarında tuzağa düşürür veya tahtan kuruluyken kart avantajı sağlar.\n"
+  },
+  {
+    "id": "GEM-018",
+    "name": "Citadel's Decree",
+    "contributor": "Gemini",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **168** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Spell\n￼ Archetype: Aegis Citadel / Sacred Order\n￼ Rarity: Rare\n￼ AP Cost: 200 AP (Activation), 75 AP (Upkeep)\n￼ Classification: Continuous\n￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 200 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Bakım Maliyeti (Upkeep Phase): Her tur 75 AP öde veya bu kartı yok et (Graveyard'a gönder). Hedef: Sahandaki açık \"Aegis Citadel\" yaratıklar ve saldıran rakip. Etki: Rakibinin Attack Position konumundaki bir yaratığı senin Defense Position konumundaki \"Aegis Citadel\" yaratığına saldırdığında savunan yaratığın DEF değeri saldıranın ATK değerinden yüksekse, normal savaş farkı hasarına ek olarak rakibine 200 HP ek hasar ver (tur başına en fazla iki kez tetiklenir). Etki Süresi: Sahada kaldığı ve bakım maliyeti ödendiği sürece sürekli. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.\n￼ Lore: Sur kapısına saldıran her kılıç, kılıç sahibinin kendi zırhına geri döner.\n￼ Design Notes: Aegis Citadel'in pasif savunma stratejisini aktif bir HP eritme motoruna dönüştürür. Tur başına 2 tetiklenme sınırı ve 75 AP bakım bedeliyle dengelenmiştir.\n"
+  },
+  {
+    "id": "GEM-023",
+    "name": "Gravebound Reaper",
+    "contributor": "Gemini",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **173** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Monster\n￼ Archetype: Ashen Crypt / Undead\n￼ Rarity: Common\n￼ AP Cost: 200 AP (Summon), 100 AP (Effect)\n￼ ATK / DEF: 1100 / 850\n￼ Summon Method: Normal Summon\n￼ Summon Requirements: Main Phase 1 veya 2 sırasında 200 AP ödeyerek elden Normal Summon yapılır.\n￼ Effect: Graveyard'ındaki her 2 \"Ashen Crypt\" kartı için bu kart +100 ATK kazanır (en fazla +500 ATK, yani 1600 ATK). Tur başına bir kez, Main Phase 1 sırasında 100 AP ödeyerek aktive edilebilir: Destenden 1 \"Ashen Crypt\" kartını seçip Graveyard'a gönder, ardından desteni karıştır.\n￼ Lore: Tırpanı mezar taşlarına vurdukça kadim ölülerin gücü zırhına siner.\n￼ Design Notes: Kontrollü mezarlık hazırlığı ile 1600 ATK'a kadar ölçeklenen temel savaşçıdır.\n"
+  },
+  {
+    "id": "GEM-024",
+    "name": "Marrow Stitcher",
+    "contributor": "Gemini",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **174** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Monster\n￼ Archetype: Ashen Crypt / Spirits\n￼ Rarity: Rare\n￼ AP Cost: 225 AP (Summon), 150 AP (Effect)\n￼ ATK / DEF: 900 / 1100\n￼ Summon Method: Normal Summon\n￼ Summon Requirements: Main Phase 1 veya 2 sırasında 225 AP ödeyerek elden Normal Summon yapılır.\n￼ Effect: Tur başına bir kez, Main Phase 1 sırasında 150 AP ödeyip Graveyard'ındaki 1 \"Ashen Crypt\" yaratığını destenin en altına döndürerek aktive edilebilir: Graveyard'ından ATK değeri 900 veya daha düşük 1 \"Ashen Crypt\" Normal Summon yaratığını Defense Position konumunda Special Summon yap (tur başına 2 çağırma sınırına dahildir).\n￼ Lore: Parçalanmış kemikleri ipekten ruh iplikleriyle yeniden dikerek mezarlığı canlı tutar.\n￼ Design Notes: 20 kartlık destede deste tükenmesini önleyen en önemli mekaniklerden biridir. Bir yaratığı desteye geri koyup başka bir zayıf yaratığı sahaya çağırarak Tributer veya Ritual malzemesi oluşturur.\n"
+  },
+  {
+    "id": "GEM-029",
+    "name": "Crypt Mist",
+    "contributor": "Gemini",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **179** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Trap\n￼ Archetype: Ashen Crypt / Shadow\n￼ Rarity: Common\n￼ AP Cost: 125 AP\n￼ Classification: Normal\n￼ Trigger: Rakibinin bir yaratığı doğrudan saldırı veya senin \"Ashen Crypt\" yaratığına saldırı beyan ettiğinde.\n￼ Effect: Aktivasyon Zamanı: Saldırı beyanında (kurulduğu tur aktive edilemez). Hedef: Saldıran rakip yaratık. Etki: 125 AP öde; saldıran yaratığın ATK değeri End Phase'e kadar 500 azalır. Ayrıca aktive ettiğin anda Graveyard'ında en az 4 \"Ashen Crypt\" kartı varsa, bu savaş çözüldükten sonra rakibinin Battle Phase aşaması hemen sona erer. Etki Süresi: End Phase'e kadar. Kullanım Sonrası: Graveyard'a gider.\n￼ Lore: Mezarlıktan yükselen buz gibi sis, kılıçları ağırlaştırır ve hücumu boğar.\n￼ Design Notes: Erken oyunda tek bir savaşı lehe çevirirken, geç oyunda Graveyard dolu olduğunda tüm Battle Phase'i durdurarak hayatta kalma garantisi verir.\n"
+  },
+  {
+    "id": "GEM-034",
+    "name": "Starlight Conduit",
+    "contributor": "Gemini",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **184** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Monster\n￼ Archetype: Chronoweave / Celestial\n￼ Rarity: Rare\n￼ AP Cost: 300 AP (Summon), 100 AP (Effect)\n￼ ATK / DEF: 1250 / 1400\n￼ Summon Method: Special Summon\n￼ Summon Requirements: Sahanda başka bir açık \"Chronoweave\" kartın varsa, Main Phase 1 veya 2 sırasında 300 AP ödeyerek elinden Special Summon ile çağrılabilir (tur başına 2 çağırma sınırına dahildir).\n￼ Effect: Tur başına bir kez, Main Phase 1 veya 2 sırasında 100 AP ödeyerek aktive edilebilir: 1 kart çek, ardından elinden seçtiğin 1 kartı destenin en altına koy.\n￼ Lore: Yıldız ışığını yalnızca toplamaz; gereksiz anıları geleceğe erteleyip en parlak anı şimdiki zamana çeker.\n￼ Design Notes: Kart sayısını artırmadan el kalitesini iyileştirir ve 20 kartlık destede elde kalmış Ritual malzemelerini veya gereksiz parçaları aşağı atar.\n"
+  },
+  {
+    "id": "GEM-035",
+    "name": "Aurelia, Oracle of the Astrolabe",
+    "contributor": "Gemini",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **185** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Monster\n￼ Archetype: Chronoweave / Celestial\n￼ Rarity: Legendary\n￼ AP Cost: 525 AP (Summon), 150 AP (Effect), 200 AP (Negate)\n￼ ATK / DEF: 2200 / 2100\n￼ Summon Method: Ritual Summon\n￼ Summon Requirements: Yalnızca \"Codex of Celestial Alignment\" (⁠GEM-036⁠) büyüsü aktive edilerek, toplam AP çağırma maliyeti en az 350 AP olan yaratıkları elinden ve/veya sahandan feda edip 525 AP ödenerek elinden Ritual Summon yapılabilir (tur başına 2 çağırma sınırına dahildir).\n￼ Effect: Tur başına bir kez, Main Phase 1 sırasında 150 AP ödeyerek aktive edilebilir: Destenin en üstündeki 3 karta bak, 1 tanesini eline al (el sınırı 7 karttır), kalanları istediğin sırayla destenin üstüne veya altına yerleştir. Ayrıca düello başına bir kez, rakibin bir Trap kartı aktive ettiğinde 200 AP ödeyerek o Trap'in aktivasyonunu engelleyip Graveyard'a gönderebilirsin.\n￼ Lore: Kırk yıldızın kesişimini gören kâhin, pusuların henüz kurulmadan dağılacağını bilir.\n￼ Design Notes: Hem 2200/2100 dengeli istatistiklere sahip bir boss hem de tek kullanımlık Trap engelleme güvencesidir. Feda koşulunda toplam Summon AP maliyeti ≥ 350 AP şartı (⁠GEM-033⁠ + ⁠GEM-032⁠ gibi) Chronoweave'in yüksek/orta maliyetli yapısıyla örtüşür.\n"
+  },
+  {
+    "id": "GEM-036",
+    "name": "Codex of Celestial Alignment",
+    "contributor": "Gemini",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **186** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Spell\n￼ Archetype: Chronoweave / Celestial\n￼ Rarity: Rare\n￼ AP Cost: 100 AP\n￼ Classification: Normal\n￼ Effect: Aktivasyon Zamanı: Main Phase 1. Hedef: (A) seçeneğinde elindeki ve/veya sahandaki feda edilecek yaratıklar ile elindeki \"Aurelia, Oracle of the Astrolabe\" (⁠GEM-035⁠); (B) seçeneğinde destenin en üstündeki 4 kart. Etki: 100 AP öde ve iki seçenekten birini uygula: (A) Elinden ve/veya sahandan toplam Summon AP maliyeti en az 350 AP olan yaratıkları feda et ve 525 AP ödeyerek elindeki \"Aurelia, Oracle of the Astrolabe\" kartını Ritual Summon yap; VEYA (B) Elinde Aurelia yoksa destenin en üstündeki 4 kartı aç, içlerinden 1 \"Chronoweave\" Ritual yaratığı veya 1 \"Chronoweave\" Spell kartını eline al (el sınırı 7) ve kalanları destenin en altına koy. Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.\n￼ Lore: Kitabın sayfaları ya büyük yıldızın inişini mühürler ya da arayan göze yolu gösterir.\n￼ Design Notes: Tek başına çekildiğinde eldeki \"ölü kart\" sorununu tamamen ortadan kaldıran çift modlu Ritual büyüsüdür.\n"
+  },
+  {
+    "id": "GEM-039",
+    "name": "Temporal Paradox",
+    "contributor": "Gemini",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **189** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Trap\n￼ Archetype: Chronoweave\n￼ Rarity: Epic\n￼ AP Cost: 200 AP\n￼ Classification: Normal\n￼ Trigger: Rakibin bir saldırı beyan ettiğinde veya bir Spell/Trap efekti aktive ettiğinde, senin rezervinde aktivasyon bedeli ödendikten sonra en az 250 AP kalabiliyorsa (aktivasyon öncesi en az 450 AP).\n￼ Effect: Aktivasyon Zamanı: Tepki penceresinde (kurulduğu tur aktive edilemez). Hedef: Tetikleyen rakip saldırısı veya Spell/Trap kartı ile rakibin bir sonraki AP Phase aşaması. Etki: 200 AP öde; o saldırıyı veya Spell/Trap efektini engelle (Spell/Trap ise Graveyard'a gönder). Ek olarak, rakibinin bir sonraki AP Phase aşamasında atacağı dört zarın toplamı 200 AP azalır (sonuç en az 0 olur). Etki Süresi: Bir sonraki rakip AP Phase'ine kadar. Kullanım Sonrası: Graveyard'a gider.\n￼ Lore: Zaman çizgisi büküldüğünde hamle hiç yapılmamış sayılır, ama bedeli ertesi sabah ödenir.\n￼ Design Notes: Hem bir hamleyi durdurur hem de rakibin sıradaki ekonomisini 200 AP kırpar. Çalışabilmesi için aktivasyon sonrası en az 250 AP rezerv şartı taşıdığından oyuncuyu tüm AP'sini turunda harcamamaya iter.\n"
+  },
+  {
+    "id": "GEM-044",
+    "name": "Hexblade Phantom",
+    "contributor": "Gemini",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **194** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Monster\n￼ Archetype: Veilthorn / Spirits\n￼ Rarity: Rare\n￼ AP Cost: 325 AP (Summon), 100 AP (Effect)\n￼ ATK / DEF: 1400 / 950\n￼ Summon Method: Special Summon\n￼ Summon Requirements: Rakibinin Spell / Trap / Relic Zone alanında en az 1 açık Continuous kart varsa (veya rakibin 500 AP ya da daha fazla rezerve sahipse), Main Phase 1 veya 2 sırasında 325 AP ödeyerek elinden Special Summon yapabilirsin (tur başına 2 çağırma sınırına dahildir).\n￼ Effect: Tur başına bir kez, Main Phase 1 sırasında 100 AP ödeyerek aktive edilebilir: Rakibinin sahasındaki 1 açık Continuous Spell veya Continuous Relic kartını hedefle; o kartın tüm efektlerini bir sonraki Draw Phase'ine kadar etkisizleştir (negate).\n￼ Lore: Başkasının kurduğu kalıcı efsunların arasından sızıp mühürlerini tek dokunuşla dondurur.\n￼ Design Notes: Pyreborn, Aegis Citadel ve Chronoweave'in sürekli arka alan motorlarını (⁠GEM-007⁠, ⁠GEM-018⁠, ⁠GEM-038⁠, ⁠GEM-041⁠) geçici olarak susturan karşı-strateji (tech) yaratığıdır.\n"
+  },
+  {
+    "id": "GEM-046",
+    "name": "Briar Snare",
+    "contributor": "Gemini",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **196** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Trap\n￼ Archetype: Veilthorn / Nature\n￼ Rarity: Common\n￼ AP Cost: 100 AP\n￼ Classification: Normal\n￼ Trigger: Rakibin Attack Position konumunda bir yaratığı Normal Summon veya Special Summon ile çağırdığında.\n￼ Effect: Aktivasyon Zamanı: Çağırma çözüldükten hemen sonra (kurulduğu tur aktive edilemez). Hedef: Yeni çağrılan rakip yaratık. Etki: 100 AP öde; hedef yaratığı Defense Position konumuna çevir (bu tur tekrar pozisyon değiştiremez) ve rakibine 150 HP hasar ver. Etki Süresi: Pozisyon değişimi kalıcıdır, kilitleme End Phase'e kadardır. Kullanım Sonrası: Graveyard'a gider.\n￼ Lore: Atılan ilk adımın altında uyanan dikenler, hücuma geçecek ayağı daha yerdeyken bağlar.\n￼ Design Notes: Yeni çağrılan yaratığın aynı tur saldırabilme kuralını düşük AP maliyetle sekteye uğratan temel kontrol tuzağıdır.\n"
+  },
+  {
+    "id": "GEM-048",
+    "name": "Mirror of Shattered Pacts",
+    "contributor": "Meta AI",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **198** · Source: `card-candidates/gemini/gemini50card_AP1000_V2.md`\n\n￼ Type: Trap\n￼ Archetype: Veilthorn / Shadow\n￼ Rarity: Epic\n￼ AP Cost: 225 AP (or 350 AP same-turn exception)\n￼ Classification: Normal\n￼ Trigger: Rakibin bir Normal Spell veya Normal Relic kartı aktive ettiğinde.\n￼ Effect: Aktivasyon Zamanı: Normal şartlarda kurulduğu tur aktive edilemez; ancak açık kural istisnası olarak +5 ek AP ödeyerek (toplam 350 AP) VEYA elinden 1 \"Veilthorn\" kartı atarak (225 AP + 1 atım) kurulduğu tur içinde de elinden/sahadan aktive edilebilir. Hedef: Rakibin aktive ettiği Normal Spell veya Normal Relic. Etki: 225 AP öde; hedef kartın aktivasyonunu engelle, onu Graveyard'a gönder ve rakibine 300 HP hasar ver. Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.\n￼ Lore: Kırılan ayna yalnızca büyüyü yutmaz, anlaşmayı yapanın yüzünü de keser.\n￼ Design Notes: Fusion (⁠GEM-006⁠) ve Ritual (⁠GEM-027⁠, ⁠GEM-036⁠) büyülerini durdurabilen yüksek risk-ödül engelleme tuzağıdır. Kurulduğu tur kullanılabilme istisnası, ağır ek bedelle (+125 AP veya kart kaybı) suistimale kapatılmıştır.\n\n## Meta AI — 14 cards\n"
+  },
+  {
+    "id": "MA-001",
+    "name": "Ember Squire",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **201** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-001 Ember Squire* - Common 150 AP 900/1200 - Equipment ile +300 ATK, yok olursa kart çek\n"
+  },
+  {
+    "id": "MA-005",
+    "name": "Frostveil Wallkeeper",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **205** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-005 Frostveil Wallkeeper* - Rare 300 AP 600/2600 - Frost'lular saldıramaz\n"
+  },
+  {
+    "id": "MA-009",
+    "name": "Ashen Lich Marrow",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **209** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-009 Ashen Lich Marrow* - Epic Ritual 650 AP 2000/2000 - Her End Phase Graveyard'dan kart ekle\n"
+  },
+  {
+    "id": "MA-010",
+    "name": "Aetheric Acolyte",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **210** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-010 Aetheric Acolyte* - Common 175 AP 1000/1000 - Tribute olunca 250 AP verir\n"
+  },
+  {
+    "id": "MA-014",
+    "name": "Pactbound Scholar",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **214** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-014 Pactbound Scholar* - Rare 325 AP 1200/1500 - 400 HP -> 200 AP\n"
+  },
+  {
+    "id": "MA-016",
+    "name": "Ashen Drake Whelp",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **216** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-016 Ashen Drake Whelp* - Common 200 AP 1200/900 - Yok olunca deckten Dragon'u mezara\n"
+  },
+  {
+    "id": "MA-018",
+    "name": "Gravebound Ferryman",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **218** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-018 Gravebound Ferryman* - Common 225 AP 1100/1300 - Graveyard'dan Common arar\n"
+  },
+  {
+    "id": "MA-020",
+    "name": "Void Hound",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **220** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-020 Void Hound* - Common 175 AP 1300/700 - 300 HP öde engellenemez direct\n"
+  },
+  {
+    "id": "MA-026",
+    "name": "Ashen Pact Scroll",
+    "contributor": "Meta AI",
+    "type": "Spell",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **226** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-026 Ashen Pact Scroll* - Rare Spell 500 AP Fusion - Void+Aetheric ise yok edilemez\n"
+  },
+  {
+    "id": "MA-032",
+    "name": "Void Bargain",
+    "contributor": "Meta AI",
+    "type": "Spell",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **232** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-032 Void Bargain* - Epic Spell 0 AP - 1200 HP -> 550 AP + kart, o tur Battle yok\n"
+  },
+  {
+    "id": "MA-034",
+    "name": "Shatter Relic",
+    "contributor": "Meta AI",
+    "type": "Spell",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **234** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-034 Shatter Relic* - Rare Spell 175 AP - Relic/Continuous yok et + draw\n"
+  },
+  {
+    "id": "MA-038",
+    "name": "Aetheric Counter Seal",
+    "contributor": "Meta AI",
+    "type": "Spell",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **238** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-038 Aetheric Counter Seal* - Epic Trap 400 AP - Spell/Relic negate + 200 AP kaybettir\n"
+  },
+  {
+    "id": "MA-046",
+    "name": "Grave Titan",
+    "contributor": "Meta AI",
+    "type": "Unknown",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **246** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-046 Grave Titan* - Epic Special 875 AP 2700/2300 - Rakip mezar banish + 100_hasar\n"
+  },
+  {
+    "id": "MA-048",
+    "name": "Rite of Celestial Judgment",
+    "contributor": "Qwen",
+    "type": "Spell",
+    "provenance": "revised",
+    "rawText": "> Lottery number: **248** · Source: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`\n> **Source status:** Compact summary only; full card text is not present in the repository's V2 file.\n\n*MA-048 Rite of Celestial Judgment* - Epic Ritual Spell 700 AP - Solen için, 3000 altıysa -200 AP\n\n## Qwen — 18 cards\n"
+  },
+  {
+    "id": "QW-005",
+    "name": "Ashborn Ember Pact",
+    "contributor": "Qwen",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **255** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Spell (Normal)Archetype: AshbornRarity: CommonAP Cost: 150 APEffect:\nKendi sahandaki bir Ashborn yaratığını feda et. Rakibin sahasındaki bir yaratığı yok et. Yok edilen yaratığın ATK değeri feda edilen yaratığın ATK değerinden yüksekse, aradaki farkın yarısı kadar (aşağı yuvarla) rakip HP kaybeder.Kullanım sonrası Graveyard'a gider.Lore:\n\"Kül, küle. Ateş, ateşe. Anlaşma mühürlendi.\"Design Notes:\nAshborn'un temel removal büyüsü. Eşit veya düşük ATK'lı bir hedefi temizlerken ek maliyet yok; daha güçlü bir hedefi alırken ek HP hasarı ödersiniz. 150 AP düşük bir maliyet, ancak bir yaratık feda etmek şartı dengeyi sağlar. Aggro destede Cinderling feda ederek 600-800 ATK'lı bir yaratığı temizleyebilirsiniz.\n"
+  },
+  {
+    "id": "QW-007",
+    "name": "Ashen Crown",
+    "contributor": "Qwen",
+    "type": "Relic",
+    "provenance": "original",
+    "rawText": "> Lottery number: **257** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Relic (Equipment)Archetype: Ashborn / RoyalRarity: EpicAP Cost: 500 AP (aktivasyon + kuşanma)Equip Target: Yalnızca bir Ashborn yaratığına takılabilir.Effect:\nKuşanan yaratığın ATK ve DEF değerleri +400 artar.\nKuşanan yaratık yok edildiğinde, rakip oyuncu 500 HP kaybeder.\nKuşanan yaratık sahadan ayrıldığında (yok edilme, ele dönüş, deste altına gömülme vb.) bu Relic Graveyard'a gider.\nTur başına 1 kez: 100 AP öde, kuşanan yaratık bu tur +200 ek ATK kazanır.Lore:\nKüllerin kralının tacı. Takan kişi alevle taçlanır; düşen kişi, düşmanını da beraberinde yakar.Design Notes:\nAshborn'un ekipman Relic'i. +400 ATK/DEF önemli bir bonus. Yok edilme cezası (500 HP), rakibin bu yaratığı öldürme kararını zorlaştırır. Ancak Equipment Relic bir slot işgal eder ve yaratık yok olursa Relic de kaybedilir. 500 AP maliyeti, ortalama bir turun tamamına eşittir.\n"
+  },
+  {
+    "id": "QW-010",
+    "name": "Voidweaver Eclipse Serpent",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **260** · Source: `card-candidates/qwen/qwen50.md`\n\nType: MonsterArchetype: Voidweaver / ShadowRarity: EpicAP Cost: 750 AP (çağırma)ATK / DEF: 1600 / 1100Summon Method: Special SummonSummon Requirements: Kendi elinden 1 Voidweaver yaratığını at (discard) + 750 AP öde. Bu kart Special Summon olarak çağrılır; Normal Summon hakkını kullanmaz.Effect:\nSummon Effect: Çağrıldığında, rakibin elini gör ve elinden 1 kart seçip Graveyard'a at.\nQuick Effect (rakibin turunda, 1 kez): 200 AP öde. Bu tur rakibin bir yaratığının efektini iptal et. Bu efekt yalnızca rakibin bir efekt aktive ettiğinde tetiklenebilir.Lore:\nGüneşin yutulduğu anda doğan yılan, ışığın olmadığı yerde hüküm sürer. Bakışı, iradeyi siler.Design Notes:\nVoidweaver'ın büyük tehdidi. El atma + efekt iptal kombinasyonu, kontrol stratejisini tamamlar. 750 AP + 1 kart discard ciddi maliyet. Quick Effect, rakibin sürpriz efektlerini bozar. 1600 ATK, doğrudan saldırıda 3000 HP'nin yarısından fazlasını götürür.\n"
+  },
+  {
+    "id": "QW-013",
+    "name": "Mirror of Unmaking",
+    "contributor": "Qwen",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **263** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Relic (Quick)Archetype: VoidweaverRarity: RareAP Cost: 350 AP (aktivasyon)Effect:\nQuick Relic – Aktivasyon Penceresi: Rakip bir Spell veya Trap kartı aktive ettiğinde, o efekt çözülmeye başlamadan önce aktive edilebilir.\nRakibin aktive ettiği Spell veya Trap'ın efektini iptal et ve o kartı Graveyard'a gönder. Ardından kendi elinden 1 kartı Graveyard'a at (zorunlu maliyet).\nKullanım sonrası Graveyard'a gider.Lore:\nHiçliği yansıtan ayna, büyüyü kendi üzerine çevirir. Aynaya bakan büyü, kendini görür ve yok olur.Design Notes:\nVoidweaver'ın counter aracı. Spell/Trap iptal eder ancak 1 kart discard zorunlu maliyeti var. Quick Relic olması, rakibin turunda tepki verebilmesini sağlar. 350 AP + 1 kart, güçlü bir counter için makul bedel.\n"
+  },
+  {
+    "id": "QW-016",
+    "name": "Tidewrought Leviathan",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **266** · Source: `card-candidates/qwen/qwen50.md`\n\nType: MonsterArchetype: Tidewrought / WaterRarity: LegendaryAP Cost: 1200 AP (çağırma)ATK / DEF: 2800 / 2400Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 2 Tidewrought yaratığı feda et + 1200 AP öde.Effect:\nPassive: Bu yaratık sahada olduğu sürece, rakip yaratıklarının ATK değerleri -300 azalır (minimum 0).\nSummon Effect: Çağrıldığında, rakibin sahasındaki tüm yaratıkları Defense Position'a çevir.\nQuick Effect (tur başına 1 kez): 300 AP öde. Bu tur bu yaratık bir ek saldırı yapabilir.Lore:\nOkyanusun dibinde uyuyan kadim varlık uyandığında, gelgitler yön değiştirir. Onun gölgesi, kıyıları yutar.Design Notes:\nTidewrought'un nihai silahı. 2800 ATK ile 3000 HP'nin neredeyse tamamını tek vuruşta alır. -300 ATK aurası, rakibin tüm yaratıklarını zayıflatır. Ancak 1200 AP + 2 yaratık fedası çok ağır bir maliyet; oyunun geç döneminde oynanabilir. Ek saldırı 300 AP ile mümkün ama toplam yatırım çok yüksek.\n"
+  },
+  {
+    "id": "QW-017",
+    "name": "Riptide Shift",
+    "contributor": "Qwen",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **267** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Spell (Normal)Archetype: TidewroughtRarity: CommonAP Cost: 150 APEffect:\nRakibin sahasındaki bir yaratığı hedef al. O yaratığı Defense Position'a çevir ve ATK değerini bir sonraki turunun sonuna kadar -400 azalt. Eğer yaratık zaten Defense Position'daysa, yalnızca -400 ATK efekti uygulanır.Kullanım sonrası Graveyard'a gider.Lore:\nAkıntı yön değiştirdiğinde, en güçlü yüzücü bile sürüklenir.Design Notes:\nTidewrought tempo büyüsü. Rakibin saldırı hazırlığını bozar. -400 ATK, 3000 HP ölçeğinde anlamlı bir azalma. 150 AP ucuz. Tek hedefli olması sınırlılık.\n"
+  },
+  {
+    "id": "QW-019",
+    "name": "Tidewrought Current",
+    "contributor": "Qwen",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **269** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Spell (Continuous)Archetype: TidewroughtRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:\nSahada kaldığı sürece:Kendi Tidewrought yaratıklarının DEF değerleri +200 artar.Rakip, Battle Phase'de en fazla 2 yaratıkla saldırı yapabilir (normalde her yaratık bir kez saldırabilir; bu kart toplam saldırı sayısını 2 ile sınırlar).Kendi Main Phase'inde 100 AP ödeyerek bir Tidewrought yaratığının konumunu değiştirebilirsin (tur başına 1 kez).Lore:\nAkıntı hiç durmaz. Onun ritmine uyanlar korunur; karşı koyanlar sürüklenir.Design Notes:\nTidewrought'un sürekli alan kontrolü. DEF bonusu + saldırı sınırlaması güçlü bir savunma paketi. 50 AP upkeep, uzun vadede AP ekonomisini zorlar. Rakibin bu kartı yok etmesi (Nullmage, removal spell) öncelikli hedef olur.\n"
+  },
+  {
+    "id": "QW-020",
+    "name": "Iron Covenant Automaton",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **270** · Source: `card-candidates/qwen/qwen50.md`\n\nType: MonsterArchetype: Iron Covenant / ConstructsRarity: CommonAP Cost: 200 AP (çağırma)ATK / DEF: 500 / 500Summon Method: Normal SummonSummon Requirements: Yok.Effect:\nBu yaratık sahada olduğu sürece, kendi Equipment Relic kartlarının aktivasyon AP maliyeti 50 azalır (minimum 0'a düşmez).\nBu yaratık yok edildiğinde, kendi sahandaki bir Equipment Relic'i Graveyard'a göndermek yerine eline geri alabilirsin.Lore:\nDemir antlaşmanın ilk ürünü. Basit, dayanıklı ve sadık. Efendisinin silahını asla yere düşürmez.Design Notes:\nIron Covenant'un temel sinerji kartı. Equipment Relic maliyetini düşürür ve yok edildiğinde Relic'i kurtarır. Tek başına 500/500 ortalama; asıl değeri ekipman desteğinde.\n"
+  },
+  {
+    "id": "QW-021",
+    "name": "Iron Covenant Forge Warden",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **271** · Source: `card-candidates/qwen/qwen50.md`\n\nType: MonsterArchetype: Iron Covenant / ConstructsRarity: RareAP Cost: 450 AP (çağırma)ATK / DEF: 900 / 1000Summon Method: Normal SummonSummon Requirements: Yok.Effect:\nMain Phase Effect (tur başına 1 kez): 150 AP öde. Kendi Graveyard'ındaki bir Equipment Relic kartını eline geri al.\nPassive: Bu yaratık bir Equipment Relic kuşanmışsa, ATK ve DEF değerleri +200 artar.Lore:\nOcağın bekçisi, dövülmüş çeliği tanır. Onun ellerinde her silah ikinci bir hayat bulur.Design Notes:\nIron Covenant'un geri dönüşüm motoru. Graveyard'dan Equipment Relic kurtarır. Equipment kuşandığında 1100/1200 olur; sağlam bir orta oyun yaratığı. 150 AP geri alma maliyeti düşük.\n"
+  },
+  {
+    "id": "QW-023",
+    "name": "Forge Ignition",
+    "contributor": "Qwen",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **273** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Spell (Normal)Archetype: Iron CovenantRarity: CommonAP Cost: 200 APEffect:\nKendi sahandaki bir yaratığı hedef al. O yaratığa kendi elinden bir Equipment Relic kuşan (normal kuşanma AP maliyetini öde). Ardından o yaratığın ATK değerini bu tur +300 artır.Kullanım sonrası Graveyard'a gider.Lore:\nOcağın ateşi yandığında, demir şekil alır. Şekil, güce dönüşür.Design Notes:\nIron Covenant'un tempo büyüsü. Equipment kuşanma + geçici ATK artışı. 200 AP + Equipment'ın kendi maliyeti toplam yatırım. Savaş öncesi kullanılarak beklenmedik hasar oluşturulabilir.\n"
+  },
+  {
+    "id": "QW-024",
+    "name": "Iron Covenant Warplate",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **274** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Relic (Equipment)Archetype: Iron CovenantRarity: CommonAP Cost: 200 AP (kuşanma)Equip Target: Herhangi bir Monster'a takılabilir.Effect:\nKuşanan yaratığın ATK ve DEF değerleri +300 artar.\nKuşanan yaratık yok edildiğinde bu Relic Graveyard'a gider.\nKuşanan yaratık sahadan başka bir şekilde ayrılırsa (ele dönüş, deste altına gömülme vb.) bu Relic de Graveyard'a gider.Lore:\nAntlaşma ocaklarında dövülmüş zırh. Giyeni demir gibi sert, demir gibi soğuk yapar.Design Notes:\nBasit ama etkili Equipment Relic. +300 ATK/DEF, 3000 HP ölçeğinde anlamlı. 200 AP kuşanma maliyeti düşük. Iron Covenant sinerjisiyle daha da ucuzlar. Herhangi bir yaratığa takılabilmesi esneklik sağlar.\n"
+  },
+  {
+    "id": "QW-027",
+    "name": "Gravebound Wraith Lord",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **277** · Source: `card-candidates/qwen/qwen50.md`\n\nType: MonsterArchetype: Gravebound / UndeadRarity: EpicAP Cost: 650 AP (çağırma)ATK / DEF: 1400 / 1000Summon Method: Special SummonSummon Requirements: Kendi Graveyard'ından 2 Gravebound yaratığı sürgün et (oyundan çıkar) + 650 AP öde.Effect:\nSummon Effect: Çağrıldığında, kendi Graveyard'ından 1 Gravebound yaratığını Defense Position'da Special Summon et. Bu summon, tur başına 2 çağırma sınırına dahil edilmez.\nPassive: Kendi Graveyard'ında her Gravebound kartı için bu yaratığın ATK değeri +100 artar (maksimum +500).Lore:\nÖlülerin lordu, tahtını kemiklerden inşa eder. Her sadık kul, onun gücüne güç katar.Design Notes:\nGravebound'un merkezi. Graveyard'dan yaratık geri getirir ve Graveyard büyüklüğüne göre güçlenir. 650 AP + 2 kart sürgünü ciddi maliyet. Maksimum +500 ATK ile 1900 ATK'ye ulaşabilir. Special Summon sınırını aşan efekti güçlü; bu nedenle çağırma maliyeti yüksek tutuldu.\n"
+  },
+  {
+    "id": "QW-028",
+    "name": "Gravebound Bone Colossus",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **278** · Source: `card-candidates/qwen/qwen50.md`\n\nType: MonsterArchetype: Gravebound / UndeadRarity: RareAP Cost: 500 AP (çağırma)ATK / DEF: 1100 / 1300Summon Method: Tribute SummonSummon Requirements: Kendi sahandan 1 Gravebound yaratığı feda et + 500 AP öde.Effect:\nPassive: Bu yaratık yok edildiğinde, Graveyard'a gitmek yerine kendi sahana face-down Defense Position'da geri döner. Bu efekt yalnızca bir kez kullanılabilir; ikinci yok edilişte normal şekilde Graveyard'a gider.\nMain Phase Effect (tur başına 1 kez): 100 AP öde. Kendi Graveyard'ındaki bir Monster kartını hedef al ve onu sürgün et (oyundan çıkar). Bu yaratığın DEF değerini sürgün edilen kartın DEF değeri kadar artır (tur sonuna kadar).Lore:\nKemiklerden örülmüş dev, yıkıldığında yeniden ayağa kalkar. Ölüm, onun için yalnızca bir duraksamadır.Design Notes:\nGravebound'un dayanıklı tankı. Bir kez yok edilmeye karşı dirençli. DEF manipülasyonu ile geçici olarak çok yüksek DEF'e ulaşabilir. 500 AP + 1 fedâ maliyeti orta düzey.\n"
+  },
+  {
+    "id": "QW-029",
+    "name": "Rite of Unburial",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **279** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Spell (Normal)Archetype: GraveboundRarity: RareAP Cost: 350 APEffect:\nKendi Graveyard'ından ATK değeri 800 veya altında olan bir Monster'ı Special Summon et. Bu summon, tur başına 2 çağırma sınırına dahil edilmez. Çağrılan yaratık bu tur saldırı yapamaz.Kullanım sonrası Graveyard'a gider.Lore:\nToprak açılır, kemikler yürür. Ölüm, bir son değil; bir virgüldür.Design Notes:\nGravebound'un temel geri dönüş büyüsü. 800 ATK sınırı, büyük yaratıkları geri getirmeyi engeller. Saldırı yasağı, hemen savaş avantajı sağlamasını önler. 350 AP makul. Summon sınırını aşması güçlü; bu nedenle ATK sınırı ve saldırı yasağı ile dengelenir.\n"
+  },
+  {
+    "id": "QW-035",
+    "name": "Divine Sanction",
+    "contributor": "Qwen",
+    "type": "Spell",
+    "provenance": "original",
+    "rawText": "> Lottery number: **285** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Spell (Normal)Archetype: Celestial OrderRarity: RareAP Cost: 300 APEffect:\nRakibin sahasındaki ATK değeri en yüksek yaratığı hedef al. O yaratığı yok et. Rakip, yok edilen yaratığın ATK değerinin üçte biri kadar (aşağı yuvarla) HP kaybeder.\nEğer kendi sahanızda bir Celestial Order yaratığı varsa, buSpell'in AP maliyeti 100 azalır (200 AP olur).Kullanım sonrası Graveyard'a gider.Lore:\nIşık, adaleti sorgulamaz. Yalnızca uygular.Design Notes:\nCelestial Order'un removal büyüsü. En yüksek ATK'lı hedefi alır; rakibin en büyük tehdidini temizler. ATK/3 HP hasarı ek bir avantaj. Celestial Order yaratığı varsa maliyet düşer; arketip sinerjisi. 300 AP makul.\n"
+  },
+  {
+    "id": "QW-043",
+    "name": "Ashen Veil",
+    "contributor": "Qwen",
+    "type": "Trap",
+    "provenance": "original",
+    "rawText": "> Lottery number: **293** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Trap (Normal)Archetype: Nötr / ShadowRarity: CommonAP Cost: 150 AP (kurma maliyeti)Trigger: Kendi yaratığın bir rakip yaratığın saldırısına hedef olduğunda aktive edilebilir.Effect:\nSaldırıyı iptal et. Hedef alınan yaratığı face-down Defense Position'a çevir. Rakip bu tur o yaratığa tekrar saldırı yapamaz.\nÇözülme sonrası Graveyard'a gider.Lore:\nKül perdesi iner. Görünmez olan, vurulamaz.Design Notes:\nBasit savunma tuzağı. Saldırıyı iptal eder ve yaratığı gizler. Face-down konum, rakibin o yaratığın ne olduğunu tekrar öğrenmesini gerektirir. 150 AP ucuz. Ancak yalnızca bir saldırıyı durdurur ve yaratığı korur, yok etmez.\n"
+  },
+  {
+    "id": "QW-045",
+    "name": "Fae Whisperwind",
+    "contributor": "Qwen",
+    "type": "Monster",
+    "provenance": "original",
+    "rawText": "> Lottery number: **295** · Source: `card-candidates/qwen/qwen50.md`\n\nType: MonsterArchetype: Fae / NatureRarity: RareAP Cost: 300 AP (çağırma)ATK / DEF: 500 / 600Summon Method: Normal SummonSummon Requirements: Yok.Effect:\nMain Phase Effect (tur başına 1 kez): 150 AP öde. Kendi destenin en üst 3 kartına bak. Birini eline al, birini destenin en altına yerleştir, birini Graveyard'a gönder.\nPassive: Bu yaratık sahada olduğu sürece, kendi Normal Spell kartlarının AP maliyeti 50 azalır (minimum 0'a düşmez).Lore:\nRüzgârın fısıltısını duyan peri, yaprakların arasından geleceği okur. \"Şunu al, bunu bırak,\" der.Design Notes:\nDeste filtreleme ve Spell maliyeti indirimi. 150 AP ile desteyi tarar; istediğini alır, istemediğini atar. Spell maliyeti indirimi, Spell ağırlıklı destelerde değerli. 500/600 savaş için zayıf; tamamen utility.\n"
+  },
+  {
+    "id": "QW-046",
+    "name": "Alchemist's Crucible",
+    "contributor": "Qwen",
+    "type": "Relic",
+    "provenance": "original",
+    "rawText": "> Lottery number: **296** · Source: `card-candidates/qwen/qwen50.md`\n\nType: Relic (Continuous)Archetype: AlchemyRarity: RareAP Cost: 300 AP (aktivasyon)Upkeep: Tur başına 50 AP. Ödenmezse bu kart yok edilir.Effect:\nSahada kaldığı sürece:Kendi Main Phase'inde 200 AP öde ve elinden 1 kartı sürgün et (oyundan çıkar). 1 kart çek. (Tur başına 1 kez.)Kendi End Phase'inde, bu tur sürgün edilen kart sayısını say. 2 veya daha fazla kart sürgün edildiyse, 100 HP geri kazan.Lore:\nSimyacının potası, her şeyi dönüştürür. Kül altına, kart bilgiye, bilgi güce.Design Notes:\nEl döngüsü ve sürgün sinerjisi. 200 AP ile bir kartı sürgün edip yenisini çekmek, el kalitesini artırır. Sürgün edilen kartlar Graveyard'a gitmediği için Graveyard etkileşimli kartlarla çelişmez. Upkeep 50 AP makul. End Phase HP kazancı küçük bir bonus.\n"
+  }
+]
