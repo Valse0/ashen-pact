@@ -1,5 +1,5 @@
 Ashen-Pact — Bağımsız 50 Kartlık Koleksiyon Tasarımı
-Bu belge, iki oyunculu fantastik kart düellosu oyunu Ashen-Pact için güncellenmiş 3000 HP başlangıç canı, four 0–250 dice zar tabanlı Action Point (AP) ekonomisi ve 20 kartlık deste yapısına göre sıfırdan tasarlanmış, ⁠GEM-001⁠ ile ⁠GEM-050⁠ arasında numaralandırılmış tam 50 özgün karttan oluşan eksiksiz koleksiyon tasarımını (⁠50_CARDS.md⁠) sunmaktadır. Koleksiyon; 23 Monster, 11 Spell, 7 Trap ve 9 Relic kartından oluşmakta olup beş ana arketip (Pyreborn, Aegis Citadel, Ashen Crypt, Chronoweave, Veilthorn) ile bunları birbirine bağlayan ikincil tematik etiketler (Dragons, Warriors, Sacred Order, Undead, Celestial, Alchemy, Shadow, Curses) etrafında yapılandırılmıştır. Tüm kartların temel AP maliyetleri 3 ile 600 AP aralığında, yaratıkların ATK ve DEF istatistikleri ise 400 ile 2500 aralığında dengelenmiştir.
+Bu belge, iki oyunculu fantastik kart düellosu oyunu Ashen-Pact için güncellenmiş 3000 HP başlangıç canı, four 0–250 dice zar tabanlı Action Point (AP) ekonomisi ve 20 kartlık deste yapısına göre sıfırdan tasarlanmış, ⁠GEM-001⁠ ile ⁠GEM-050⁠ arasında numaralandırılmış tam 50 özgün karttan oluşan eksiksiz koleksiyon tasarımını (⁠50_CARDS.md⁠) sunmaktadır. Koleksiyon; 23 Monster, 11 Spell, 7 Trap ve 9 Relic kartından oluşmakta olup beş ana arketip (Pyreborn, Aegis Citadel, Ashen Crypt, Chronoweave, Veilthorn) ile bunları birbirine bağlayan ikincil tematik etiketler (Dragons, Warriors, Sacred Order, Undead, Celestial, Alchemy, Shadow, Curses) etrafında yapılandırılmıştır. Tüm kartların temel AP maliyetleri 75 ile 600 AP aralığında, yaratıkların ATK ve DEF istatistikleri ise 400 ile 2500 aralığında dengelenmiştir.
 3000 HP ölçeği, 4000 LP ile oynanan Speed Duel ve Duel Links formatlarına ilişkin strateji analizlerinde de gözlemlendiği üzere agresif saldırıları ve doğrudan can hasarını (burn) hızla belirleyici kılar. Bu nedenle koleksiyon, tek turda 3000 HP'yi sıfırlayabilecek kontrolsüz komboları (OTK) ve Yu-Gi-Oh benzeri oyunlarda avantaj patlamasına yol açtığı topluluk tartışmalarında vurgulanan "tur başına bir kez" (HOPT) kısıtı eksikliklerini önleyecek biçimde tasarlanmıştır. Aynı zamanda 20 kartlık ince destelerde Ritual ve Fusion gibi çok parçalı çağırma yöntemlerinin "ölü çekim" (dead draw) yüzünden tıkanmasını engellemek için arama, esnek çağırma alanı ve mezarlık geri dönüşüm mekanikleri doğrudan kart metinlerine yerleştirilmiştir. [1][2][3][4][5]
 Temel kurallarda yer almayan ancak kart metinlerinin çalışabilmesi için zorunlu olan alan ve zamanlama boşlukları (örneğin Fusion yaratıkların 20 kartlık destede mi yoksa ayrı bir alanda mı duracağı, Quick Relic aktivasyon penceresi ve Tribute Summon'ın Normal Summon hakkını kullanıp kullanmadığı) son bölümde açıkça varsayım olarak tanımlanmıştır. Aşağıdaki yedi bölüm, koleksiyonun tasarım metodolojisinden tek tek 50 kartın tam şablonlarına ve denge analizine kadar tüm yapıyı kapsamlı biçimde sunmaktadır.
 1. Tasarım Yaklaşımı
@@ -57,17 +57,17 @@ Arketip liderleri (4 boss yaratık ve 1 kader Relic'i)
 Normal Summon
 11
 %47.8 (Yaratık)
-4–250 AP aralığında güvenilir erken oyun kurulumu
+100–250 AP aralığında güvenilir erken oyun kurulumu
 Çağırma Yöntemi
 Special Summon
 4
 %17.4 (Yaratık)
-Koşula bağlı 11–325 AP tempo genişlemesi
+Koşula bağlı 275–325 AP tempo genişlemesi
 Çağırma Yöntemi
 Tribute Summon
 4
 %17.4 (Yaratık)
-16–475 AP orta/geç oyun saha kırıcıları
+400–475 AP orta/geç oyun saha kırıcıları
 Çağırma Yöntemi
 Fusion Summon
 2
@@ -165,7 +165,7 @@ GEM-004 — Ignis Marauder
 ￼ Summon Requirements: Sahandaki 1 yaratığı feda edip (Graveyard'a gönderip) 400 AP ödeyerek Normal Summon hakkınla Tribute Summon yapabilirsin (tur başına 1 Normal Summon ve 2 çağırma sınırına dahildir).
 ￼ Effect: Tur başına bir kez, Main Phase 1 sırasında 150 AP ödeyerek aktive edilebilir: Rakibinin sahasındaki DEF değeri 1200 veya daha düşük olan 1 açık yaratığı hedefle, onu yok et (Graveyard'a gönder) ve rakibine 200 HP hasar ver. Bu efekti aktive ettiğin tur bu kart doğrudan saldırı (direct attack) yapamaz.
 ￼ Lore: Zayıf savunmaları bir nefesle kül eder, fakat ateşini boşaltınca yeniden soluklanması gerekir.
-￼ Design Notes: Toplam 550 AP yatırım (16 Summon + 6 Effect) ve 1 feda karşılığında tekli yaratık temizliği sunar. Doğrudan saldırı kısıtı, saha temizleyip aynı anda 1850+200 = 2050 HP vurmasını engelleyen kritik denge frenidir.
+￼ Design Notes: Toplam 550 AP yatırım (400 AP Summon + 150 AP Effect) ve 1 feda karşılığında tekli yaratık temizliği sunar. Doğrudan saldırı kısıtı, saha temizleyip aynı anda 1850+200 = 2050 HP vurmasını engelleyen kritik denge frenidir.
 GEM-005 — Vaelgor, Sovereign of Cinders
 ￼ Type: Monster
 ￼ Archetype: Pyreborn / Dragons
@@ -623,7 +623,7 @@ Kurulduğu tur aktive edilebilen tuzak istisnası
 +5 ek AP (350 AP) veya kart atma zorunluluğu
 Aynı tur aktivasyonundaki burn (300 HP) kaldırılabilir
 
-Özellikle dikkat edilmesi gereken nokta, ⁠GEM-005⁠ (Vaelgor) veya ⁠GEM-025⁠ (Dreadbone Lich) gibi kartların 3000 HP ölçeğindeki hızıdır. four 0–250 dice sisteminde iki tur üst üste 625+ AP üreten bir Pyreborn oyuncusu, ikinci veya üçüncü turda Vaelgor + efekt ile 2800 ATK saldırı + 450 burn üretebilir. Ancak bu senaryoda rakibin sahasında hiç yaratık ve arka alan tuzağı olmaması gerekir; zira ⁠GEM-009⁠, ⁠GEM-019⁠, ⁠GEM-029⁠, ⁠GEM-039⁠ veya ⁠GEM-046⁠ gibi 4–200 AP'lik tuzakların tümü bu tekil boss yatırımını ağır biçimde cezalandıracak şekilde konumlandırılmıştır. ⁠GEM-040⁠ (Hourglass of Borrowed Fate) ise oyunun şans faktörünü denetlese de psikolojik olarak rakibin en iyi zarını elinden aldığı için maliyetinin testlerde 125 AP ile 175 AP arasında hassas biçimde gözlenmesi önerilir.
+Özellikle dikkat edilmesi gereken nokta, ⁠GEM-005⁠ (Vaelgor) veya ⁠GEM-025⁠ (Dreadbone Lich) gibi kartların 3000 HP ölçeğindeki hızıdır. four 0–250 dice sisteminde iki tur üst üste 625+ AP üreten bir Pyreborn oyuncusu, ikinci veya üçüncü turda Vaelgor + efekt ile 2800 ATK saldırı + 450 burn üretebilir. Ancak bu senaryoda rakibin sahasında hiç yaratık ve arka alan tuzağı olmaması gerekir; zira ⁠GEM-009⁠, ⁠GEM-019⁠, ⁠GEM-029⁠, ⁠GEM-039⁠ veya ⁠GEM-046⁠ gibi 100–200 AP'lik tuzakların tümü bu tekil boss yatırımını ağır biçimde cezalandıracak şekilde konumlandırılmıştır. ⁠GEM-040⁠ (Hourglass of Borrowed Fate) ise oyunun şans faktörünü denetlese de psikolojik olarak rakibin en iyi zarını elinden aldığı için maliyetinin testlerde 125 AP ile 175 AP arasında hassas biçimde gözlenmesi önerilir.
 7. Temel Kurallardaki Belirsizlikler ve Tasarım Varsayımları
 Ashen-Pact'in mevcut temel kural taslağı öğrenmesi kolay bir iskelet sunmakla birlikte, kart metinlerinin yoruma kapalı biçimde çalışabilmesi için yedi alanda net tasarım varsayımları yapılmıştır. Bu varsayımlar sessizce yeni temel kural icat etmek yerine mevcut kuralların boşluklarını tanımlamak üzere aşağıda açıkça listelenmiştir.
 Kural Alanı
