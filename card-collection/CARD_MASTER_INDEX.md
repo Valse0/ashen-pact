@@ -1,16 +1,16 @@
 # Ashen-Pact — Card Master Index
 
-**Status:** 300-card static audit completed; 11 cards excluded from active pool; revision queue opened.  
+**Status:** 300-card static audit and Core 100 revision pass completed; 11 cards excluded from active pool; 98 active Core Set candidates remain.  
 **Current verified pool:** 300 candidates across six completed contributors.  
-**Placement status:** 100 cards placed in the provisional Core Set candidate pool by the project owner's random draw; none marked final-playable until review.
+**Placement status:** Original random draw contains 100 cards; 2 selected cards are excluded, leaving 98 active candidates. Flagged text/rules revisions are in `REVISION/CORE_100_REVISION_PACK_V1.md`; balance approval remains pending.
 
 ## Collection targets
 
 | Status / destination | Target | Current placed |
 |---|---:|---:|
-| Core Set candidate pool | 100 | 100 (review pending) |
+| Core Set candidate pool | 100 | 98 active (2 selected exclusions) |
 | Future Pool | 200 | 0 |
-| Revision | As needed | See `REVISION/REVISION_QUEUE.md` |
+| Revision | As needed | Core 100 flagged pass completed; see revision pack and queue |
 | Audit-excluded from active pool | Authorized by owner | 11 |
 | **Candidate inventory** | **300** | **300; ID prefixes normalized and selected 100 mapped** |
 
