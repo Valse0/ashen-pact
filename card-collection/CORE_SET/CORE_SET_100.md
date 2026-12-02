@@ -22,6 +22,17 @@
 - **Gemini:** `GEM-006 — Molten Confluence` and `GEM-037 — Alchemical Transmutation` are title-only headings in the available V2 source. Their card details are missing; no adjacent card text has been assigned to them.
 - Original candidate files remain unchanged. DeepSeek and Meta AI IDs use the normalized `DS-` and `MA-` prefixes.
 
+## Audit flags affecting the Core 100
+
+The 100-card random draw remains intact. The following selected cards are not yet implementation-ready:
+- **Excluded for missing definition:** GEM-006 and GEM-037.
+- **Source text incomplete:** the 14 selected MA cards (Meta AI source contains summaries only).
+- **Undefined mechanic:** CL-016 through CL-020 require a Frost Marker rules definition.
+- **Summon procedure incomplete:** AP-CG-018 needs a Fusion Monster source/placement rule.
+- **Balance warning:** AP-CG-047 applies 900 HP loss per 75 AP paid and requires mandatory testing.
+
+These flags do not alter the original random draw or delete source cards.
+
 ## ChatGPT — 17 cards
 
 ### AP-CG-001 — Sunscar Pharaoh
