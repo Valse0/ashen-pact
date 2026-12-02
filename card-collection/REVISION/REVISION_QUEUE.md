@@ -49,3 +49,19 @@ All 50 Meta AI entries in both available files are summaries, not complete card 
 ## Audit boundaries
 
 This was a static source/rules audit, not a balance playtest. “No issue found” means no clear structural contradiction was found in the submitted text; it does not mean the card is balanced or approved for release. Original source files are preserved.
+
+
+## Resolution update — Core 100 Revision Pack v1.0
+
+The following flagged items now have complete revision text in `card-collection/REVISION/CORE_100_REVISION_PACK_V1.md`:
+
+- ChatGPT: AP-CG-018, AP-CG-032, AP-CG-047.
+- Claude: CL-016–CL-022.
+- Gemini: GEM-005 dependency repaired without restoring GEM-006.
+- Qwen: QW-003, QW-004, QW-014, QW-031, QW-040 (renamed Gambler's Recast), QW-042, QW-048.
+- Meta AI: all 14 selected Core 100 cards completed from their summary concepts: MA-001, MA-005, MA-009, MA-010, MA-014, MA-016, MA-018, MA-020, MA-026, MA-032, MA-034, MA-038, MA-046, MA-048.
+- DeepSeek: DS-049's +50 AP correction remains in effect.
+
+The Rulebook now defines Frost Markers, Stored cards, and default Fusion/Ritual procedure requirements. Original contributor source files remain preserved. The 11 excluded cards remain excluded.
+
+**Status:** Text/rules revision pass completed for the flagged Core 100 cards. Not balance-tested; playtesting and final approval remain open.
