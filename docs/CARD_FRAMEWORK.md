@@ -40,14 +40,16 @@ Every candidate must include:
 ## 4. Independent AI card challenge
 Each contributor creates **exactly 50 candidate cards**. The distribution among Monsters, Spells, Traps, and Relics is entirely the contributor's choice. There is no requirement to produce 10 of each type.
 
-Initial contributors:
+Initial five contributors:
 - ChatGPT: 50
 - Claude: 50
 - Gemini: 50
 - Grok: 50
 - Meta AI: 50
 
-Total challenge: **250 candidate cards** before review. These are proposals, not an automatic final 250-card collection.
+The original challenge therefore contains **250 candidate cards**. DeepSeek was added as an additional contributor with a separate 50-card submission, bringing the current six-contributor target to **300 candidate cards**. These are proposals, not an automatic final collection.
+
+Current repository inventory: ChatGPT 50, Gemini 50, Meta AI 50, DeepSeek 50, Claude 0, Grok 0. The original submissions remain preserved; AP1000 migrations are versioned separately.
 
 Contributors should work independently and should not see the other submissions during ideation. All contributors receive the same concise game brief and card-record requirements.
 
