@@ -23,7 +23,7 @@ ATK 6 180 6%
 ATK 14 420 14%
 ATK 22 660 22%
 
-The AP economy is deliberately untouched — AP operates on a separate axis (four 0–250 dice roll, cap 1500 AP) and is independent of HP scale by design.
+The AP economy is calibrated independently from HP: four simultaneous 0–250 dice (0–1000 total), 500 average AP per turn, and a 1500 AP reserve cap.
 
 ---
 
@@ -114,7 +114,7 @@ AI-001 — Cinder Squire
 · Type: Monster
 · Archetype: Ashen Court
 · Rarity: Common
-· AP Cost: 50
+· AP Cost: 50 AP
 · ATK / DEF: 180 / 120
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -132,7 +132,7 @@ AI-002 — Ember Herald
 · Type: Monster
 · Archetype: Ashen Court
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · ATK / DEF: 300 / 210
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -150,7 +150,7 @@ AI-003 — Ashen Drake
 · Type: Monster
 · Archetype: Ashen Court
 · Rarity: Rare
-· AP Cost: 150
+· AP Cost: 150 AP
 · ATK / DEF: 480 / 330
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -168,7 +168,7 @@ AI-004 — Pyre Warden
 · Type: Monster
 · Archetype: Ashen Court
 · Rarity: Epic
-· AP Cost: 125
+· AP Cost: 125 AP
 · ATK / DEF: 420 / 420
 · Summon Method: Special Summon
 · Summon Requirements: Tribute 1 "Ashen Court" monster you control. This card counts as your Special Summon for the turn.
@@ -186,7 +186,7 @@ AI-005 — Choir Acolyte
 · Type: Monster
 · Archetype: Tidebound Choir
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · ATK / DEF: 180 / 270
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -204,7 +204,7 @@ AI-006 — Tide Caller
 · Type: Monster
 · Archetype: Tidebound Choir
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · ATK / DEF: 270 / 360
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -222,7 +222,7 @@ AI-007 — Deep Chorus
 · Type: Monster
 · Archetype: Tidebound Choir
 · Rarity: Rare
-· AP Cost: 150
+· AP Cost: 150 AP
 · ATK / DEF: 420 / 480
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -240,7 +240,7 @@ AI-008 — Abyssal Cantor
 · Type: Monster
 · Archetype: Tidebound Choir
 · Rarity: Epic
-· AP Cost: 200
+· AP Cost: 200 AP
 · ATK / DEF: 600 / 420
 · Summon Method: Special Summon
 · Summon Requirements: Banish 2 "Tidebound Choir" monsters from your Graveyard. This card counts as your Special Summon for the turn.
@@ -258,7 +258,7 @@ AI-009 — Rootling
 · Type: Monster
 · Archetype: Verdant Pact
 · Rarity: Common
-· AP Cost: 50
+· AP Cost: 50 AP
 · ATK / DEF: 120 / 180
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -276,7 +276,7 @@ AI-010 — Thornback Beast
 · Type: Monster
 · Archetype: Verdant Pact
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · ATK / DEF: 360 / 300
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -294,7 +294,7 @@ AI-011 — Verdant Alpha
 · Type: Monster
 · Archetype: Verdant Pact
 · Rarity: Epic
-· AP Cost: 150
+· AP Cost: 150 AP
 · ATK / DEF: 510 / 390
 · Summon Method: Special Summon
 · Summon Requirements: Tribute 2 monsters you control, at least 1 of which must be a Token. This card counts as your Special Summon for the turn.
@@ -312,7 +312,7 @@ AI-012 — Bloomweaver
 · Type: Monster
 · Archetype: Verdant Pact
 · Rarity: Rare
-· AP Cost: 75
+· AP Cost: 75 AP
 · ATK / DEF: 240 / 300
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -330,7 +330,7 @@ AI-013 — Bone Servant
 · Type: Monster
 · Archetype: Ossuary Wardens
 · Rarity: Common
-· AP Cost: 50
+· AP Cost: 50 AP
 · ATK / DEF: 150 / 240
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -348,7 +348,7 @@ AI-014 — Grave Knight
 · Type: Monster
 · Archetype: Ossuary Wardens
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · ATK / DEF: 390 / 330
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -366,7 +366,7 @@ AI-015 — Ossuary Priest
 · Type: Monster
 · Archetype: Ossuary Wardens
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · ATK / DEF: 240 / 360
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -384,7 +384,7 @@ AI-016 — Wraith Sovereign
 · Type: Monster
 · Archetype: Ossuary Wardens
 · Rarity: Epic
-· AP Cost: 175
+· AP Cost: 175 AP
 · ATK / DEF: 540 / 450
 · Summon Method: Special Summon
 · Summon Requirements: Tribute 2 "Ossuary Wardens" monsters you control OR banish 3 "Ossuary Wardens" cards from your Graveyard. This card counts as your Special Summon for the turn.
@@ -402,7 +402,7 @@ AI-017 — Crypt Stalker
 · Type: Monster
 · Archetype: Ossuary Wardens
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · ATK / DEF: 330 / 270
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -420,7 +420,7 @@ AI-018 — Vault Sentinel
 · Type: Monster
 · Archetype: Cindervault
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · ATK / DEF: 270 / 390
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -438,7 +438,7 @@ AI-019 — Gearwright
 · Type: Monster
 · Archetype: Cindervault
 · Rarity: Common
-· AP Cost: 50
+· AP Cost: 50 AP
 · ATK / DEF: 180 / 180
 · Summon Method: Normal Summon
 · Summon Requirements: None
@@ -456,7 +456,7 @@ AI-020 — Furnace Colossus
 · Type: Monster
 · Archetype: Cindervault
 · Rarity: Legendary
-· AP Cost: 225
+· AP Cost: 225 AP
 · ATK / DEF: 660 / 540
 · Summon Method: Tribute Summon
 · Summon Requirements: Tribute 2 monsters you control (counts as your Normal Summon for the turn).
@@ -474,7 +474,7 @@ AI-021 — Ashfall Requiem
 · Type: Spell
 · Archetype: Ashen Court
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · Classification: Normal Spell
 · Activation: Main Phase 1 or 2
 
@@ -494,7 +494,7 @@ AI-022 — Cinder Lash
 · Type: Spell
 · Archetype: Ashen Court
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Quick Spell
 · Activation: Any Phase, when you control at least 1 "Ashen Court" monster.
 
@@ -514,7 +514,7 @@ AI-023 — Ember Pact
 · Type: Spell
 · Archetype: Ashen Court
 · Rarity: Rare
-· AP Cost: 125
+· AP Cost: 125 AP
 · Classification: Continuous Spell
 · Activation: Main Phase 1 or 2
 
@@ -535,7 +535,7 @@ AI-024 — Tidal Reverie
 · Type: Spell
 · Archetype: Tidebound Choir
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · Classification: Normal Spell
 · Activation: Main Phase 1 or 2, if you control at least 1 "Tidebound Choir" monster.
 
@@ -555,7 +555,7 @@ AI-025 — Chorus of Waves
 · Type: Spell
 · Archetype: Tidebound Choir
 · Rarity: Epic
-· AP Cost: 150
+· AP Cost: 150 AP
 · Classification: Continuous Spell
 · Activation: Main Phase 1 or 2.
 
@@ -576,7 +576,7 @@ AI-026 — Verdant Growth
 · Type: Spell
 · Archetype: Verdant Pact
 · Rarity: Common
-· AP Cost: 50
+· AP Cost: 50 AP
 · Classification: Normal Spell
 · Activation: Main Phase 1 or 2.
 
@@ -596,7 +596,7 @@ AI-027 — Wildroot Surge
 · Type: Spell
 · Archetype: Verdant Pact
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Quick Spell
 · Activation: During the Battle Phase, if you control at least 1 "Verdant Pact" monster.
 
@@ -616,7 +616,7 @@ AI-028 — Ossuary Rite
 · Type: Spell
 · Archetype: Ossuary Wardens
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Normal Spell
 · Activation: Main Phase 1 or 2.
 
@@ -636,7 +636,7 @@ AI-029 — Gravewind
 · Type: Spell
 · Archetype: Ossuary Wardens
 · Rarity: Epic
-· AP Cost: 125
+· AP Cost: 125 AP
 · Classification: Continuous Spell
 · Activation: Main Phase 1 or 2.
 
@@ -657,7 +657,7 @@ AI-030 — Forgefire
 · Type: Spell
 · Archetype: Cindervault
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · Classification: Normal Spell
 · Activation: Main Phase 1 or 2.
 
@@ -677,7 +677,7 @@ AI-031 — Molten Refit
 · Type: Spell
 · Archetype: Cindervault
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Quick Spell
 · Activation: When a monster you control equipped with an Equipment Relic is destroyed by battle.
 
@@ -697,7 +697,7 @@ AI-032 — Ashen Convergence
 · Type: Spell
 · Archetype: Ashen Court / Tidebound Choir
 · Rarity: Epic
-· AP Cost: 150
+· AP Cost: 150 AP
 · Classification: Normal Spell
 · Activation: Main Phase 1 or 2.
 
@@ -717,7 +717,7 @@ AI-033 — Cinder Veil
 · Type: Trap
 · Archetype: Ashen Court
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · Classification: Normal Trap
 · Trigger: When your opponent declares an attack against a face-up "Ashen Court" monster you control.
 · Activation: During the Battle Phase.
@@ -737,7 +737,7 @@ AI-034 — Pyre Rebound
 · Type: Trap
 · Archetype: Ashen Court
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Normal Trap
 · Trigger: When a face-up "Ashen Court" monster you control is destroyed by your opponent's card effect or by battle.
 · Activation: Any Phase.
@@ -757,7 +757,7 @@ AI-035 — Tidal Barrier
 · Type: Trap
 · Archetype: Tidebound Choir
 · Rarity: Rare
-· AP Cost: 125
+· AP Cost: 125 AP
 · Classification: Continuous Trap
 · Trigger: When your opponent declares a direct attack.
 · Activation: During the Battle Phase.
@@ -779,7 +779,7 @@ AI-036 — Chorus Echo
 · Type: Trap
 · Archetype: Tidebound Choir
 · Rarity: Epic
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Normal Trap
 · Trigger: When your opponent activates a Spell, Trap, or Relic card effect while you control a "Tidebound Choir" monster.
 · Activation: Any Phase.
@@ -799,7 +799,7 @@ AI-037 — Rooted Defense
 · Type: Trap
 · Archetype: Verdant Pact
 · Rarity: Common
-· AP Cost: 50
+· AP Cost: 50 AP
 · Classification: Normal Trap
 · Trigger: When your opponent declares an attack, if you control at least 1 "Verdant Pact" monster.
 · Activation: During the Battle Phase.
@@ -819,7 +819,7 @@ AI-038 — Grave Reprisal
 · Type: Trap
 · Archetype: Ossuary Wardens
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Normal Trap
 · Trigger: When an "Ossuary Wardens" monster you control is destroyed by battle.
 · Activation: During the Battle Phase.
@@ -839,7 +839,7 @@ AI-039 — Vault Lockdown
 · Type: Trap
 · Archetype: Cindervault
 · Rarity: Epic
-· AP Cost: 125
+· AP Cost: 125 AP
 · Classification: Continuous Trap
 · Trigger: During your opponent's AP Phase, when they roll their four 0–250 dice.
 · Activation: During your opponent's AP Phase.
@@ -861,7 +861,7 @@ AI-040 — Molten Snare
 · Type: Trap
 · Archetype: Cindervault
 · Rarity: Rare
-· AP Cost: 75
+· AP Cost: 75 AP
 · Classification: Normal Trap
 · Trigger: When your opponent Normal or Special Summons a monster with 300 or more ATK.
 · Activation: Any Phase.
@@ -881,7 +881,7 @@ AI-041 — Ashen Crown
 · Type: Relic
 · Archetype: Ashen Court
 · Rarity: Epic
-· AP Cost: 125
+· AP Cost: 125 AP
 · Classification: Continuous Relic
 · Activation: Main Phase 1 or 2.
 
@@ -902,7 +902,7 @@ AI-042 — Emberfang Blade
 · Type: Relic
 · Archetype: Ashen Court
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Equipment Relic
 · Equip Target: Any face-up "Ashen Court" monster you control.
 · Activation: Main Phase 1 or 2.
@@ -923,7 +923,7 @@ AI-043 — Tideglass Mirror
 · Type: Relic
 · Archetype: Tidebound Choir
 · Rarity: Epic
-· AP Cost: 125
+· AP Cost: 125 AP
 · Classification: Quick Relic
 · Activation: When your opponent activates a Spell or Trap card while you control a "Tidebound Choir" monster.
 
@@ -943,7 +943,7 @@ AI-044 — Choirstone Amulet
 · Type: Relic
 · Archetype: Tidebound Choir
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Equipment Relic
 · Equip Target: Any face-up "Tidebound Choir" monster you control.
 · Activation: Main Phase 1 or 2.
@@ -964,7 +964,7 @@ AI-045 — Verdant Seed
 · Type: Relic
 · Archetype: Verdant Pact
 · Rarity: Common
-· AP Cost: 75
+· AP Cost: 75 AP
 · Classification: Continuous Relic
 · Activation: Main Phase 1 or 2.
 
@@ -985,7 +985,7 @@ AI-046 — Thornmantle
 · Type: Relic
 · Archetype: Verdant Pact
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Equipment Relic
 · Equip Target: Any face-up "Verdant Pact" monster you control.
 · Activation: Main Phase 1 or 2.
@@ -1006,7 +1006,7 @@ AI-047 — Ossuary Lantern
 · Type: Relic
 · Archetype: Ossuary Wardens
 · Rarity: Rare
-· AP Cost: 100
+· AP Cost: 100 AP
 · Classification: Continuous Relic
 · Activation: Main Phase 1 or 2.
 
@@ -1027,7 +1027,7 @@ AI-048 — Bonecrown Diadem
 · Type: Relic
 · Archetype: Ossuary Wardens
 · Rarity: Epic
-· AP Cost: 125
+· AP Cost: 125 AP
 · Classification: Equipment Relic
 · Equip Target: Any face-up "Ossuary Wardens" monster you control.
 · Activation: Main Phase 1 or 2.
@@ -1048,7 +1048,7 @@ AI-049 — Cindervault Core
 · Type: Relic
 · Archetype: Cindervault
 · Rarity: Legendary
-· AP Cost: 175
+· AP Cost: 175 AP
 · Classification: Continuous Relic
 · Activation: Main Phase 1 or 2.
 
@@ -1069,7 +1069,7 @@ AI-050 — Forgeheart Gear
 · Type: Relic
 · Archetype: Cindervault
 · Rarity: Rare
-· AP Cost: 75
+· AP Cost: 75 AP
 · Classification: Equipment Relic
 · Equip Target: Any face-up "Cindervault" monster you control.
 · Activation: Main Phase 1 or 2.
