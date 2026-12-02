@@ -23,7 +23,7 @@ ATK 6 180 6%
 ATK 14 420 14%
 ATK 22 660 22%
 
-The AP economy is deliberately untouched — AP operates on a separate axis (four 0–250 dice roll, cap 1500) and is independent of HP scale by design.
+The AP economy is deliberately untouched — AP operates on a separate axis (four 0–250 dice roll, cap 1500 AP) and is independent of HP scale by design.
 
 ---
 
@@ -31,7 +31,7 @@ The AP economy is deliberately untouched — AP operates on a separate axis (fou
 
 My collection is built around five interlocking archetypes that each express a distinct playstyle, while sharing just enough cross-archetype support to allow meaningful hybrid decks. The design priorities were:
 
-1. AP economy matters. Since AP is rolled (four 0–250 dice, average 500 AP per turn, cap 1500, carryover), cards that generate, hoard, or tax AP are inherently strategic. I treated AP generation as a real resource — not free.
+1. AP economy matters. Since AP is rolled (four 0–250 dice, average 500 AP per turn, cap 1500 AP, carryover), cards that generate, hoard, or tax AP are inherently strategic. I treated AP generation as a real resource — not free.
 2. HP is precious. With 3000 HP, damage numbers are on a Yu-Gi-Oh–style scale — mid-range beaters sit around 400–550 ATK, finishers around 600–700, and burn effects sit around 90–300 damage. Battle math is meaningful without being one-shot.
 3. Every archetype has a weakness.
    · Ashen Court burns itself for power.
@@ -841,7 +841,7 @@ AI-039 — Vault Lockdown
 · Rarity: Epic
 · AP Cost: 125
 · Classification: Continuous Trap
-· Trigger: During your opponent's AP Phase, when they roll all four AP dice.
+· Trigger: During your opponent's AP Phase, when they roll their four 0–250 dice.
 · Activation: During your opponent's AP Phase.
 
 Effect: Your opponent loses 75 AP after rolling. This effect applies every turn this card remains face-up.
@@ -1052,7 +1052,7 @@ AI-049 — Cindervault Core
 · Classification: Continuous Relic
 · Activation: Main Phase 1 or 2.
 
-Effect: During your AP Phase, after rolling all four AP dice, gain 2 additional AP. Once per turn, when you would lose AP due to an opponent's card effect, you may negate that loss.
+Effect: During your AP Phase, after rolling your four 0–250 dice, gain 2 additional AP. Once per turn, when you would lose AP due to an opponent's card effect, you may negate that loss.
 
 Duration: Continuous.
 Upkeep: Pay 25 AP during your Upkeep Phase, or this card is destroyed.
@@ -1196,4 +1196,4 @@ Equipment Relic ATK bonuses are 120–300 on this scale (4%–10% of starting li
 
 ---
 
-End of document. Total cards: 50 (AI-001 through AI-050). All values rescaled for 3000 HP starting life. AP economy unchanged.
+End of document. Total cards: 50 (AI-001 through AI-050). All combat values remain calibrated for 3000 HP; AP values use the AP1000 economy.
