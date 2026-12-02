@@ -225,7 +225,7 @@
 - **Archetype:** Alchemy, Transmutation
 - **Rarity:** Rare
 - **AP cost:** 200
-- **Effect:** Pay up to 200 additional AP. Choose one face-up Monster you control; it gains ATK equal to 30 times the additional AP paid until the End Phase. You cannot pay more AP than you have.
+- **Effect:** Pay up to 200 additional AP. For every 25 additional AP paid, choose one face-up Monster you control; it gains 30 ATK until the End Phase (maximum 240 ATK). You cannot pay more AP than you have.
 - **Flavor:** The equation is simple. The price is not.
 
 ### AP-CG-025 — Lanterns for the Lost
