@@ -94,3 +94,8 @@ QW-003 is excluded because it assigns HP damage to an opposing Monster, although
 - **No original contributor submission was deleted.**
 
 A static audit cannot establish final balance. The next pass should complete the missing source text and rules glossary before any release deck is locked.
+
+
+## Core 100 revision pass
+
+On 2026-12-02, the flagged Core 100 text/rules issues were addressed in `card-collection/REVISION/CORE_100_REVISION_PACK_V1.md`. The 14 selected Meta AI summaries were completed as draft card definitions. Frost Marker, Stored-card, Fusion, and Ritual procedure defaults were added to `docs/RULEBOOK.md`. The original random draw remains intact; two selected cards (GEM-006 and GEM-037) are excluded, leaving 98 active candidates. The 11 exclusions remain outside the active pool. This is a text/rules revision pass, not playtest balance approval.
