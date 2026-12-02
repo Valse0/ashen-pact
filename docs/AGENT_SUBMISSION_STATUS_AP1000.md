@@ -1,22 +1,23 @@
 # Ashen-Pact — Agent Submission & AP1000 Migration Audit
 
 **Audit date:** 2026-12-02  
-**Repository:** `Valse0/Ashen-Pact`  
-**Scope:** Card-submission inventory and AP1000 compatibility review. Original candidate files are preserved.
+**Repository:** `Valse0/ashen-pact`  
+**Scope:** Candidate-submission inventory and AP1000 compatibility status. Original candidate files are preserved.
 
 ## 1. Submission status
 
-| Contributor | Cards found | Status | Notes |
+| Contributor | Cards found / reported | Status | Notes |
 |---|---:|---|---|
 | ChatGPT | 50 | Complete | `card-candidates/chatgpt/40_CARDS.md`; already uses 3000 HP and AP1000. |
-| Claude (Sonnet 5.5) | 50 | Complete | `card-candidates/claude/50_CARDS.md`; submitted directly for 3000 HP and four-dice AP1000. |
+| Claude | 50 | Complete | `card-candidates/claude/50_CARDS.md`; submitted for 3000 HP and four-dice AP1000. |
 | Gemini | 50 | Complete | Original submission preserved; use separate AP1000 V2. |
 | Meta AI | 50 | Complete | Original submission preserved; use separate AP1000 V2. Source is a compact card-summary list, not full card-by-card rules text. |
-| Grok | 0 | Awaiting submission | Placeholder only; expected submission is 50 cards. |
-| DeepSeek | 50 | Complete (additional) | Original submission preserved; use separate AP1000 V2. |
+| DeepSeek | 50 | Complete | Original submission preserved; use separate AP1000 V2. |
+| Qwen | 50 | Complete (reported) | `card-candidates/qwen/qwen50.md`; submitted as an AP1000-native set. Full inventory and interaction audit still pending. |
+| Grok | 0 | No submission | Placeholder only; not included in the current six-contributor total. |
 
-**Total:** 250 submitted cards out of 300 across the six contributor folders.  
-**Original five-agent challenge:** 200/250 submitted; Grok is the only missing original contributor. DeepSeek is an additional 50-card contribution.
+**Current reported total: 300 cards across six completed contributors.**  
+Grok is not included in the 300-card count. Verify every source file, card ID, and version during the collection inventory phase.
 
 ## 2. AP1000 baseline
 
@@ -35,17 +36,17 @@
 - Gemini: `card-candidates/gemini/gemini50card_AP1000_V2.md`.
 - Meta AI: `card-candidates/meta-ai/metaai50card_AP1000_V2.md`.
 - DeepSeek: `card-candidates/deepseek/deepseek_AP1000_V2.md`.
-- Grok: pending.
+- Qwen: `card-candidates/qwen/qwen50.md` (reported AP1000-native; verify during full audit).
+- Grok: no card submission.
 
-For the older D40/60-economy submissions, AP costs, AP gains, AP losses/taxes, and AP upkeep values were migrated to the ×25 scale. HP, ATK, and DEF values were retained. Card-specific dice effects were adapted where identified rather than treating the four-dice total as one D40 roll. Original submissions remain unchanged.
+For older D40/60-economy submissions, AP costs, AP gains, AP losses/taxes, and AP upkeep values were migrated to the ×25 scale. HP, ATK, and DEF values were retained. Card-specific dice effects were adapted where identified rather than treating the four-dice total as one D40 roll. Original submissions remain unchanged.
 
-## 4. Claude compatibility note
+## 4. Previously identified compatibility and balance cautions
 
-Claude's 50-card file declares the current 3000-HP scale and four independent 0–250 dice, with 500 average AP and a 1500 AP reserve cap. It contains one obsolete D40/60-system reference in its assumptions section, immediately followed by an explicit statement that the current four-dice system is authoritative. This is a documentation remnant, not evidence that the card set uses the old economy. The card set has 50 unique IDs (CL-001 through CL-050).
+### Claude
+Claude's 50-card file declares the current 3000-HP scale and four independent 0–250 dice, with 500 average AP and a 1500 AP reserve cap. It contains one obsolete D40/60-system reference in its assumptions section, immediately followed by an explicit statement that the current four-dice system is authoritative. This is a documentation remnant, not evidence that the card set uses the old economy. Its 50 unique IDs (CL-001 through CL-050) were previously confirmed.
 
-Claude's design notes flag several high-impact interactions for playtesting, including a potential 3300-ATK direct-attack combination, recurring HP gain, Graveyard lockout, broad Spell/Trap/Relic suppression, and AP-cost reduction chains. These should be included in the later balance audit.
-
-## 5. Existing AP1000 migration notes
+Earlier design notes flagged a potential 3300-ATK direct-attack combination, recurring HP gain, Graveyard lockout, broad Spell/Trap/Relic suppression, and AP-cost reduction chains for playtesting.
 
 ### Gemini
 - GEM-033: low-roll bonus checks whether the four-dice total is 250 AP or less.
@@ -69,11 +70,21 @@ Claude's design notes flag several high-impact interactions for playtesting, inc
 - Its AP engine remains proportionally priced against the 500-average / 1500-cap economy.
 - Its 3000-HP combat values were retained.
 
-## 6. Review cautions and next steps
+### Qwen
+The Qwen submission was previously checked for 50 sequential IDs (QW-001 through QW-050) and AP1000-style costs. Potential wording, timing, and interaction questions were identified for the later full audit, including extra dice rerolls, summon-limit bypasses, extra phases, Ritual materials, and shared-zone placement. These are review flags, not rejection decisions.
 
-- AP1000 compatibility is not the same as final balance approval.
-- The ×25 conversion preserves source cost ratios; it does not prove that the candidate pools are balanced against one another.
-- Meta AI's submission remains a concise summary and needs full effect text before production-ready implementation.
-- Claude's submission is AP1000-oriented but has not yet received a full card-by-card rules and balance audit.
-- Run duplicate detection, archetype overlap review, AP efficiency checks, summon-limit checks, and combo/loop/counterplay review across all 250 cards before selecting the final collection.
-- Grok is the only outstanding contributor in the original five-agent challenge.
+## 5. Important distinction
+
+AP1000 compatibility is not the same as final balance approval. A proportional cost conversion does not prove that a card is balanced against the combined 300-card pool. Earlier spot checks are not a substitute for the full individual and cross-card audit.
+
+Meta AI's submission remains a concise summary and needs complete effect text before production-ready implementation.
+
+## 6. Next steps
+
+1. Verify all six 50-card source sets and their exact IDs/versions.
+2. Complete the master inventory in `card-collection/CARD_MASTER_INDEX.md`.
+3. Perform individual card review and cross-card interaction analysis.
+4. Prepare recommendations for the 100-card Core Set and 200-card Future Pool.
+5. Present every recommendation to the project owner.
+
+**Final authority:** The project owner alone decides card inclusion, revision, and exclusion. No AI or agent may delete, permanently reject, or silently rewrite a candidate card.
