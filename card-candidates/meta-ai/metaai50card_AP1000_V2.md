@@ -75,7 +75,7 @@ Monster 22, Spell 10, Trap 8, Relic 10 = 50
 *AI-047 Celestial Arbiter Solen* - Legendary Ritual 1000 AP 2800/3000 - Equipment yok et heal + Special Summon 1/turn lock
 *AI-048 Rite of Celestial Judgment* - Epic Ritual Spell 700 AP - Solen için, 3000 altıysa -200 AP
 *AI-049 Void Eye* - Common Continuous Relic 150 AP - El sayısına göre draw veya AP
-*AI-050 Ashen Pact Core* - Legendary Continuous Relic 625 AP - İlk dört zar toplamına +125 AP verir, düello başına ek reroll hakkı sağlar, yok olunca her oyuncu 250 AP kaybeder
+*AI-050 Ashen Pact Core* - Legendary Continuous Relic 625 AP - İlk AP Phase toplamına +125 AP verir, düello başına bir ek reroll hakkı sağlar, yok olunca her oyuncu 250 AP kaybeder
 
 5. Kombinasyonlar
 Smith+Squire+Aegis = 1900 ATK koruma draw
@@ -83,7 +83,7 @@ Void motoru: Scholar+Bargain+Crown = 2 turda 1500 AP ama HP 800'e düşer
 Aetheric motor: Acolyte+Scribe+Tome = Solen'i 650 AP'ye düşürür
 
 6. Dikkat Edilmesi Gerekenler
-- Crown (AI-042): Zar kilidi, Upkeep 400 yapılabilir
+- Crown (AI-042): Zar etkisi test edilmeli; 300 HP Upkeep sabit tutuldu
 - Void Bargain: 0 AP'ye 550 AP, düello başı 1 ile sınırlanmalı
 - Matriarch: 1 saldırı lock'u test edilmeli
 - Arbiter: Special Summon lock meta durdurur
