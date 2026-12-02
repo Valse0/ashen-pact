@@ -434,7 +434,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Archetype:** Ancient Egyptian, Judgment, Royal Relics
 - **Rarity:** Epic
 - **AP cost:** 250
-- **Effect:** Choose one face-up Monster on the field. Until the End Phase, whenever its controller pays AP for a card or effect, that controller loses 30 HP for every 75 AP paid (rounded down). After resolution, send this card to the Graveyard.
+- **Effect:** Choose one face-up Monster on the field. Until the End Phase, whenever its controller pays AP for a card or effect, that controller loses 900 HP for every 75 AP paid (rounded down). After resolution, send this card to the Graveyard.
 - **Flavor:** The scales weigh more than gold; they weigh every choice.
 
 ### AP-CG-048 — Stormcaller Totem
