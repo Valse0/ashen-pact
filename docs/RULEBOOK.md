@@ -6,7 +6,7 @@
 Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Traps, and Relics. Its defining resource mechanic is a D40 roll that contributes to the active player's Action Point (AP) pool.
 
 ## 2. Victory and health
-- Each player starts with 100 HP.
+- Each player starts with 3000 HP.
 - A player loses when their HP reaches 0 or less.
 - **Provisional:** A player who must draw from an empty deck loses.
 
