@@ -1,0 +1,19 @@
+[submodule "tools/mcp/task-master"]
+	path = tools/mcp/task-master
+	url = https://github.com/eyaltoledano/claude-task-master
+
+[submodule "tools/mcp/playwright-mcp"]
+	path = tools/mcp/playwright-mcp
+	url = https://github.com/microsoft/playwright-mcp
+
+[submodule "tools/mcp/context7"]
+	path = tools/mcp/context7
+	url = https://github.com/upstash/context7
+
+[submodule "tools/mcp/sequential-thinking"]
+	path = tools/mcp/sequential-thinking
+	url = https://github.com/modelcontextprotocol/servers
+
+[submodule "tools/mcp/blender-mcp"]
+	path = tools/mcp/blender-mcp
+	url = https://github.com/ahujasid/mcp-for-blender
