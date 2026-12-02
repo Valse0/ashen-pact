@@ -109,7 +109,7 @@ Weaknesses: low base stats; Relic removal is devastating; slow to come online.
 
 ---
 
-AI-001 — Cinder Squire
+DS-001 — Cinder Squire
 
 · Type: Monster
 · Archetype: Ashen Court
@@ -127,7 +127,7 @@ Design Notes: A cheap 1-for-1 body that punishes attackers with a small burn (3%
 
 ---
 
-AI-002 — Ember Herald
+DS-002 — Ember Herald
 
 · Type: Monster
 · Archetype: Ashen Court
@@ -145,7 +145,7 @@ Design Notes: Primary consistency engine for Ashen Court. The 150 HP cost is rea
 
 ---
 
-AI-003 — Ashen Drake
+DS-003 — Ashen Drake
 
 · Type: Monster
 · Archetype: Ashen Court
@@ -163,7 +163,7 @@ Design Notes: A mid-cost reliable beater with a repeatable, HP-priced burn. Over
 
 ---
 
-AI-004 — Pyre Warden
+DS-004 — Pyre Warden
 
 · Type: Monster
 · Archetype: Ashen Court
@@ -181,7 +181,7 @@ Design Notes: Converts your weakest Ashen Court body into a protected 420/420 wi
 
 ---
 
-AI-005 — Choir Acolyte
+DS-005 — Choir Acolyte
 
 · Type: Monster
 · Archetype: Tidebound Choir
@@ -199,7 +199,7 @@ Design Notes: Simple cantrip body. Encourages building wide with Tidebound. DEF 
 
 ---
 
-AI-006 — Tide Caller
+DS-006 — Tide Caller
 
 · Type: Monster
 · Archetype: Tidebound Choir
@@ -217,7 +217,7 @@ Design Notes: Repeatable bounce for a modest AP tax. Cannot attack if used, so i
 
 ---
 
-AI-007 — Deep Chorus
+DS-007 — Deep Chorus
 
 · Type: Monster
 · Archetype: Tidebound Choir
@@ -235,7 +235,7 @@ Design Notes: A defensive wall that also recycles and generates AP. Combos with 
 
 ---
 
-AI-008 — Abyssal Cantor
+DS-008 — Abyssal Cantor
 
 · Type: Monster
 · Archetype: Tidebound Choir
@@ -253,7 +253,7 @@ Design Notes: The boss monster of Tidebound. The activation tax is very strong �
 
 ---
 
-AI-009 — Rootling
+DS-009 — Rootling
 
 · Type: Monster
 · Archetype: Verdant Pact
@@ -271,7 +271,7 @@ Design Notes: Token spawner. The explicit "does not count against summon limit" 
 
 ---
 
-AI-010 — Thornback Beast
+DS-010 — Thornback Beast
 
 · Type: Monster
 · Archetype: Verdant Pact
@@ -289,7 +289,7 @@ Design Notes: Deterrent attacker. Trading into it costs the opponent HP even whe
 
 ---
 
-AI-011 — Verdant Alpha
+DS-011 — Verdant Alpha
 
 · Type: Monster
 · Archetype: Verdant Pact
@@ -307,7 +307,7 @@ Design Notes: Verdant's finisher. Multi-attack with a temporary buff can clear a
 
 ---
 
-AI-012 — Bloomweaver
+DS-012 — Bloomweaver
 
 · Type: Monster
 · Archetype: Verdant Pact
@@ -325,7 +325,7 @@ Design Notes: Slow but consistent token engine. Unlike Rootling, it repeats — 
 
 ---
 
-AI-013 — Bone Servant
+DS-013 — Bone Servant
 
 · Type: Monster
 · Archetype: Ossuary Wardens
@@ -343,7 +343,7 @@ Design Notes: Graveyard recycling. Enables recovery from bad trades and fuels re
 
 ---
 
-AI-014 — Grave Knight
+DS-014 — Grave Knight
 
 · Type: Monster
 · Archetype: Ossuary Wardens
@@ -361,7 +361,7 @@ Design Notes: Sticky attacker. The once-per-duel clause prevents loops. Revived 
 
 ---
 
-AI-015 — Ossuary Priest
+DS-015 — Ossuary Priest
 
 · Type: Monster
 · Archetype: Ossuary Wardens
@@ -379,7 +379,7 @@ Design Notes: Graveyard recursion for defensive plays. The "effects negated" and
 
 ---
 
-AI-016 — Wraith Sovereign
+DS-016 — Wraith Sovereign
 
 · Type: Monster
 · Archetype: Ossuary Wardens
@@ -397,7 +397,7 @@ Design Notes: Ossuary's recursion boss. The once-per-turn destruction shield is 
 
 ---
 
-AI-017 — Crypt Stalker
+DS-017 — Crypt Stalker
 
 · Type: Monster
 · Archetype: Ossuary Wardens
@@ -415,7 +415,7 @@ Design Notes: Direct attacker conditional on Graveyard size. The clarification i
 
 ---
 
-AI-018 — Vault Sentinel
+DS-018 — Vault Sentinel
 
 · Type: Monster
 · Archetype: Cindervault
@@ -433,7 +433,7 @@ Design Notes: AP ramp + defensive body. A modest, reliable card that pays for it
 
 ---
 
-AI-019 — Gearwright
+DS-019 — Gearwright
 
 · Type: Monster
 · Archetype: Cindervault
@@ -451,7 +451,7 @@ Design Notes: Converts dead cards into AP. In a 500 AP/turn economy, +75 AP is m
 
 ---
 
-AI-020 — Furnace Colossus
+DS-020 — Furnace Colossus
 
 · Type: Monster
 · Archetype: Cindervault
@@ -469,7 +469,7 @@ Design Notes: Cindervault's payoff boss. 660 ATK is the highest pure-ATK stat in
 
 ---
 
-AI-021 — Ashfall Requiem
+DS-021 — Ashfall Requiem
 
 · Type: Spell
 · Archetype: Ashen Court
@@ -489,7 +489,7 @@ Design Notes: Efficient burn — 240 damage for 75 AP and 120 self-damage (8% of
 
 ---
 
-AI-022 — Cinder Lash
+DS-022 — Cinder Lash
 
 · Type: Spell
 · Archetype: Ashen Court
@@ -509,7 +509,7 @@ Design Notes: Combat trick. +240 ATK is a massive swing (8% of starting life). T
 
 ---
 
-AI-023 — Ember Pact
+DS-023 — Ember Pact
 
 · Type: Spell
 · Archetype: Ashen Court
@@ -530,7 +530,7 @@ Design Notes: The centerpiece of Ashen Court's resource engine — you trade HP 
 
 ---
 
-AI-024 — Tidal Reverie
+DS-024 — Tidal Reverie
 
 · Type: Spell
 · Archetype: Tidebound Choir
@@ -550,7 +550,7 @@ Design Notes: Cheap consistency for Tidebound. "Draw 2, discard 1" is a filtered
 
 ---
 
-AI-025 — Chorus of Waves
+DS-025 — Chorus of Waves
 
 · Type: Spell
 · Archetype: Tidebound Choir
@@ -571,7 +571,7 @@ Design Notes: A very strong tempo card — it can effectively deny a Normal Summ
 
 ---
 
-AI-026 — Verdant Growth
+DS-026 — Verdant Growth
 
 · Type: Spell
 · Archetype: Verdant Pact
@@ -591,7 +591,7 @@ Design Notes: Cheapest token spawner. Pure swarm fuel. Pairs with Verdant Alpha 
 
 ---
 
-AI-027 — Wildroot Surge
+DS-027 — Wildroot Surge
 
 · Type: Spell
 · Archetype: Verdant Pact
@@ -611,7 +611,7 @@ Design Notes: The mid-combat finisher for swarm boards. On a board of 5 tokens +
 
 ---
 
-AI-028 — Ossuary Rite
+DS-028 — Ossuary Rite
 
 · Type: Spell
 · Archetype: Ossuary Wardens
@@ -631,7 +631,7 @@ Design Notes: Generic revive. Halved stats keep it fair — a 600/450 boss retur
 
 ---
 
-AI-029 — Gravewind
+DS-029 — Gravewind
 
 · Type: Spell
 · Archetype: Ossuary Wardens
@@ -652,7 +652,7 @@ Design Notes: Slow but relentless recursion. Provides one free summon per turn f
 
 ---
 
-AI-030 — Forgefire
+DS-030 — Forgefire
 
 · Type: Spell
 · Archetype: Cindervault
@@ -672,7 +672,7 @@ Design Notes: Net +75 AP ramp. Simple, reliable, and clearly useful. A key turn-
 
 ---
 
-AI-031 — Molten Refit
+DS-031 — Molten Refit
 
 · Type: Spell
 · Archetype: Cindervault
@@ -692,7 +692,7 @@ Design Notes: Equipment protection. Prevents blowouts from losing an equipped mo
 
 ---
 
-AI-032 — Ashen Convergence
+DS-032 — Ashen Convergence
 
 · Type: Spell
 · Archetype: Ashen Court / Tidebound Choir
@@ -712,7 +712,7 @@ Design Notes: Cross-archetype sweeper. The DEF 360+ threshold hits most mid-to-l
 
 ---
 
-AI-033 — Cinder Veil
+DS-033 — Cinder Veil
 
 · Type: Trap
 · Archetype: Ashen Court
@@ -732,7 +732,7 @@ Design Notes: A straightforward combat trap. Negates the attack AND burns. Small
 
 ---
 
-AI-034 — Pyre Rebound
+DS-034 — Pyre Rebound
 
 · Type: Trap
 · Archetype: Ashen Court
@@ -752,7 +752,7 @@ Design Notes: Punishes removal. Losing a 480-ATK Ashen Drake deals 480 damage ba
 
 ---
 
-AI-035 — Tidal Barrier
+DS-035 — Tidal Barrier
 
 · Type: Trap
 · Archetype: Tidebound Choir
@@ -774,7 +774,7 @@ Design Notes: Repeatable direct-attack deterrent. Effectively nullifies one atta
 
 ---
 
-AI-036 — Chorus Echo
+DS-036 — Chorus Echo
 
 · Type: Trap
 · Archetype: Tidebound Choir
@@ -794,7 +794,7 @@ Design Notes: Hard counter. Requires a Tidebound monster on-board, so it can't b
 
 ---
 
-AI-037 — Rooted Defense
+DS-037 — Rooted Defense
 
 · Type: Trap
 · Archetype: Verdant Pact
@@ -814,7 +814,7 @@ Design Notes: A defensive combat trick. Converts Verdant's attackers into unkill
 
 ---
 
-AI-038 — Grave Reprisal
+DS-038 — Grave Reprisal
 
 · Type: Trap
 · Archetype: Ossuary Wardens
@@ -834,7 +834,7 @@ Design Notes: A battle trap that revives AND burns. Turns an opponent's attack i
 
 ---
 
-AI-039 — Vault Lockdown
+DS-039 — Vault Lockdown
 
 · Type: Trap
 · Archetype: Cindervault
@@ -856,7 +856,7 @@ Design Notes: AP tax. 75 AP per turn is significant in a 500 AP economy — it's
 
 ---
 
-AI-040 — Molten Snare
+DS-040 — Molten Snare
 
 · Type: Trap
 · Archetype: Cindervault
@@ -876,7 +876,7 @@ Design Notes: Punishes big summons. 240 damage plus a position change is a solid
 
 ---
 
-AI-041 — Ashen Crown
+DS-041 — Ashen Crown
 
 · Type: Relic
 · Archetype: Ashen Court
@@ -897,7 +897,7 @@ Design Notes: Repeatable tutor. Turns your deck into a toolbox. Balanced by the 
 
 ---
 
-AI-042 — Emberfang Blade
+DS-042 — Emberfang Blade
 
 · Type: Relic
 · Archetype: Ashen Court
@@ -918,7 +918,7 @@ Design Notes: Massive ATK boost on a cheap body. Turns Cinder Squire (180/120) i
 
 ---
 
-AI-043 — Tideglass Mirror
+DS-043 — Tideglass Mirror
 
 · Type: Relic
 · Archetype: Tidebound Choir
@@ -938,7 +938,7 @@ Design Notes: A negate that banishes (no Graveyard setup for the opponent). Very
 
 ---
 
-AI-044 — Choirstone Amulet
+DS-044 — Choirstone Amulet
 
 · Type: Relic
 · Archetype: Tidebound Choir
@@ -959,7 +959,7 @@ Design Notes: Defensive equipment with a redirect clause. Turns a small Tideboun
 
 ---
 
-AI-045 — Verdant Seed
+DS-045 — Verdant Seed
 
 · Type: Relic
 · Archetype: Verdant Pact
@@ -980,7 +980,7 @@ Design Notes: Slow token engine. Adds 1 token per turn indefinitely. Pairs with 
 
 ---
 
-AI-046 — Thornmantle
+DS-046 — Thornmantle
 
 · Type: Relic
 · Archetype: Verdant Pact
@@ -1001,7 +1001,7 @@ Design Notes: Defensive equipment with punishing reflect. On a Thornback Beast (
 
 ---
 
-AI-047 — Ossuary Lantern
+DS-047 — Ossuary Lantern
 
 · Type: Relic
 · Archetype: Ossuary Wardens
@@ -1022,7 +1022,7 @@ Design Notes: Graveyard-to-hand conversion. Turns dead cards into draws. In an O
 
 ---
 
-AI-048 — Bonecrown Diadem
+DS-048 — Bonecrown Diadem
 
 · Type: Relic
 · Archetype: Ossuary Wardens
@@ -1043,7 +1043,7 @@ Design Notes: Sticky equipment with a death-save clause. Turns a key Ossuary mon
 
 ---
 
-AI-049 — Cindervault Core
+DS-049 — Cindervault Core
 
 · Type: Relic
 · Archetype: Cindervault
@@ -1064,7 +1064,7 @@ Design Notes: The centerpiece of Cindervault's economy. +50 AP per turn is a slo
 
 ---
 
-AI-050 — Forgeheart Gear
+DS-050 — Forgeheart Gear
 
 · Type: Relic
 · Archetype: Cindervault
@@ -1129,15 +1129,15 @@ Cross-Archetype
 
 The following cards are flagged for active playtesting:
 
-1. AI-008 Abyssal Cantor — The 50 AP activation tax is broadly powerful and may need to become 25 AP or a flat "pay 50 AP per card activation" limit. If it proves oppressive, consider limiting the tax to Spell/Trap activations only.
-2. AI-025 Chorus of Waves — The per-turn bounce on any summon is extremely strong. Playtest against aggro. May need to be limited to "once per turn, when the opponent Normal Summons exactly 1 monster" rather than any summon.
-3. AI-029 Gravewind — Free recursion every turn is powerful. The End Phase timing limits combat utility but the attrition is real. Consider adding a "banish from Graveyard after use" clause if it proves too sticky.
-4. AI-039 Vault Lockdown — The 75 AP tax is roughly 15% of the opponent's expected income. Against a low-roll deck this could be backbreaking. Consider lowering to 50 AP if it warps the meta.
-5. AI-049 Cindervault Core — The AP-loss negation clause is very situational. If it never comes up in playtesting, replace it with something more active (e.g., "once per turn, when you pay AP for a Relic card, pay 1 less").
-6. AI-042 Emberfang Blade — +300 ATK is a massive swing on the 3000 HP scale (10% of starting life per swing). If Cinder Squire + Blade (480 ATK on turn 2) proves oppressive, reduce to +240 ATK.
-7. AI-020 Furnace Colossus — 660 ATK is the highest stat in the file. 660 damage is 22% of the opponent's starting life per swing. Five direct attacks win the game. This is intentional, but if playtesting shows it's too easy to summon, increase the AP cost to 10 or require 3 tributes.
-8. AI-011 Verdant Alpha — The board-wide attack clause is a potential one-turn kill on a wide board. Playtest against swarm mirror. If needed, limit to "attack up to 2 monsters" instead of all.
-9. AI-048 Bonecrown Diadem — The death-save + revive clause on Wraith Sovereign is very sticky. Consider "banish this card" instead of "send to Graveyard" on the save trigger if it proves un-removable.
+1. DS-008 Abyssal Cantor — The 50 AP activation tax is broadly powerful and may need to become 25 AP or a flat "pay 50 AP per card activation" limit. If it proves oppressive, consider limiting the tax to Spell/Trap activations only.
+2. DS-025 Chorus of Waves — The per-turn bounce on any summon is extremely strong. Playtest against aggro. May need to be limited to "once per turn, when the opponent Normal Summons exactly 1 monster" rather than any summon.
+3. DS-029 Gravewind — Free recursion every turn is powerful. The End Phase timing limits combat utility but the attrition is real. Consider adding a "banish from Graveyard after use" clause if it proves too sticky.
+4. DS-039 Vault Lockdown — The 75 AP tax is roughly 15% of the opponent's expected income. Against a low-roll deck this could be backbreaking. Consider lowering to 50 AP if it warps the meta.
+5. DS-049 Cindervault Core — The AP-loss negation clause is very situational. If it never comes up in playtesting, replace it with something more active (e.g., "once per turn, when you pay AP for a Relic card, pay 1 less").
+6. DS-042 Emberfang Blade — +300 ATK is a massive swing on the 3000 HP scale (10% of starting life per swing). If Cinder Squire + Blade (480 ATK on turn 2) proves oppressive, reduce to +240 ATK.
+7. DS-020 Furnace Colossus — 660 ATK is the highest stat in the file. 660 damage is 22% of the opponent's starting life per swing. Five direct attacks win the game. This is intentional, but if playtesting shows it's too easy to summon, increase the AP cost to 10 or require 3 tributes.
+8. DS-011 Verdant Alpha — The board-wide attack clause is a potential one-turn kill on a wide board. Playtest against swarm mirror. If needed, limit to "attack up to 2 monsters" instead of all.
+9. DS-048 Bonecrown Diadem — The death-save + revive clause on Wraith Sovereign is very sticky. Consider "banish this card" instead of "send to Graveyard" on the save trigger if it proves un-removable.
 10. All Ashen Court self-damage numbers — The current values (90–240 HP per effect) are estimates. If Ashen Court is winning too easily, increase the self-damage by ~25%. If it's losing too easily, decrease it.
 11. New to this revision — Heavy burns: Ashfall Requiem (240 damage, 8% of life) and Cinder Lash's ATK swing (+240) are now proportionally large enough that two of them can swing a game by 16% life in one turn. Watch for Ashen Court aggro being too explosive; the intended answer is that self-damage keeps them honest, but playtest confirms.
 12. New to this revision — Big-body finishers: Furnace Colossus (660 ATK) and Abyssal Cantor (600 ATK) are 20%+ of the opponent's starting life per swing. These are meant to be decisive, but the summon requirements (2 tributes, or banishing 2 Choir from GY) should be respected. If either is being cheated out too easily, raise the requirements, not the AP cost.
@@ -1152,7 +1152,7 @@ The core rules now say 3000 HP. All ATK/DEF and damage values in this file are c
 
 7.2. Summon Limit & Special Summons
 
-The rules say: "Normal Summon + Special Summon = 2 total per turn unless card text overrides." I assumed every Special Summon effect in this collection counts against this cap unless the card explicitly says it does not. Cards AI-009, AI-012, AI-026, and AI-045 (token spawns) explicitly bypass the cap via "does not count against your summon limit," as permitted by §6.
+The rules say: "Normal Summon + Special Summon = 2 total per turn unless card text overrides." I assumed every Special Summon effect in this collection counts against this cap unless the card explicitly says it does not. Cards DS-009, DS-012, DS-026, and DS-045 (token spawns) explicitly bypass the cap via "does not count against your summon limit," as permitted by §6.
 
 7.3. Token Cards
 
@@ -1160,7 +1160,7 @@ Tokens are not cards — they do not have a "Type" or "Rarity" and do not go to 
 
 7.4. AP Refund / AP Loss
 
-The rules do not specify whether AP can be refunded by card effects. I assumed not unless the card says so. Cards like AI-039 Vault Lockdown explicitly reduce AP, which I interpreted as reducing the current AP pool (not future AP rolls).
+The rules do not specify whether AP can be refunded by card effects. I assumed not unless the card says so. Cards like DS-039 Vault Lockdown explicitly reduce AP, which I interpreted as reducing the current AP pool (not future AP rolls).
 
 7.5. Equip Target Removal
 
@@ -1176,7 +1176,7 @@ The rules say players pay HP. The exact timing (i.e., can you pay down to 1 HP?)
 
 7.8. AP Cost Payment During Chains
 
-The rules do not specify whether AP must be committed up front or can be paid upon resolution. I assumed up front (as in Yu-Gi-Oh). This affects card AI-025 Chorus of Waves and AI-039 Vault Lockdown, which explicitly specify AP payments.
+The rules do not specify whether AP must be committed up front or can be paid upon resolution. I assumed up front (as in Yu-Gi-Oh). This affects card DS-025 Chorus of Waves and DS-039 Vault Lockdown, which explicitly specify AP payments.
 
 7.9. Battle Damage to Defense Position
 
@@ -1188,7 +1188,7 @@ Since the first player cannot draw or attack on turn 1, I assumed the second pla
 
 7.11. New — Scale-Sensitive Recursion Thresholds
 
-Card AI-015 Ossuary Priest references "12 ATK or less" in the 100 HP version, now "360 ATK or less." If the design team decides that 3000 HP uses different thresholds than ×30 scaling, I've kept the relative intent intact — Ossuary Priest revives cheap bodies, not bosses. Adjust the exact number to match your intended cheap-body cutoff.
+Card DS-015 Ossuary Priest references "12 ATK or less" in the 100 HP version, now "360 ATK or less." If the design team decides that 3000 HP uses different thresholds than ×30 scaling, I've kept the relative intent intact — Ossuary Priest revives cheap bodies, not bosses. Adjust the exact number to match your intended cheap-body cutoff.
 
 7.12. New — Equipment Buff Values
 
@@ -1196,4 +1196,4 @@ Equipment Relic ATK bonuses are 120–300 on this scale (4%–10% of starting li
 
 ---
 
-End of document. Total cards: 50 (AI-001 through AI-050). All combat values remain calibrated for 3000 HP; AP values use the AP1000 economy.
+End of document. Total cards: 50 (DS-001 through DS-050). All combat values remain calibrated for 3000 HP; AP values use the AP1000 economy.
