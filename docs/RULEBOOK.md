@@ -3,7 +3,7 @@
 **Status:** Foundational draft, version 0.2. Accepted foundations are distinguished from provisional rules that still need playtesting.
 
 ## 1. Game overview
-Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Traps, and Relics. Its defining resource mechanic is a D40 roll that contributes to the active player's Action Point (AP) pool.
+Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Traps, and Relics. Its defining resource mechanic is four independent 0–250 dice rolled together; their sum contributes to the active player's Action Point (AP) pool.
 
 ## 2. Victory and health
 - Each player starts with 3000 HP.
@@ -28,7 +28,7 @@ Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Trap
 ## 5. Turn sequence
 Recommended sequence:
 1. Draw Phase — draw 1 card if required and hand capacity allows.
-2. AP Phase — roll D40 and add the result to carried AP, subject to the 60 AP cap.
+2. AP Phase — roll four independent 0–250 dice simultaneously, add their total (0–1000) to carried AP, subject to the 1500 AP cap.
 3. Upkeep Phase — pay costs for active cards that explicitly require upkeep.
 4. Main Phase 1 — summon, play Spells, set Traps, change legal battle positions, and activate legal effects.
 5. Battle Phase — declare and resolve attacks, subject to restrictions.
@@ -38,15 +38,16 @@ Recommended sequence:
 Exact response windows and effect-chain timing are a later rules pass.
 
 ## 6. Action Points
-- At the start of each turn, the active player rolls a D40.
-- Add the result to unspent AP from the previous turn.
-- The AP reserve cannot exceed 60.
+- At the start of each turn, the active player rolls four independent dice simultaneously. Each die has 251 equally likely results: any integer from 0 through 250.
+- Add the sum of all four dice (0–1000) to unspent AP from the previous turn.
+- The AP reserve cannot exceed 1500.
+- The expected dice total is 500 AP per turn; actual results vary from 0 to 1000.
 - Unspent AP carries over, up to the cap.
 - AP pays for deployment, activated abilities, extra attacks, and any other cost explicitly printed on a card.
 - Deployment costs and ability costs are separate when a card specifies both.
 - A player cannot pay a cost they cannot afford.
 
-**Provisional reroll rule:** Each player may reroll their D40 once per duel. The second result must be accepted; the player cannot choose the higher result. Card effects may grant further dice manipulation.
+**Provisional reroll rule:** Each player may reroll all four dice together once per duel. The second total must be accepted; the player cannot choose the higher total. Card effects may grant further dice manipulation.
 
 ## 7. Primary card types
 1. **Monster:** a field creature with ATK, DEF, battle position, deployment/summon requirements, and optional effects.
@@ -148,7 +149,7 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 - Effects must state timing, target, duration, cost, and destination where relevant.
 - Costs are paid before resolution unless the effect says otherwise.
 - Legendary or Forbidden status does not itself grant an ability; the card must state its actual effect.
-- Where a familiar Yu-Gi-Oh-style convention is useful and does not conflict with Ashen-Pact's D40/AP systems, prefer the familiar convention over inventing an unnecessary new rule.
+- Where a familiar Yu-Gi-Oh-style convention is useful and does not conflict with Ashen-Pact's four-dice/AP system, prefer the familiar convention over inventing an unnecessary new rule.
 
 ## 15. Open items for the next rules pass
 - Tie procedure for deciding the first player.
@@ -162,4 +163,4 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 - Which card effects can exceed field and per-turn summon limits.
 - Whether face-down Spell/Trap/Relic cards may be set in every shared back-row slot without type-specific restrictions.
 
-**Design principle:** Keep the basic rules familiar and learnable. Add strategic depth through cards and archetypes rather than unnecessary base-rule complexity. Yu-Gi-Oh is the primary rules reference where practical; Ashen-Pact's D40/AP economy and its own balance remain original.
+**Design principle:** Keep the basic rules familiar and learnable. Add strategic depth through cards and archetypes rather than unnecessary base-rule complexity. Yu-Gi-Oh is the primary rules reference where practical; Ashen-Pact's four-dice/AP economy and its own balance remain original.
