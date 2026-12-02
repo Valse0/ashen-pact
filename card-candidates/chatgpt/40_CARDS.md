@@ -323,7 +323,7 @@
 - **Flavor:** It points toward what you need, not what you want.
 
 ### AP-CG-035 — Emergency AP Cell
-- **Type:** Support
+- **Type:** Relic
 - **Archetype:** Relic-Tech, Alchemy
 - **Rarity:** Common
 - **AP cost:** 0
@@ -331,7 +331,7 @@
 - **Flavor:** A little stored lightning for a very bad day.
 
 ### AP-CG-036 — Chronicle of Fallen Names
-- **Type:** Support
+- **Type:** Relic
 - **Archetype:** Undead, Archive, Graveyard
 - **Rarity:** Rare
 - **AP cost:** 7
@@ -339,7 +339,7 @@
 - **Flavor:** A name remembered can still open a sealed door.
 
 ### AP-CG-037 — Banner of the Unbroken Line
-- **Type:** Support
+- **Type:** Relic
 - **Archetype:** Warrior, Military, Battle Relics
 - **Rarity:** Common
 - **AP cost:** 6
@@ -347,7 +347,7 @@
 - **Flavor:** Two blades are stronger when they march beneath one banner.
 
 ### AP-CG-038 — Dice of the Unquiet
-- **Type:** Support
+- **Type:** Relic
 - **Archetype:** Fate, Cursed Relics
 - **Rarity:** Epic
 - **AP cost:** 8
@@ -355,7 +355,7 @@
 - **Flavor:** Fate can be nudged. It cannot be bribed twice.
 
 ### AP-CG-039 — Field Medic's Satchel
-- **Type:** Support
+- **Type:** Relic
 - **Archetype:** Healer, Explorer Guild
 - **Rarity:** Common
 - **AP cost:** 5
@@ -363,7 +363,7 @@
 - **Flavor:** The smallest kit can save the grandest hero.
 
 ### AP-CG-040 — Archive of Unfinished Wars
-- **Type:** Support
+- **Type:** Relic
 - **Archetype:** Archive, Ancient Relics, Strategy
 - **Rarity:** Legendary
 - **AP cost:** 12
