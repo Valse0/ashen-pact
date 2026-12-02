@@ -3,7 +3,7 @@
 **Status:** Foundational draft, version 0.2. Accepted foundations are distinguished from provisional rules that still need playtesting.
 
 ## 1. Game overview
-Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Traps, and Support cards. Its defining resource mechanic is a D40 roll that contributes to the active player's Action Point (AP) pool.
+Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Traps, and Relics. Its defining resource mechanic is a D40 roll that contributes to the active player's Action Point (AP) pool.
 
 ## 2. Victory and health
 - Each player starts with 100 HP.
@@ -52,7 +52,14 @@ Exact response windows and effect-chain timing are a later rules pass.
 1. **Monster:** a field creature with ATK, DEF, battle position, deployment/summon requirements, and optional effects.
 2. **Spell:** a one-shot or continuous magical effect.
 3. **Trap:** normally set face-down and activated in response to a defined condition.
-4. **Support:** utility cards affecting AP, dice, drawing, deck, Graveyard, or field management.
+4. **Relic:** an artifact, equipment, weapon, armor, talisman, device, or other significant object. Relics may be Normal, Continuous, Quick, or Equipment cards; their text defines how they enter, remain in, attach to, or leave the field.
+
+### 7.1 Relics
+- Relics use the shared Spell/Trap/Relic Zones; they do not create extra field slots.
+- A Relic must state whether it is Normal, Continuous, Quick, or Equipment.
+- Equipment Relics must identify a legal Monster to equip to and define what happens if that Monster leaves the field.
+- Normal and Quick Relics normally go to the Graveyard after resolving. Continuous and Equipment Relics remain on the field while their text permits it.
+- Exact equip limits, replacement rules, and response windows remain open for a later rules pass.
 
 Every card must declare at least one **Archetype**. A card may belong to more than one archetype. Archetypes may represent mythology, species, factions, cultures, magical disciplines, historical motifs, or other coherent themes.
 
@@ -61,7 +68,7 @@ Legendary, Forbidden, Egyptian, Dragon, and similar labels may be rarity/status 
 ## 8. Field and summoning limits
 **Accepted field layout for each player:**
 - 5 Monster Zones.
-- 3 shared Spell/Trap/Support Zones.
+- 3 shared Spell/Trap/Relic Zones.
 - A Deck area and Graveyard.
 
 **Accepted summoning limits:**
@@ -153,6 +160,6 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 - Empty-deck loss timing.
 - Detailed material/AP rules for Tribute, Fusion, and Ritual Summons.
 - Which card effects can exceed field and per-turn summon limits.
-- Whether face-down Spell/Trap/Support cards may be set in every shared back-row slot without type-specific restrictions.
+- Whether face-down Spell/Trap/Relic cards may be set in every shared back-row slot without type-specific restrictions.
 
 **Design principle:** Keep the basic rules familiar and learnable. Add strategic depth through cards and archetypes rather than unnecessary base-rule complexity. Yu-Gi-Oh is the primary rules reference where practical; Ashen-Pact's D40/AP economy and its own balance remain original.
