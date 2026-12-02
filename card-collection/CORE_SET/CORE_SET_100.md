@@ -1,7 +1,7 @@
 # Ashen-Pact — Randomly Selected Core 100
 
 **Selection method:** 100 distinct integers randomly selected from 1–300 and supplied by the project owner.
-**Placement:** Provisional initial Core Set candidate pool. Individual review and final playable approval remain pending.
+**Placement:** 98-card active candidate pool after excluding the 2 selected IDs that were removed from the active pool. Revision text for flagged cards is maintained in `card-collection/REVISION/CORE_100_REVISION_PACK_V1.md`. Final balance approval remains pending.
 **Important:** This is a random sample, not a quality ranking or a balance approval.
 
 ## Contributor distribution
