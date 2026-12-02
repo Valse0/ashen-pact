@@ -3,7 +3,7 @@ Bu belge, iki oyunculu fantastik kart düellosu oyunu Ashen-Pact için güncelle
 3000 HP ölçeği, 4000 LP ile oynanan Speed Duel ve Duel Links formatlarına ilişkin strateji analizlerinde de gözlemlendiği üzere agresif saldırıları ve doğrudan can hasarını (burn) hızla belirleyici kılar. Bu nedenle koleksiyon, tek turda 3000 HP'yi sıfırlayabilecek kontrolsüz komboları (OTK) ve Yu-Gi-Oh benzeri oyunlarda avantaj patlamasına yol açtığı topluluk tartışmalarında vurgulanan "tur başına bir kez" (HOPT) kısıtı eksikliklerini önleyecek biçimde tasarlanmıştır. Aynı zamanda 20 kartlık ince destelerde Ritual ve Fusion gibi çok parçalı çağırma yöntemlerinin "ölü çekim" (dead draw) yüzünden tıkanmasını engellemek için arama, esnek çağırma alanı ve mezarlık geri dönüşüm mekanikleri doğrudan kart metinlerine yerleştirilmiştir. [1][2][3][4][5]
 Temel kurallarda yer almayan ancak kart metinlerinin çalışabilmesi için zorunlu olan alan ve zamanlama boşlukları (örneğin Fusion yaratıkların 20 kartlık destede mi yoksa ayrı bir alanda mı duracağı, Quick Relic aktivasyon penceresi ve Tribute Summon'ın Normal Summon hakkını kullanıp kullanmadığı) son bölümde açıkça varsayım olarak tanımlanmıştır. Aşağıdaki yedi bölüm, koleksiyonun tasarım metodolojisinden tek tek 50 kartın tam şablonlarına ve denge analizine kadar tüm yapıyı kapsamlı biçimde sunmaktadır.
 1. Tasarım Yaklaşımı
-Koleksiyonun tasarım felsefesi üç temel matematiksel sütun üzerine kuruludur: four 0–250 dice/1500 AP ekonomisi, 20 kartlık hipergeometrik deste tutarlılığı ve 3000 HP savaş ölçeği. Oyuncu her tur başında her biri 0–250 arasında sonuç veren dört zar zarı atar; bu zarın beklenen ortalaması 500, standart sapması ise 11.54'tür. Oyuncunun düello başına bir kez sahip olduğu yeniden atış (reroll) hakkı, 20 veya daha düşük sonuçlarda kullanıldığında tek turluk beklenen AP kazancını 25.50'ye (+125 AP) çıkarır. İlk turda 375 AP veya daha düşük zar atma olasılığı %37.5 iken yeniden atışla %14.06'ya düşer; 625 AP maliyetli bir hamleyi ilk turda karşılama olasılığı ise yeniden atışsız %40.0, yeniden atışla %64.0 düzeyindedir. İki tur boyunca hiç AP harcamadan biriktirme senaryosunda dahi toplam AP'nin 50 ve üzerine çıkma olasılığı %31.0'da kalmaktadır. Bu veriler ışığında, erken oyun kartları 3–250 AP bandında (38 kart) yoğunlaştırılmış, 16–600 AP bandındaki üst düzey tehditler (8 kart) ise ya birikmiş AP gerektirecek ya da düşük maliyetli büyü ve tuzaklarla desteklenecek biçimde ölçeklendirilmiştir.
+Koleksiyonun tasarım felsefesi 3000 HP savaş ölçeği, 20 kartlık deste tutarlılığı ve yeni AP1000 ekonomisi üzerine kuruludur. Her tur başında dört bağımsız 0–250 zar aynı anda atılır; toplam 0–1000 AP üretilir. Beklenen toplam 500 AP, standart sapma yaklaşık 144.91 AP'dir. Kullanılmayan AP sonraki tura taşınır ve rezerv 1500 AP ile sınırlıdır. Düello başına bir kez dört zarın tamamı yeniden atılabilir; yeni toplam kabul edilir. AP maliyetleri ve AP üreten/azaltan efektler bu dosyanın AP1000 sürümünde ×25 ölçeğe taşınmıştır. Erken oyun kartları anlamlı tek hamleler sunacak, ağır boss çağrıları ise AP birikimi ve/veya malzeme gerektirecek biçimde korunmuştur.
 İkinci sütun olan 20 kartlık deste dinamiği, hem açılış tutarlılığını hem de kart kaybı riskini belirler. 20 kartlık bir destede ilk oyuncunun 5 kartlık başlangıç elinde tek kopyalık bir kartı görme olasılığı %25.0, iki kopyada %44.7, üç kopyada %60.1'dir; ikinci oyuncunun ilk tur çekimiyle oluşan 6 kartlık elinde bu oranlar sırasıyla %30.0, %52.1 ve %68.1'e yükselir. Buna karşın, A ve B gibi iki farklı parçayı aynı anda açılış elinde bulma olasılığı üçer kopyada bile ilk elde %33.3, ikinci oyuncuda %43.8 ile sınırlıdır. 20 kartlık formatlara dair oyuncu ve strateji analizleri, tek başına iş görmeyen ölü çekimlerin ve özellikle ikinci gitmeye uygun olmayan durumsal tek kopya kartların deste tutarlılığını bozarak maçların yaklaşık %10'unu daha deste kurma aşamasında kaybettirebildiğini belirtmektedir. Bu nedenle koleksiyondaki Fusion ve Ritual hatları (⁠GEM-006⁠, ⁠GEM-016⁠, ⁠GEM-027⁠, ⁠GEM-036⁠) ya büyü gerektirmeyen Contact Fusion mekaniğiyle, ya mezardan çağırma esnekliğiyle ya da hedef bulunamadığında deste karıştırma veya arama seçeneği sunan ikili efektlerle tasarlanmıştır. Ek kart çekimi olmadan ilk oyuncunun 16. turda, ikinci oyuncunun 15. turda destesi tükeneceği için mezarlık odaklı Ashen Crypt arketipine kartları destenin altına döndürme (⁠GEM-024⁠, ⁠GEM-026⁠) güvencesi eklenmiştir. [1][2][3][4][5]
 Üçüncü sütun olan 3000 HP savaş ölçeği, yaratık istatistiklerinin ve doğrudan can etkilerinin agresif ama tek taraflı olmayan bir tempo üretmesini gerektirir. 3000 HP'nin %5'i 150 HP, %10'u 300 HP, %15'i 450 HP ve %20'si 600 HP'ye karşılık gelir. Doğrudan saldırı hasarı erken oyunda 600–1150 ATK, orta oyunda 1200–1850 ATK ve geç oyunda 1950–2500 ATK bandında tutulmuş; böylece ortalama bir düellonun 4 ila 7 tur arasında sonuçlanması hedeflenmiştir. Ayrıca, kart oyunu tasarım tartışmalarında oyuncuların en çok şikâyet ettiği sonsuz döngülerin oyunu kilitlemesini veya beraberliğe zorlamasını önlemek amacıyla kaynak üreten, mezarlıktan çağıran ve ekstra saldırı sağlayan her karta kesin "tur başına bir kez" veya "düello başına bir kez" sınırları ile net AP bedelleri tanımlanmıştır. [1][2][3][4][5]
 2. 50 Kartın Türlere, Nadirliğe ve Kaynak Eğrisine Göre Dağılımı
@@ -79,7 +79,7 @@ Ritual Summon
 %8.7 (Yaratık)
 Esnek Ritual yapıları (Morath ve Aurelia)
 
-AP maliyet dağılımı incelendiğinde, 1–125 AP bandında 16 kart, 6–250 AP bandında 22 kart, 11–375 AP bandında 4 kart, 16–500 AP bandında 4 kart ve 21–650 AP bandında 4 kart yer almaktadır. Bu dağılım, düşük bir four 0–250 dice zarında dahi (örneğin 8–300 AP) oyuncunun en az bir anlamlı hamle yapabilmesini garanti ederken, yüksek maliyetli boss yaratıkların tek turda kolayca istiflenmesini engeller.
+Özgün maliyet dağılımı ×25 ölçeğe taşınmıştır. Böylece eski 1–5 AP bandı 25–125 AP, 6–10 AP bandı 150–250 AP, 11–15 AP bandı 275–375 AP, 16–20 AP bandı 400–500 AP ve 21–26 AP bandı 525–650 AP olur. Bu maliyetler 500 AP ortalama üretim ve 1500 AP rezerv sınırıyla değerlendirilmelidir; her turda birden fazla güçlü çağrıyı zincirlemeyi otomatik hâle getirmez.
 Arketip
 Toplam Kart
 Monster
@@ -127,7 +127,7 @@ Tuzak kontrolü, rakip AP/ATK düşürme ve lanetli Relic
 Pyreborn (11 kart), ateş ve ejderha temalı agresif bir saldırı (aggro/burn) arketipidir. Güçlü yönü düşük ve orta maliyetli yaratıklarla hızlı HP baskısı kurması, savaş dışı küçük hasarlarla rakibi menzile sokması ve ⁠GEM-006⁠ aracılığıyla 2500 ATK'lı ⁠GEM-005⁠ yaratığına ulaşabilmesidir. Zayıf yönü ise savunma değerlerinin düşük olması (400–800 DEF aralığı) ve el ile saha kaynaklarını hızla tüketmesidir.
 Aegis Citadel (10 kart), kutsal düzen ve zırhlı savaşçılar etrafında kurulu savunma ve karşı saldırı arketipidir. Ashen-Pact savaş kuralı gereği saldıran yaratığın ATK değeri savunanın DEF değerinden düşük olduğunda saldıran yaratık yok edilip sahibi fark kadar HP kaybettiği için, yüksek DEF değerleri (950–2500 DEF) doğrudan öldürücü bir kalkana dönüşür. Güçlü yönü dayanıklılık, can yenileme ve ⁠GEM-016⁠ Contact Fusion çıkışıdır; zayıf yönü ise savaş dışı doğrudan yok etme etkilerine karşı yavaş kalması ve yüksek AP bakım gereksinimidir.
 Ashen Crypt (10 kart), ölümsüzler ve ruhlar üzerine kurulu mezarlık (Graveyard) tabanlı yıpratma ve Ritual arketipidir. Kartlarını bilerek mezarlığa göndererek (⁠GEM-022⁠, ⁠GEM-023⁠) hem stat artışı elde eder hem de ⁠GEM-028⁠ ve ⁠GEM-026⁠ gibi canlandırma/Ritual hedeflerini hazırlar. Güçlü yönü uzun süreli kaynak dayanıklılığı ve 20 kartlık destede tükenmeyi önleyen geri döndürme döngüsüdür; zayıf yönü ise erken oyunda mezarlık dolmadan yavaş başlaması ve yoğun AP harcamasıdır.
-Chronoweave (10 kart), simya ve göksel kehanet temalı AP ekonomisi ve deste kontrol arketipidir. Ashen-Pact'in özgün four 0–250 dice zar ve 1500 AP sınır mekanikleriyle doğrudan etkileşime girerek düşük zarları telafi eder (⁠GEM-033⁠), fazla AP'yi depolar (⁠GEM-038⁠) ve rakibin zarını bozar (⁠GEM-040⁠). Güçlü yönü tutarlılık ve kaynak avantajıdır; zayıf yönü ise doğrudan yaratık yok etme araçlarının azlığı ve saldırı gücünün diğer arketiplere kıyasla orta seviyede kalmasıdır.
+Chronoweave (10 kart), simya ve göksel kehanet temalı AP ekonomisi ve deste kontrol arketipidir. AP1000 sisteminde düşük toplamları telafi eder, 1500 AP sınırına takılacak taşmayı depolar ve rakibin dört zarından birini hedefleyerek sonucu bozar. Güçlü yönü tutarlılık ve kaynak avantajıdır; zayıf yönü doğrudan yaratık yok etme araçlarının azlığı ve saldırı gücünün diğer arketiplere kıyasla orta seviyede kalmasıdır.
 Veilthorn (9 kart), gölge, lanet ve dikenli doğa temalı kontrol ve bozma (disruption) arketipidir. Rakibin AP rezervini eritir (⁠GEM-042⁠), yaratıklarını zayıflatıp saldırılarını ek AP vergisine bağlar (⁠GEM-047⁠) ve rakip yaratığa takılabilen lanetli Equipment Relic (⁠GEM-049⁠) ile cezalandırır. Güçlü yönü rakibin oyun planını kilitlemesi ve ⁠GEM-048⁠ ile sürpriz tepki verebilmesidir; zayıf yönü ise yaratık sayısının azlığı nedeniyle kendi tahtası boş kaldığında savunmasız kalabilmesidir.
 Ek olarak, kartların taşıdığı ikincil arketip etiketleri (⁠Dragons⁠, ⁠Warriors⁠, ⁠Sacred Order⁠, ⁠Alchemy⁠, ⁠Celestial⁠, ⁠Shadow⁠, ⁠Spirits⁠, ⁠Graveyard⁠, ⁠Curses⁠) karma deste kurulumlarına izin verir. Örneğin ⁠GEM-010⁠ hem Pyreborn hem de Aegis Citadel savaşçılarınca kuşanılabilirken, ⁠GEM-029⁠ Shadow etiketi üzerinden Veilthorn kontrol desteleriyle doğal uyum sağlar.
 4. 50 Kartlık Koleksiyon (GEM-001 – GEM-050)
@@ -136,7 +136,7 @@ GEM-001 — Cinder Whelp
 ￼ Type: Monster
 ￼ Archetype: Pyreborn / Dragons
 ￼ Rarity: Common
-￼ AP Cost: 2500 AP (Summon), 75 AP (Effect)
+￼ AP Cost: 100 AP (Summon), 75 AP (Effect)
 ￼ ATK / DEF: 700 / 400
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 100 AP ödeyerek elden Normal Summon yapılır (tur başına 1 Normal Summon sınırına dahildir).
@@ -147,7 +147,7 @@ GEM-002 — Emberscale Lancer
 ￼ Type: Monster
 ￼ Archetype: Pyreborn / Warriors
 ￼ Rarity: Common
-￼ AP Cost: 5000 AP
+￼ AP Cost: 200 AP
 ￼ ATK / DEF: 1150 / 600
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 200 AP ödeyerek elden Normal Summon yapılır.
@@ -159,7 +159,7 @@ GEM-004 — Ignis Marauder
 ￼ Type: Monster
 ￼ Archetype: Pyreborn / Dragons
 ￼ Rarity: Rare
-￼ AP Cost: 10000 AP (Summon), 150 AP (Effect)
+￼ AP Cost: 400 AP (Summon), 150 AP (Effect)
 ￼ ATK / DEF: 1850 / 800
 ￼ Summon Method: Tribute Summon
 ￼ Summon Requirements: Sahandaki 1 yaratığı feda edip (Graveyard'a gönderip) 400 AP ödeyerek Normal Summon hakkınla Tribute Summon yapabilirsin (tur başına 1 Normal Summon ve 2 çağırma sınırına dahildir).
@@ -170,7 +170,7 @@ GEM-005 — Vaelgor, Sovereign of Cinders
 ￼ Type: Monster
 ￼ Archetype: Pyreborn / Dragons
 ￼ Rarity: Legendary
-￼ AP Cost: 13750 AP (Summon), 200 AP (Effect)
+￼ AP Cost: 550 AP (Summon), 200 AP (Effect)
 ￼ ATK / DEF: 2500 / 1500
 ￼ Summon Method: Fusion Summon
 ￼ Summon Requirements: Yalnızca "Molten Confluence" (⁠GEM-006⁠) büyüsü aktive edilerek, elinden veya sahandan en az 1 "Dragons" yaratığı içeren 2 "Pyreborn" yaratığını malzeme olarak Graveyard'a gönderip 550 AP ödenerek elden veya desteden Fusion Summon ile çağrılabilir (tur başına 2 çağırma sınırına dahildir).
@@ -182,7 +182,7 @@ GEM-007 — Scorched Earth Pact
 ￼ Type: Spell
 ￼ Archetype: Pyreborn
 ￼ Rarity: Rare
-￼ AP Cost: 4255 AP (Activation), 75 AP (Upkeep)
+￼ AP Cost: 175 AP (Activation), 75 AP (Upkeep)
 ￼ Classification: Continuous
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2. Sahadaki Spell / Trap / Relic Zone alanlarından 1 tanesini işgal eder ve sahada kalır. Bakım Maliyeti (Upkeep Phase): Her tur kendi Upkeep Phase aşamanda 75 AP öde veya bu kartı yok et (Graveyard'a gönder). Hedef: Sahandaki tüm açık "Pyreborn" yaratıklar. Etki: Sahandaki açık tüm "Pyreborn" yaratıklar yalnızca kendi Battle Phase aşamanda +200 ATK kazanır. Ayrıca tur başına bir kez, kendi "Pyreborn" yaratıklarından biri savaşta veya kart efektiyle yok edilip Graveyard'a gönderildiğinde rakibine 250 HP hasar ver. Etki Süresi: Sahada kaldığı ve bakım maliyeti ödendiği sürece sürekli. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.
 ￼ Lore: Yakılan her karış toprak, düşmanın nefesini biraz daha kısan bir yemindir.
@@ -191,7 +191,7 @@ GEM-008 — Kindle the Pyre
 ￼ Type: Spell
 ￼ Archetype: Pyreborn
 ￼ Rarity: Common
-￼ AP Cost: 2500 AP
+￼ AP Cost: 100 AP
 ￼ Classification: Normal
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 (tur başına bir kez). Hedef: Elindeki veya destendeki 1 "Pyreborn" kartı. Etki: 100 AP öde, seçilen "Pyreborn" kartını Graveyard'a gönder (desteden seçtiysen desteni karıştır) ve rakibine 150 HP hasar ver; eğer gönderilen kart bir Monster ise +75 AP kazan (maksimum 1500 AP sınırını aşamaz). Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Küçük bir kıvılcım, doğru rüzgârla koca bir orduyu uyandırabilir.
@@ -200,7 +200,7 @@ GEM-009 — Backdraft Detonation
 ￼ Type: Trap
 ￼ Archetype: Pyreborn
 ￼ Rarity: Common
-￼ AP Cost: 3005 AP
+￼ AP Cost: 125 AP
 ￼ Classification: Normal
 ￼ Trigger: Rakibin açık bir "Pyreborn" yaratığına saldırdığında veya senin "Pyreborn" yaratığın rakibin bir kart efektiyle yok edildiğinde.
 ￼ Effect: Aktivasyon Zamanı: Savaş ilanı anında veya yok edilme sonrasında (kurulduğu tur aktive edilemez). Hedef: Saldıran rakip yaratık (saldırı tetiklediyse) veya rakip oyuncu. Etki: 125 AP öde; saldırı tetiklediyse saldırıyı durdur ve saldıran yaratığı yok et (Graveyard'a gönder), ardından rakibine 300 HP hasar ver. Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
@@ -211,7 +211,7 @@ GEM-011 — Brazier of Rekindling
 ￼ Type: Relic
 ￼ Archetype: Pyreborn
 ￼ Rarity: Epic
-￼ AP Cost: 5505 AP (Activation), 150 AP (Effect)
+￼ AP Cost: 225 AP (Activation), 150 AP (Effect)
 ￼ Classification: Continuous
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 225 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Etki: Tur başına bir kez, Main Phase 1 sırasında Graveyard'ında en az 2 "Pyreborn" kartı varsa 150 AP ödeyerek Graveyard'ındaki 1 "Pyreborn" yaratığı eline alabilirsin (el sınırı 7 karttır). Bu açık Relic rakibin bir kart efektiyle yok edilirse rakibine 300 HP hasar ver. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.
 ￼ Lore: Sönen küller bu sunakta toplandıkça ejderhaların nefesi asla tamamen dinmez.
@@ -220,7 +220,7 @@ GEM-012 — Bastion Squire
 ￼ Type: Monster
 ￼ Archetype: Aegis Citadel / Warriors
 ￼ Rarity: Common
-￼ AP Cost: 2500 AP (Summon), 100 AP (Effect)
+￼ AP Cost: 100 AP (Summon), 100 AP (Effect)
 ￼ ATK / DEF: 400 / 950
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 100 AP ödeyerek elden Attack Position veya face-down Defense Position konumunda Normal Summon yapılabilir.
@@ -231,7 +231,7 @@ GEM-013 — Ironclad Phalanx
 ￼ Type: Monster
 ￼ Archetype: Aegis Citadel / Warriors
 ￼ Rarity: Common
-￼ AP Cost: 5000 AP (Summon), 100 AP (Protection Effect)
+￼ AP Cost: 200 AP (Summon), 100 AP (Protection Effect)
 ￼ ATK / DEF: 700 / 1450
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 200 AP ödeyerek elden Normal Summon yapılır.
@@ -242,7 +242,7 @@ GEM-014 — Dawnward Sentinel
 ￼ Type: Monster
 ￼ Archetype: Aegis Citadel / Sacred Order
 ￼ Rarity: Rare
-￼ AP Cost: 6755 AP
+￼ AP Cost: 275 AP
 ￼ ATK / DEF: 950 / 1750
 ￼ Summon Method: Special Summon
 ￼ Summon Requirements: Sahanda açık Defense Position konumunda başka bir "Aegis Citadel" yaratığın varsa ve kendi HP değerin 2200 veya altındaysa (ya da rakibin senden daha fazla yaratık kontrol ediyorsa), Main Phase 1 veya 2 sırasında 275 AP ödeyerek elinden Defense Position konumunda Special Summon yapabilirsin (tur başına 2 çağırma sınırına dahildir).
@@ -253,7 +253,7 @@ GEM-015 — High Warden Solarius
 ￼ Type: Monster
 ￼ Archetype: Aegis Citadel / Sacred Order
 ￼ Rarity: Epic
-￼ AP Cost: 11250 AP (Summon), 125 AP (Effect)
+￼ AP Cost: 450 AP (Summon), 125 AP (Effect)
 ￼ ATK / DEF: 1550 / 2150
 ￼ Summon Method: Tribute Summon
 ￼ Summon Requirements: Sahandaki 1 yaratığı feda edip 450 AP ödeyerek Normal Summon hakkınla Tribute Summon yapabilirsin (tur başına 1 Normal Summon ve 2 çağırma sınırına dahildir).
@@ -265,7 +265,7 @@ GEM-017 — Bulwark Formation
 ￼ Type: Spell
 ￼ Archetype: Aegis Citadel
 ￼ Rarity: Common
-￼ AP Cost: 3005 AP
+￼ AP Cost: 125 AP
 ￼ Classification: Normal
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2. Hedef: Sahandaki açık tüm "Aegis Citadel" yaratıklar. Etki: 125 AP öde; sahandaki açık tüm "Aegis Citadel" yaratıklar rakibinin bir sonraki End Phase'ine kadar +400 DEF kazanır. Eğer şu anda Defense Position konumunda en az 2 yaratık kontrol ediyorsan 1 kart çek (el sınırı 7 karttır). Etki Süresi: Rakibin End Phase'ine kadar. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Borazan tek bir nota çaldığında tüm tabur kalkanlarını birbirine kilitler.
@@ -274,7 +274,7 @@ GEM-018 — Citadel's Decree
 ￼ Type: Spell
 ￼ Archetype: Aegis Citadel / Sacred Order
 ￼ Rarity: Rare
-￼ AP Cost: 5000 AP (Activation), 75 AP (Upkeep)
+￼ AP Cost: 200 AP (Activation), 75 AP (Upkeep)
 ￼ Classification: Continuous
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 200 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Bakım Maliyeti (Upkeep Phase): Her tur 75 AP öde veya bu kartı yok et (Graveyard'a gönder). Hedef: Sahandaki açık "Aegis Citadel" yaratıklar ve saldıran rakip. Etki: Rakibinin Attack Position konumundaki bir yaratığı senin Defense Position konumundaki "Aegis Citadel" yaratığına saldırdığında savunan yaratığın DEF değeri saldıranın ATK değerinden yüksekse, normal savaş farkı hasarına ek olarak rakibine 200 HP ek hasar ver (tur başına en fazla iki kez tetiklenir). Etki Süresi: Sahada kaldığı ve bakım maliyeti ödendiği sürece sürekli. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.
 ￼ Lore: Sur kapısına saldıran her kılıç, kılıç sahibinin kendi zırhına geri döner.
@@ -283,7 +283,7 @@ GEM-019 — Counter-Strike Rampart
 ￼ Type: Trap
 ￼ Archetype: Aegis Citadel
 ￼ Rarity: Rare
-￼ AP Cost: 3750 AP
+￼ AP Cost: 150 AP
 ￼ Classification: Normal
 ￼ Trigger: Rakibinin bir yaratığı senin Defense Position konumundaki (açık veya face-down) bir yaratığına saldırdığında.
 ￼ Effect: Aktivasyon Zamanı: Saldırı beyan edildiğinde (kurulduğu tur aktive edilemez). Hedef: Saldırıya uğrayan savunma yaratığın ve saldıran yaratık. Etki: 150 AP öde; eğer hedefin face-down ise önce açılır, ardından hasar hesaplamasından önce Battle Phase sonuna kadar +550 DEF kazanır. Savaş sonunda senin yaratığın hayatta kalırsa saldıran rakip yaratığı Defense Position konumuna çevir. Etki Süresi: Battle Phase sonuna kadar (pozisyon değişimi kalıcıdır). Kullanım Sonrası: Graveyard'a gider.
@@ -294,7 +294,7 @@ GEM-021 — Sanctum Bell of Vigilance
 ￼ Type: Relic
 ￼ Archetype: Aegis Citadel / Sacred Order
 ￼ Rarity: Epic
-￼ AP Cost: 3750 AP
+￼ AP Cost: 150 AP
 ￼ Classification: Quick
 ￼ Effect: Aktivasyon Zamanı: Quick Relic — kendi Main Phase/Battle Phase'inde elinden, ya da önceden Spell / Trap / Relic Zone alanına face-down yerleştirdiysen rakibinin turunda Battle Phase sırasında veya bir Trap/efekte tepki olarak aktive edilebilir. Etki: 150 AP öde ve birini seç: (A) Senin açık bir "Aegis Citadel" yaratığını hedefleyen bir Trap kartının veya efektinin aktivasyonunu engelle ve onu Graveyard'a gönder; VEYA (B) Rakibinin Battle Phase'inde sahandaki 1 açık yaratığını Defense Position konumuna çevir ve +200 HP kazan. Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Çanın tek bir gümüş yankısı, karanlıktaki pusuyu dağıtıp safları yeniden toplar.
@@ -303,7 +303,7 @@ GEM-022 — Ossuary Thrall
 ￼ Type: Monster
 ￼ Archetype: Ashen Crypt / Undead
 ￼ Rarity: Common
-￼ AP Cost: 2500 AP
+￼ AP Cost: 100 AP
 ￼ ATK / DEF: 650 / 700
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 100 AP ödeyerek elden Normal Summon yapılır.
@@ -314,7 +314,7 @@ GEM-023 — Gravebound Reaper
 ￼ Type: Monster
 ￼ Archetype: Ashen Crypt / Undead
 ￼ Rarity: Common
-￼ AP Cost: 5000 AP (Summon), 100 AP (Effect)
+￼ AP Cost: 200 AP (Summon), 100 AP (Effect)
 ￼ ATK / DEF: 1100 / 850
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 200 AP ödeyerek elden Normal Summon yapılır.
@@ -325,7 +325,7 @@ GEM-024 — Marrow Stitcher
 ￼ Type: Monster
 ￼ Archetype: Ashen Crypt / Spirits
 ￼ Rarity: Rare
-￼ AP Cost: 5505 AP (Summon), 150 AP (Effect)
+￼ AP Cost: 225 AP (Summon), 150 AP (Effect)
 ￼ ATK / DEF: 900 / 1100
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 225 AP ödeyerek elden Normal Summon yapılır.
@@ -338,7 +338,7 @@ GEM-027 — Rite of the Hollow Grave
 ￼ Type: Spell
 ￼ Archetype: Ashen Crypt
 ￼ Rarity: Rare
-￼ AP Cost: 2500 AP
+￼ AP Cost: 100 AP
 ￼ Classification: Normal
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1. Hedef: Elindeki ve/veya sahandaki 2 yaratık (en az 1 tanesi "Ashen Crypt" olmalıdır) ile elindeki veya Graveyard'ındaki 1 "Ashen Crypt" Ritual yaratığı. Etki: 100 AP öde, 2 yaratığı feda et (Graveyard'a gönder) ve Ritual yaratığının AP çağırma maliyetini (Morath için 525 AP) ödeyerek onu Attack veya Defense Position konumunda Ritual Summon yap. Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Boş mezara dökülen kan, yalnızca ölümü değil, ölünün efendisini de geri çağırır.
@@ -347,7 +347,7 @@ GEM-028 — Exhume the Fallen
 ￼ Type: Spell
 ￼ Archetype: Ashen Crypt / Graveyard
 ￼ Rarity: Common
-￼ AP Cost: 3750 AP
+￼ AP Cost: 150 AP
 ￼ Classification: Normal
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 (tur başına bir kez). Hedef: Graveyard'ındaki 1 "Ashen Crypt" Normal Summon veya Tribute Summon yaratığı (Ritual ve Fusion yaratıkları hedefleyemez). Etki: 150 AP öde; hedef yaratığı sahana Defense Position konumunda Special Summon yap (tur başına 2 çağırma sınırına dahildir). Bu şekilde çağrılan yaratık bu tur saldıramaz. Etki Süresi: Kalıcı (çağırma sonrası saldırı kısıtı bu tur geçerlidir). Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Toprak ne kadar sıkı örtülürse örtülsün, çağrıldığında kemikler yeniden ayağa kalkar.
@@ -356,7 +356,7 @@ GEM-029 — Crypt Mist
 ￼ Type: Trap
 ￼ Archetype: Ashen Crypt / Shadow
 ￼ Rarity: Common
-￼ AP Cost: 3005 AP
+￼ AP Cost: 125 AP
 ￼ Classification: Normal
 ￼ Trigger: Rakibinin bir yaratığı doğrudan saldırı veya senin "Ashen Crypt" yaratığına saldırı beyan ettiğinde.
 ￼ Effect: Aktivasyon Zamanı: Saldırı beyanında (kurulduğu tur aktive edilemez). Hedef: Saldıran rakip yaratık. Etki: 125 AP öde; saldıran yaratığın ATK değeri End Phase'e kadar 500 azalır. Ayrıca aktive ettiğin anda Graveyard'ında en az 4 "Ashen Crypt" kartı varsa, bu savaş çözüldükten sonra rakibinin Battle Phase aşaması hemen sona erer. Etki Süresi: End Phase'e kadar. Kullanım Sonrası: Graveyard'a gider.
@@ -366,7 +366,7 @@ GEM-030 — Soul-Siphon Urn
 ￼ Type: Relic
 ￼ Archetype: Ashen Crypt / Graveyard
 ￼ Rarity: Epic
-￼ AP Cost: 5000 AP (Activation), 50 AP (Upkeep)
+￼ AP Cost: 200 AP (Activation), 50 AP (Upkeep)
 ￼ Classification: Continuous
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 200 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Bakım Maliyeti (Upkeep Phase): Her tur 50 AP öde veya bu kartı yok et (Graveyard'a gönder). Etki: Tur başına bir kez, herhangi bir oyuncunun sahasından bir yaratık Graveyard'a gönderildiğinde 150 HP kazan ve +50 AP elde et (maksimum 1500 AP sınırını aşamaz). Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.
 ￼ Lore: Her düşen askerin son nefesi bu toprak testinin içinde hafif bir ışıltıya dönüşür.
@@ -375,7 +375,7 @@ GEM-031 — Ashen Phylactery
 ￼ Type: Relic
 ￼ Archetype: Ashen Crypt
 ￼ Rarity: Rare
-￼ AP Cost: 2500 AP
+￼ AP Cost: 100 AP
 ￼ Classification: Normal
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 (tur başına bir kez). Hedef: Destendeki veya Graveyard'ındaki 1 "Ashen Crypt" Ritual yaratığı veya 1 "Rite of the Hollow Grave" (⁠GEM-027⁠). Etki: 100 AP öde; hedef kartı eline al (desteden aldıysan desteni karıştır). Ek Kural İstisnası: Bu tur yalnızca "Ashen Crypt" yaratıkları için toplam tur başına yaratık çağırma sınırın +1 artar (2 yerine 3 olur; bu istisna tur başına en fazla bir kez uygulanabilir). Etki Süresi: Anlık (çağırma sınırı artışı bu End Phase'e kadar sürer). Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Çatlak filakteri açıldığında hem kayıp yazıt ortaya çıkar hem de mezar kapısı bir ruh için daha aralanır.
@@ -384,7 +384,7 @@ GEM-032 — Flux Apprentice
 ￼ Type: Monster
 ￼ Archetype: Chronoweave / Alchemy
 ￼ Rarity: Common
-￼ AP Cost: 2500 AP
+￼ AP Cost: 100 AP
 ￼ ATK / DEF: 600 / 800
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 100 AP ödeyerek elden Normal Summon yapılır.
@@ -395,7 +395,7 @@ GEM-033 — Aether Golem
 ￼ Type: Monster
 ￼ Archetype: Chronoweave / Constructs
 ￼ Rarity: Common
-￼ AP Cost: 6250 AP
+￼ AP Cost: 250 AP
 ￼ ATK / DEF: 1150 / 1300
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 250 AP ödeyerek elden Normal Summon yapılır.
@@ -406,7 +406,7 @@ GEM-034 — Starlight Conduit
 ￼ Type: Monster
 ￼ Archetype: Chronoweave / Celestial
 ￼ Rarity: Rare
-￼ AP Cost: 7500 AP (Summon), 100 AP (Effect)
+￼ AP Cost: 300 AP (Summon), 100 AP (Effect)
 ￼ ATK / DEF: 1250 / 1400
 ￼ Summon Method: Special Summon
 ￼ Summon Requirements: Sahanda başka bir açık "Chronoweave" kartın varsa, Main Phase 1 veya 2 sırasında 300 AP ödeyerek elinden Special Summon ile çağrılabilir (tur başına 2 çağırma sınırına dahildir).
@@ -417,7 +417,7 @@ GEM-035 — Aurelia, Oracle of the Astrolabe
 ￼ Type: Monster
 ￼ Archetype: Chronoweave / Celestial
 ￼ Rarity: Legendary
-￼ AP Cost: 13005 AP (Summon), 150 AP (Effect), 200 AP (Negate)
+￼ AP Cost: 525 AP (Summon), 150 AP (Effect), 200 AP (Negate)
 ￼ ATK / DEF: 2200 / 2100
 ￼ Summon Method: Ritual Summon
 ￼ Summon Requirements: Yalnızca "Codex of Celestial Alignment" (⁠GEM-036⁠) büyüsü aktive edilerek, toplam AP çağırma maliyeti en az 350 AP olan yaratıkları elinden ve/veya sahandan feda edip 525 AP ödenerek elinden Ritual Summon yapılabilir (tur başına 2 çağırma sınırına dahildir).
@@ -428,7 +428,7 @@ GEM-036 — Codex of Celestial Alignment
 ￼ Type: Spell
 ￼ Archetype: Chronoweave / Celestial
 ￼ Rarity: Rare
-￼ AP Cost: 2500 AP
+￼ AP Cost: 100 AP
 ￼ Classification: Normal
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1. Hedef: (A) seçeneğinde elindeki ve/veya sahandaki feda edilecek yaratıklar ile elindeki "Aurelia, Oracle of the Astrolabe" (⁠GEM-035⁠); (B) seçeneğinde destenin en üstündeki 4 kart. Etki: 100 AP öde ve iki seçenekten birini uygula: (A) Elinden ve/veya sahandan toplam Summon AP maliyeti en az 350 AP olan yaratıkları feda et ve 525 AP ödeyerek elindeki "Aurelia, Oracle of the Astrolabe" kartını Ritual Summon yap; VEYA (B) Elinde Aurelia yoksa destenin en üstündeki 4 kartı aç, içlerinden 1 "Chronoweave" Ritual yaratığı veya 1 "Chronoweave" Spell kartını eline al (el sınırı 7) ve kalanları destenin en altına koy. Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Kitabın sayfaları ya büyük yıldızın inişini mühürler ya da arayan göze yolu gösterir.
@@ -438,7 +438,7 @@ GEM-038 — Distilled Aether
 ￼ Type: Spell
 ￼ Archetype: Chronoweave / Alchemy
 ￼ Rarity: Epic
-￼ AP Cost: 4255 AP
+￼ AP Cost: 175 AP
 ￼ Classification: Continuous
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 175 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Hedef: Oyuncunun AP rezervi. Etki: Kendi AP Phase aşamanda four 0–250 dice zarın ve mevcut AP rezervinin toplamı 1500 AP sınırını aştığında, taşan miktarın en fazla 250 AP'lik kısmı kaybolmak yerine bu kartın üzerinde "Aether Charge" olarak depolanır (bu kart üzerinde aynı anda en fazla 300 AP birikebilir). Tur başına bir kez, Main Phase 1 veya 2 sırasında bu kartın üzerindeki tüm veya bir kısım AP'yi kendi AP rezervine aktarabilirsin (1500 AP sınırını aşamaz). Etki Süresi: Sahada kaldığı sürece sürekli. Kullanım Sonrası: Yok edildiğinde üzerindeki AP silinir ve kart Graveyard'a gider.
 ￼ Lore: Taşan eter şişelenmezse buharlaşır; şişelenirse en karanlık turun kurtarıcısı olur.
@@ -447,17 +447,17 @@ GEM-039 — Temporal Paradox
 ￼ Type: Trap
 ￼ Archetype: Chronoweave
 ￼ Rarity: Epic
-￼ AP Cost: 5000 AP
+￼ AP Cost: 200 AP
 ￼ Classification: Normal
 ￼ Trigger: Rakibin bir saldırı beyan ettiğinde veya bir Spell/Trap efekti aktive ettiğinde, senin rezervinde aktivasyon bedeli ödendikten sonra en az 250 AP kalabiliyorsa (aktivasyon öncesi en az 450 AP).
-￼ Effect: Aktivasyon Zamanı: Tepki penceresinde (kurulduğu tur aktive edilemez). Hedef: Tetikleyen rakip saldırısı veya Spell/Trap kartı ile rakibin bir sonraki AP Phase aşaması. Etki: 200 AP öde; o saldırıyı veya Spell/Trap efektini engelle (Spell/Trap ise Graveyard'a gönder). Ek olarak, rakibinin bir sonraki AP Phase aşamasında atacağı dört zarın toplamı 200 AP azalır (toplam 0'ın altına inemez). Etki Süresi: Bir sonraki rakip AP Phase'ine kadar. Kullanım Sonrası: Graveyard'a gider.
+￼ Effect: Aktivasyon Zamanı: Tepki penceresinde (kurulduğu tur aktive edilemez). Hedef: Tetikleyen rakip saldırısı veya Spell/Trap kartı ile rakibin bir sonraki AP Phase aşaması. Etki: 200 AP öde; o saldırıyı veya Spell/Trap efektini engelle (Spell/Trap ise Graveyard'a gönder). Ek olarak, rakibinin bir sonraki AP Phase aşamasında atacağı four 0–250 dice zar sonucu 8 azalır (sonuç en az 1 olur). Etki Süresi: Bir sonraki rakip AP Phase'ine kadar. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Zaman çizgisi büküldüğünde hamle hiç yapılmamış sayılır, ama bedeli ertesi sabah ödenir.
 ￼ Design Notes: Hem bir hamleyi durdurur hem de rakibin sıradaki ekonomisini 200 AP kırpar. Çalışabilmesi için aktivasyon sonrası en az 250 AP rezerv şartı taşıdığından oyuncuyu tüm AP'sini turunda harcamamaya iter.
 GEM-040 — Hourglass of Borrowed Fate
 ￼ Type: Relic
 ￼ Archetype: Chronoweave / Celestial
 ￼ Rarity: Legendary
-￼ AP Cost: 3005 AP
+￼ AP Cost: 125 AP
 ￼ Classification: Quick
 ￼ Effect: Aktivasyon Zamanı: Quick Relic — kendi AP Phase aşamanda four 0–250 dice zarını attıktan hemen sonra elinden, veya önceden Spell / Trap / Relic Zone alanına face-down yerleştirdiysen rakibinin AP Phase aşamasında rakip four 0–250 dice zarını attıktan hemen sonra (tur başına en fazla bir kez) aktive edilebilir. Etki: 125 AP öde; aktif oyuncunun dört zarından birini seçip yeniden attır; yeni sonuç kabul edilir ve o oyuncu yeni sonucu kabul etmek zorundadır (bu efekt oyuncunun düello başına bir kez olan kişisel yeniden atış hakkını tüketmez; ancak kişisel yeniden atış hakkı daha önce kullanıldıysa bile tetiklenebilir). Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Kum saati ters çevrildiğinde kader kendi sözünden döner; ne şanslı ne de talihsiz olan güvende kalır.
@@ -466,7 +466,7 @@ GEM-041 — Astrolabe of the Fortieth Star
 ￼ Type: Relic
 ￼ Archetype: Chronoweave
 ￼ Rarity: Rare
-￼ AP Cost: 3750 AP (Activation), 100 AP (Effect)
+￼ AP Cost: 150 AP (Activation), 100 AP (Effect)
 ￼ Classification: Continuous
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 sırasında 150 AP ödenir; 1 Spell / Trap / Relic Zone işgal eder. Etki: Kendi AP Phase aşamanda nihai four 0–250 dice zar sonucun 30 veya daha yüksekse (tur başına bir kez), 1 kart çek (el sınırı 7) ve 150 HP kazan. Ayrıca tur başına bir kez, Main Phase 1 sırasında 100 AP ödeyerek destenin en üstündeki 2 kartın sırasını yeniden düzenleyebilirsin. Kullanım Sonrası: Yok edildiğinde Graveyard'a gider.
 ￼ Lore: Kırkıncı yıldız doğduğunda pusulanın iğnesi hazineyi ve şifayı aynı anda gösterir.
@@ -475,7 +475,7 @@ GEM-042 — Nightshade Stalker
 ￼ Type: Monster
 ￼ Archetype: Veilthorn / Shadow
 ￼ Rarity: Common
-￼ AP Cost: 3750 AP
+￼ AP Cost: 150 AP
 ￼ ATK / DEF: 950 / 550
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 150 AP ödeyerek elden Normal Summon yapılır.
@@ -486,7 +486,7 @@ GEM-043 — Gloomweaver Spider
 ￼ Type: Monster
 ￼ Archetype: Veilthorn / Beasts
 ￼ Rarity: Common
-￼ AP Cost: 4255 AP
+￼ AP Cost: 175 AP
 ￼ ATK / DEF: 650 / 1100
 ￼ Summon Method: Normal Summon
 ￼ Summon Requirements: Main Phase 1 veya 2 sırasında 175 AP ödeyerek elden Attack Position veya face-down Defense Position konumunda Normal Summon yapılabilir.
@@ -497,7 +497,7 @@ GEM-044 — Hexblade Phantom
 ￼ Type: Monster
 ￼ Archetype: Veilthorn / Spirits
 ￼ Rarity: Rare
-￼ AP Cost: 8005 AP (Summon), 100 AP (Effect)
+￼ AP Cost: 325 AP (Summon), 100 AP (Effect)
 ￼ ATK / DEF: 1400 / 950
 ￼ Summon Method: Special Summon
 ￼ Summon Requirements: Rakibinin Spell / Trap / Relic Zone alanında en az 1 açık Continuous kart varsa (veya rakibin 500 AP ya da daha fazla rezerve sahipse), Main Phase 1 veya 2 sırasında 325 AP ödeyerek elinden Special Summon yapabilirsin (tur başına 2 çağırma sınırına dahildir).
@@ -508,7 +508,7 @@ GEM-045 — Malakor, Tyrant of Thorns
 ￼ Type: Monster
 ￼ Archetype: Veilthorn / Curses
 ￼ Rarity: Epic
-￼ AP Cost: 11755 AP (Summon), 125 AP (Effect)
+￼ AP Cost: 475 AP (Summon), 125 AP (Effect)
 ￼ ATK / DEF: 1950 / 1400
 ￼ Summon Method: Tribute Summon
 ￼ Summon Requirements: Sahandaki 1 yaratığı feda edip 475 AP ödeyerek Normal Summon hakkınla Tribute Summon yapabilirsin (tur başına 1 Normal Summon ve 2 çağırma sınırına dahildir).
@@ -519,7 +519,7 @@ GEM-046 — Briar Snare
 ￼ Type: Trap
 ￼ Archetype: Veilthorn / Nature
 ￼ Rarity: Common
-￼ AP Cost: 2500 AP
+￼ AP Cost: 100 AP
 ￼ Classification: Normal
 ￼ Trigger: Rakibin Attack Position konumunda bir yaratığı Normal Summon veya Special Summon ile çağırdığında.
 ￼ Effect: Aktivasyon Zamanı: Çağırma çözüldükten hemen sonra (kurulduğu tur aktive edilemez). Hedef: Yeni çağrılan rakip yaratık. Etki: 100 AP öde; hedef yaratığı Defense Position konumuna çevir (bu tur tekrar pozisyon değiştiremez) ve rakibine 150 HP hasar ver. Etki Süresi: Pozisyon değişimi kalıcıdır, kilitleme End Phase'e kadardır. Kullanım Sonrası: Graveyard'a gider.
@@ -529,7 +529,7 @@ GEM-047 — Hex of Enfeeblement
 ￼ Type: Trap
 ￼ Archetype: Veilthorn / Curses
 ￼ Rarity: Common
-￼ AP Cost: 3005 AP (Activation), 50 AP (Upkeep)
+￼ AP Cost: 125 AP (Activation), 50 AP (Upkeep)
 ￼ Classification: Continuous
 ￼ Trigger: Rakibinin Main Phase 1 veya Battle Phase aşamasında sahasında en az 1 açık yaratık varken.
 ￼ Effect: Aktivasyon Zamanı: Tetiklenme penceresinde 125 AP ödenir (kurulduğu tur aktive edilemez); 1 Spell / Trap / Relic Zone işgal eder. Bakım Maliyeti (Upkeep Phase): Her tur kendi Upkeep Phase aşamanda 50 AP öde veya bu kartı yok et (Graveyard'a gönder). Hedef: Rakibin sahasındaki 1 açık yaratık. Etki: Hedef yaratık 450 ATK kaybeder ve sahibi her saldırı ilanı için ekstra 100 AP ödemedikçe saldıramaz. Etki Süresi: Hedef yaratık sahada kaldığı ve bakım maliyeti ödendiği sürece; hedef yaratık sahadan ayrıldığında bu Trap yok edilir ve Graveyard'a gider.
@@ -539,7 +539,7 @@ GEM-048 — Mirror of Shattered Pacts
 ￼ Type: Trap
 ￼ Archetype: Veilthorn / Shadow
 ￼ Rarity: Epic
-￼ AP Cost: 5505 AP (or 350 AP same-turn exception)
+￼ AP Cost: 225 AP (or 350 AP same-turn exception)
 ￼ Classification: Normal
 ￼ Trigger: Rakibin bir Normal Spell veya Normal Relic kartı aktive ettiğinde.
 ￼ Effect: Aktivasyon Zamanı: Normal şartlarda kurulduğu tur aktive edilemez; ancak açık kural istisnası olarak +5 ek AP ödeyerek (toplam 350 AP) VEYA elinden 1 "Veilthorn" kartı atarak (225 AP + 1 atım) kurulduğu tur içinde de elinden/sahadan aktive edilebilir. Hedef: Rakibin aktive ettiği Normal Spell veya Normal Relic. Etki: 225 AP öde; hedef kartın aktivasyonunu engelle, onu Graveyard'a gönder ve rakibine 300 HP hasar ver. Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
@@ -550,7 +550,7 @@ GEM-050 — Shadowveil Grimoire
 ￼ Type: Spell
 ￼ Archetype: Veilthorn / Shadow
 ￼ Rarity: Rare
-￼ AP Cost: 3750 AP
+￼ AP Cost: 150 AP
 ￼ Classification: Normal
 ￼ Effect: Aktivasyon Zamanı: Main Phase 1 veya 2 (tur başına bir kez). Hedef: (A) seçeneğinde destendeki 1 "Veilthorn" Trap veya "Curses" kartı; (B) seçeneğinde Graveyard'ındaki 1 "Veilthorn" Trap kartı. Etki: 150 AP öde ve birini seç: (A) Destenden 1 "Veilthorn" Trap veya "Curses" kartı bulup eline al (desteni karıştır); VEYA (B) Graveyard'ındaki 1 "Veilthorn" Trap kartını Spell / Trap / Relic Zone alanına face-down olarak yerleştir (özel metni aksini belirtmedikçe o tur aktive edilemez). Etki Süresi: Anlık. Kullanım Sonrası: Graveyard'a gider.
 ￼ Lore: Kara kapaklı kitabın her sayfasında bir yemin bozulur, unutulmuş bir tuzak yeniden kurulur.
@@ -615,7 +615,7 @@ Tur başına 2 çağırma sınırını 3'e çıkarma istisnası
 Yalnızca "Ashen Crypt" yaratıkları ve tur başına bir kez şartı
 İstisna yerine yalnızca Ritual Summon'ın sınırdan muaf tutulması
 GEM-040 — Hourglass of Borrowed Fate
-Rakibin toplamı 875–1000 olan yüksek zar sonucunu tek hamlede bozma
+Rakibin toplamı 875–1000 AP olan yüksek sonucu tek hamlede bozma
 Quick Relic tek kullanımlık (Graveyard'a gider) + 125 AP
 AP maliyeti 5'ten 7'ye çıkarılabilir
 GEM-048 — Mirror of Shattered Pacts
@@ -646,7 +646,7 @@ Kuşanan yaratık sahadan ayrıldığında Equipment Relic'in akıbeti genel kur
 Yu-Gi-Oh standart kuralı benimsenmiş ve her Equipment Relic metninde "yaratık ayrılınca Graveyard'a gider" hükmü yazılmıştır
 AP Sınırı ve Taşma
 four 0–250 dice zarının 1500 AP sınırını aşan kısmının kaybolup kaybolmayacağı ayrıntılanmamıştır
-Mevcut AP + four 0–250 dice toplamı 60'ta kesilir; yalnızca GEM-038 (Distilled Aether) açık efektiyle taşan AP'yi depolayabilir
+Mevcut AP + dört zar toplamı 1500 AP'de kesilir; yalnızca GEM-038 (Distilled Aether) açık efektiyle taşan AP'yi depolayabilir
 Tepki ve Zincir Sırası
 Trap ve Quick Relic'lerin aynı anda tetiklenmesinde öncelik/zincir kuralı belirtilmemiştir
 Son aktive edilen tepki kartının ilk çözüldüğü (LIFO / Chain) standart sıra varsayılmış; anlık engellemeler net metinle yazılmıştır
