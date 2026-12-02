@@ -1,6 +1,6 @@
 # Revision Queue
 
-**Status:** Empty — review has not started.
+**Status:** Initial full-pool audit completed; see `REVISION_QUEUE.md`.
 
 Use this area for cards with promising concepts that need clarification, balance changes, rules compatibility work, or stronger integration with an archetype or the Ashen-Pact setting.
 
