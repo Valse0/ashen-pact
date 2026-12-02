@@ -7,7 +7,8 @@
 **Core distribution:** 18 Monsters · 8 Spells · 7 Traps · 7 Relics  
 **Bonus distribution:** 10 additional Relics  
 **Total submitted:** 50 cards  
-**Health/stat scale:** The accepted starting HP is 3000. Monster ATK/DEF values, flat ATK/DEF modifiers, and fixed HP damage/healing values in this set have been multiplied by 30 to preserve the original relative scale; AP costs and non-combat quantities are unchanged.  \n**Design note:** Archetypes are mandatory identity tags. Several cards intentionally support more than one archetype. All AP costs are paid from the controller's AP pool. Unless stated otherwise, a card's effect is once per turn.
+**Health/stat scale:** The accepted starting HP is 3000. Monster ATK/DEF values, flat ATK/DEF modifiers, and fixed HP damage/healing values in this set have been multiplied by 30 to preserve the original relative scale; AP costs and non-combat quantities are unchanged.  
+**Design note:** Archetypes are mandatory identity tags. Several cards intentionally support more than one archetype. All AP costs are paid from the controller's AP pool. Unless stated otherwise, a card's effect is once per turn.
 
 ---
 
