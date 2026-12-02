@@ -4,7 +4,7 @@ Ashen-Pact — Independent 50-Card Candidate Collection
 
 File: 50_CARDS.md
 Designer: Independent AI Card Design Submission
-Card ID Prefix: AI-
+Card ID Prefix: DS-
 Scale: 3000 HP starting life. ATK/DEF and HP-effect values retain the original 3000-HP calibration. AP economy is updated for four simultaneous 0–250 dice (0–1000 total), 500 average AP per turn, and a 1500 AP reserve cap. AP costs, gains, taxes, and upkeep values in this AP1000 edition are scaled ×25 unless a card-specific note says otherwise.
 
 ---
@@ -1052,7 +1052,7 @@ DS-049 — Cindervault Core
 · Classification: Continuous Relic
 · Activation: Main Phase 1 or 2.
 
-Effect: During your AP Phase, after rolling your four 0–250 dice, gain 2 additional AP. Once per turn, when you would lose AP due to an opponent's card effect, you may negate that loss.
+Effect: During your AP Phase, after rolling your four 0–250 dice, gain 50 additional AP. Once per turn, when you would lose AP due to an opponent's card effect, you may negate that loss.
 
 Duration: Continuous.
 Upkeep: Pay 25 AP during your Upkeep Phase, or this card is destroyed.
