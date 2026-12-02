@@ -6,7 +6,7 @@ Ashen-Pact — 50 Cards Independent Collection
 *3000 HP ölçeğine göre tasarlandı*
 
 1. Tasarım Yaklaşımı
-3000 HP için ATK'ları 600-3000 aralığında tuttum. Ortalama four 0–250 dice = 512.5 AP, max birikim 60 olduğu için 40+ AP kartlar mutlaka 2 tur biriktirme gerektirir. 6-8 turluk oyun hedefledim.
+3000 HP için ATK'ları 600-3000 aralığında tuttum. Dört zarın beklenen toplamı 500 AP'dir; AP rezervi 1500 ile sınırlıdır. 6-8 turluk oyun hedefledim.
 
 *Varsayımlar:*
 - Equipment Relic yok olursa Graveyard'a gider
@@ -31,14 +31,14 @@ Monster 22, Spell 10, Trap 8, Relic 10 = 50
 *AI-003 Cinder Colossus* - Epic 700 AP Tribute 2400/2200 - Her Equipment +400 ATK
 *AI-004 Frostveil Sprite* - Common 125 AP 700/1300 - Frost Counter -400 ATK
 *AI-005 Frostveil Wallkeeper* - Rare 300 AP 600/2600 - Frost'lular saldıramaz
-*AI-006 Rime Queen Lysandra* - Legendary 950 AP Tribute 2100/2800 - Tüm rakip dondur + four 0–250 dice <10 ise 0
+*AI-006 Rime Queen Lysandra* - Legendary 950 AP Tribute 2100/2800 - Tüm rakip dondur + dört zar toplamı <250 AP ise 0
 *AI-007 Bone Drifter* - Common 100 AP 800/600 - Graveyard'a gidince 500 HP öde kart çek
 *AI-008 Gravebound Revenant* - Rare 250 AP Graveyard Special 1300/1000 - Rakip elinden atma
 *AI-009 Ashen Lich Marrow* - Epic Ritual 650 AP 2000/2000 - Her End Phase Graveyard'dan kart ekle
 *AI-010 Aetheric Acolyte* - Common 175 AP 1000/1000 - Tribute olunca 250 AP verir
 *AI-011 Dawn Paladin Cael* - Rare 400 AP 1800/1600 - Diğer Aetheric'lere +300 ATK
 *AI-012 Seraph of Twin Oaths* - Epic Fusion 800 AP 2600/2400 - Fusion'da heal + kart
-*AI-013 Void Imp* - Common 75 AP 600/400 - Zar kumarı +15/-250 AP
+*AI-013 Void Imp* - Common 75 AP 600/400 - Zar kumarı +375/-250 AP
 *AI-014 Pactbound Scholar* - Rare 325 AP 1200/1500 - 400 HP -> 200 AP
 *AI-015 Null Maw* - Rare 450 AP 1900/1200 - Yok olunca 1200 direct hasar
 *AI-016 Ashen Drake Whelp* - Common 200 AP 1200/900 - Yok olunca deckten Dragon'u mezara
@@ -67,7 +67,7 @@ Monster 22, Spell 10, Trap 8, Relic 10 = 50
 *AI-039 Pact of Thorns* - Rare Continuous Trap 200 AP - Rakip AP harcayınca 20 hasar
 *AI-040 Mirror of Ashes* - Common Trap 125 AP - ATK'ları eşitle
 *AI-041 Blazing Aegis* - Epic Equipment 400 AP +700 ATK - Ölüm yerine kendini feda
-*AI-042 Crown of Empty Oaths* - Legendary Continuous Relic 750 AP Upkeep 300 HP - Zar +5/-5 + elden deste altına koydurma
+*AI-042 Crown of Empty Oaths* - Legendary Continuous Relic 750 AP Upkeep 300 HP - Toplam AP +100/-100 + elden deste altına koydurma
 *AI-043 Dragon Heart Ember* - Rare Normal Relic 350 AP - Dragon cheat summon
 *AI-044 Ashen Wyrm Ignivar* - Legendary Fusion 1050 AP 3000/2500 - Frost temizle 200_hasar + ek saldırı 250 AP
 *AI-045 Frostveil Matriarch* - Epic Tribute 725 AP 1800/2700 - Rakip sadece 1 saldırı + dondurma
@@ -98,22 +98,20 @@ Tam detaylı efekt metinleri, lore ve design notes'ları ile 50 kartın hepsi `/
 
 
 
-## AP1000 V2 — Uygulanan güncelleme
+## AP1000 V2 — Güncellenmiş kart özetleri
 
-Bu sürümde kartların özgün tasarım kimliği ve HP/ATK/DEF değerleri korunmuştur. AP ile ifade edilen tüm çağırma/aktivasyon maliyetleri, AP kazanımları, AP vergileri ve AP indirimleri ×25 ölçeğine taşınmıştır. 0 AP maliyetli Void Bargain istisna olarak 0 AP kalır.
+**Ekonomi:** Tur başında dört adet 0–250 zar aynı anda atılır. Toplam 0–1000 AP kazanılır; beklenen değer 500 AP'dir. AP rezervi en fazla 1500 olabilir. Eski AP değerleri ×25 ölçeğe taşınmıştır; 3000 HP, ATK/DEF ve HP etkileri değiştirilmemiştir.
 
-**Yeni ekonomi:** Aynı anda dört adet 0–250 zar atılır; tur başına toplam 0–1000 AP üretilir (beklenen ortalama 500). Biriktirilen AP için üst sınır 1500'dür.
+### Özel efekt güncellemeleri
+- **AI-006 Rime Queen Lysandra:** Dört zarın toplamı 250 AP'nin altındaysa rakibin o tur AP kazanımı 0 olur; bu etki tur başına bir kez uygulanır.
+- **AI-013 Void Imp:** Zar kumarı +375/-250 AP olarak güncellendi.
+- **AI-025 Pact Coin (50 AP):** Rakibin dört zarından en yüksek olanını yeniden attırır; yeni sonuç kabul edilir.
+- **AI-032 Void Bargain (0 AP):** 1200 HP ödeyerek 550 AP ve 1 kart kazandırır. Düello başına bir kez; o tur Battle Phase yok.
+- **AI-038 Aetheric Counter Seal:** 200 AP kaybettirir.
+- **AI-042 Crown of Empty Oaths (750 AP):** Zar toplamını kendi lehine +100 AP, rakibin aleyhine -100 AP değiştirir. Upkeep 300 HP olarak kalır.
+- **AI-044 Ashen Wyrm Ignivar:** Ek saldırı maliyeti 250 AP.
+- **AI-047 Celestial Arbiter Solen (1000 AP):** Üst seviye Ritual finisher.
+- **AI-048 Rite of Celestial Judgment:** 200 AP indirim.
+- **AI-050 Ashen Pact Core (625 AP):** İlk AP Phase toplamına +125 AP verir ve düello başına bir ek reroll hakkı sağlar. Yeni reroll toplamı kabul edilir.
 
-### Özel kart uyarlamaları
-- **AI-006 Rime Queen Lysandra:** Eski tek D40 eşiği yerine, dört zarın toplamı 250 AP'nin altındaysa rakibin o tur kazandığı AP 0 olur. Bu ağır kilit yalnızca bu kartın açıkça belirtilen koşulu ve tur başına bir kez sınırıyla çalışır.
-- **AI-013 Void Imp:** Zar kumarı etkisi +375/-250 AP olarak ölçeklendi.
-- **AI-025 Pact Coin:** 50 AP ödeyerek rakibin dört zarından en yüksek olanını yeniden attırır; yeni sonuç kabul edilir. Tüm dört zarı yeniden attırmaz.
-- **AI-032 Void Bargain:** 0 AP; 1200 HP ödeyerek 550 AP ve 1 kart kazandırır. Düello başına bir kez; bu tur Battle Phase'e girilemez.
-- **AI-038 Aetheric Counter Seal:** Rakibin mevcut AP havuzundan 200 AP düşürür.
-- **AI-042 Crown of Empty Oaths:** 750 AP aktivasyon maliyeti; Upkeep bedeli 300 HP olarak kalır. Zar toplamını kendi lehine +100 AP, rakibin aleyhine -100 AP değiştirir; 1500 AP sınırını aşamaz.
-- **AI-044 Ashen Wyrm Ignivar:** Ek saldırı bedeli 250 AP.
-- **AI-047 Celestial Arbiter Solen:** 1000 AP'lik üst seviye Ritual finisher.
-- **AI-048 Rite of Celestial Judgment:** 200 AP indirim sağlar.
-- **AI-050 Ashen Pact Core:** 625 AP aktivasyon maliyeti; ilk AP Phase zar toplamına +125 AP ve düello başına ek bir reroll hakkı sağlar. Reroll sonucu kabul edilir.
-
-**Denge notu:** 1500 AP üst sınırı nedeniyle sürekli AP üretimi, indirim ve AP çalma efektleri her zaman bu sınıra göre çözülmelidir. AP maliyeti olmayan kartlar ve HP bedeliyle AP üreten kartlar ayrıca sınırlandırılmıştır.
+**Kontrol notu:** AP üreten/azaltan efektler 1500 AP rezerv sınırına göre çözülür. 0 AP maliyetli HP takasları ayrıca kullanım sınırına tabidir.
