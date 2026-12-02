@@ -1,9 +1,9 @@
 # Ashen-Pact — Rulebook
 
-**Status:** Foundational draft, version 0.1. Items marked Provisional need final confirmation or playtesting. Card balance values are not final.
+**Status:** Foundational draft, version 0.2. Accepted foundations are distinguished from provisional rules that still need playtesting.
 
 ## 1. Game overview
-Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Traps, and Support cards. Its defining resource mechanic is a D40 roll that contributes to the active player's Action Point pool.
+Ashen-Pact is a two-player fantasy card duel. Players use Monsters, Spells, Traps, and Support cards. Its defining resource mechanic is a D40 roll that contributes to the active player's Action Point (AP) pool.
 
 ## 2. Victory and health
 - Each player starts with 100 HP.
@@ -30,7 +30,7 @@ Recommended sequence:
 1. Draw Phase — draw 1 card if required and hand capacity allows.
 2. AP Phase — roll D40 and add the result to carried AP, subject to the 60 AP cap.
 3. Upkeep Phase — pay costs for active cards that explicitly require upkeep.
-4. Main Phase 1 — summon, play Spells, set Traps, and activate legal effects.
+4. Main Phase 1 — summon, play Spells, set Traps, change legal battle positions, and activate legal effects.
 5. Battle Phase — declare and resolve attacks, subject to restrictions.
 6. Main Phase 2 — continue legal plays and activations.
 7. End Phase — resolve end-of-turn effects and carry remaining AP forward.
@@ -54,17 +54,25 @@ Exact response windows and effect-chain timing are a later rules pass.
 3. **Trap:** normally set face-down and activated in response to a defined condition.
 4. **Support:** utility cards affecting AP, dice, drawing, deck, Graveyard, or field management.
 
-Legendary, Forbidden, Egyptian, Dragon, and similar labels are status/rarity or archetype tags. Fusion, Tribute, and Ritual are summon methods, not additional primary card types.
+Every card must declare at least one **Archetype**. A card may belong to more than one archetype. Archetypes may represent mythology, species, factions, cultures, magical disciplines, historical motifs, or other coherent themes.
+
+Legendary, Forbidden, Egyptian, Dragon, and similar labels may be rarity/status or archetype tags. Fusion, Tribute, and Ritual are summon methods, not additional primary card types.
 
 ## 8. Field and summoning limits
-Recommended baseline:
-- Maximum 3 Monsters on each player's field.
-- Maximum 3 cards in each player's Spell/Trap area.
+**Accepted field layout for each player:**
+- 5 Monster Zones.
+- 3 shared Spell/Trap/Support Zones.
+- A Deck area and Graveyard.
+
+**Accepted summoning limits:**
 - Each player has 1 Normal Summon per turn.
 - Special Summons are allowed when an effect or summon procedure permits them.
-- General limit: maximum 2 Monster summons per player per turn, including the Normal Summon. Specific card effects may override this.
+- General limit: maximum 2 Monster summons per player per turn, including the Normal Summon. Specific card effects may explicitly override this.
 - Pay a Monster's AP deployment cost when summoned unless its text says otherwise.
-- **Provisional:** A Monster cannot attack on the turn it is summoned unless an effect grants permission.
+- Monsters may be summoned in face-up Attack Position, face-up Defense Position, or face-down Defense Position when the summon procedure permits it.
+- A Monster summoned this turn may attack during that turn unless a card effect or a specific summon procedure says otherwise.
+- A face-down Defense Position Monster is revealed automatically when attacked. Its DEF is then used to resolve that battle.
+- Face-down Monsters conceal their identity and statistics until revealed.
 
 ### Summon methods
 - Normal Summon — uses the once-per-turn Normal Summon allowance.
@@ -78,8 +86,10 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 ## 9. Monster statistics and positions
 - Monsters have ATK and DEF.
 - Monsters may be in Attack Position or Defense Position.
+- Monsters may be placed face-down in Defense Position.
 - DEF does not automatically decrease after blocking an attack.
-- In the baseline system, Monsters do not have a separate personal HP pool. Battles destroy Monsters and may transfer battle damage to the controller's HP.
+- In the baseline system, Monsters do not have a separate personal HP pool. Battles destroy Monsters and may transfer battle damage to their controller's HP.
+- Battle-position changes should follow familiar Yu-Gi-Oh-style conventions; exact change frequency and restrictions remain a later rules pass.
 
 ## 10. Battle resolution
 
@@ -93,10 +103,11 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 - Compare the attacker's ATK with the defender's DEF.
 - If ATK is higher, the defending Monster is destroyed and its controller loses HP equal to the difference.
 - If DEF is higher, the attacking Monster is destroyed and its controller loses HP equal to the difference.
-- **Provisional tie rule:** If ATK equals DEF, neither player takes battle damage and both Monsters survive. Card effects may change this.
+- If ATK equals DEF, neither player takes battle damage and both Monsters survive.
 
 ### Direct attacks
-**Provisional:** If the opponent controls no Monsters, an Attack Position Monster may attack directly and deal damage equal to its ATK to the opponent's HP. Effects may prevent or modify direct attacks.
+- If the opponent controls no Monsters, an Attack Position Monster may attack directly and deal damage equal to its ATK to the opponent's HP.
+- Effects may prevent or modify direct attacks.
 
 ### Attack limits
 - Each Monster may declare 1 normal attack per turn.
@@ -115,7 +126,7 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 ## 12. Traps
 - Traps are normally set face-down before activation.
 - Every Trap must define its trigger or activation condition.
-- **Provisional:** A Trap cannot be activated during the same turn it was set unless its effect explicitly allows it.
+- **Provisional, Yu-Gi-Oh-style default:** A Trap cannot be activated during the same turn it was set unless its effect explicitly allows it.
 - If a Trap requires AP, its controller must be able to pay when it triggers.
 - **Provisional:** If a mandatory trigger occurs but its AP cost cannot be paid, the Trap goes to the Graveyard without resolving.
 - Continuous Traps may remain on the field if their text says so.
@@ -130,19 +141,18 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 - Effects must state timing, target, duration, cost, and destination where relevant.
 - Costs are paid before resolution unless the effect says otherwise.
 - Legendary or Forbidden status does not itself grant an ability; the card must state its actual effect.
+- Where a familiar Yu-Gi-Oh-style convention is useful and does not conflict with Ashen-Pact's D40/AP systems, prefer the familiar convention over inventing an unnecessary new rule.
 
 ## 15. Open items for the next rules pass
 - Tie procedure for deciding the first player.
 - Whether the first player may use non-attack effects on their first turn (baseline assumption: yes).
 - Exact battle-position change rules.
 - Effect response windows and chain/timing system.
-- Whether newly summoned Monsters may attack immediately.
 - Exact AP prices for summoning, abilities, upkeep, and extra attacks.
-- Final Spell/Trap slot count after playtesting.
 - Duplicate-card limits and deck-building restrictions.
 - Empty-deck loss timing.
-- Final ATK-equals-DEF result.
 - Detailed material/AP rules for Tribute, Fusion, and Ritual Summons.
 - Which card effects can exceed field and per-turn summon limits.
+- Whether face-down Spell/Trap/Support cards may be set in every shared back-row slot without type-specific restrictions.
 
-**Design principle:** Keep the basic rules familiar and learnable. Add strategic depth through cards and archetypes rather than unnecessary base-rule complexity.
+**Design principle:** Keep the basic rules familiar and learnable. Add strategic depth through cards and archetypes rather than unnecessary base-rule complexity. Yu-Gi-Oh is the primary rules reference where practical; Ashen-Pact's D40/AP economy and its own balance remain original.
