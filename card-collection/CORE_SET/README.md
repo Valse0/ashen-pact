@@ -1,7 +1,7 @@
 # Core Set — Initial Collection
 
 **Target:** 100 cards  
-**Status:** Empty — selection has not started.
+**Status:** 100-card random selection placed — individual review and final playable approval pending.
 
 This collection will contain the cards explicitly approved by the project owner for the initial Ashen-Pact release.
 
@@ -21,4 +21,6 @@ A card may enter this collection only after:
 3. Any proposed text or balance revision is documented.
 4. The project owner explicitly approves the card and its final version.
 
-No candidate cards have been placed here yet. The collection must not be populated automatically.
+The project owner supplied a random draw of 100 unique numbers from the 300-card pool and explicitly directed that those cards form the provisional initial Core Set candidate pool. The exact mapping and source text are recorded in `CORE_SET_100.md`.
+
+This placement is not a balance approval or a declaration that every card is ready for release. Meta AI entries are summary-only in the available source; Gemini GEM-006 and GEM-037 are title-only and require source completion. The other selected entries are preserved from their current source versions. The remaining 200 candidates stay preserved in the candidate pool for later review and expansions.
