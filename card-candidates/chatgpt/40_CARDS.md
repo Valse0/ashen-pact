@@ -7,7 +7,7 @@
 **Core distribution:** 18 Monsters · 8 Spells · 7 Traps · 7 Relics  
 **Bonus distribution:** 10 additional Relics  
 **Total submitted:** 50 cards  
-**Health/stat scale:** The accepted starting HP is 3000. Monster ATK/DEF values, flat ATK/DEF modifiers, and fixed HP damage/healing values in this set have been multiplied by 30 to preserve the original relative scale; AP costs and non-combat quantities are unchanged.  
+**Health/stat scale:** Starting HP is 3000. Monster ATK/DEF values, flat ATK/DEF modifiers, and fixed HP damage/healing values use the 3000-HP scale. AP costs and AP gains are calibrated for four independent 0–250 dice (0–1000 total; 500 average).  
 **Design note:** Archetypes are mandatory identity tags. Several cards intentionally support more than one archetype. All AP costs are paid from the controller's AP pool. Unless stated otherwise, a card's effect is once per turn.
 
 ---
@@ -20,7 +20,7 @@
 - **Rarity:** Legendary
 - **ATK / DEF:** 960 / 1140
 - **Summon:** Normal or Special; **AP cost:** 18
-- **Effect:** Once per turn, pay 6 AP: choose one other Ancient Egyptian Monster you control. It gains 240 ATK until the End Phase. If Sunscar Pharaoh is sent from the field to the Graveyard, you may return one Ancient Egyptian Spell from your Graveyard to your hand.
+- **Effect:** Once per turn, pay 150 AP: choose one other Ancient Egyptian Monster you control. It gains 240 ATK until the End Phase. If Sunscar Pharaoh is sent from the field to the Graveyard, you may return one Ancient Egyptian Spell from your Graveyard to your hand.
 - **Lore:** A ruler whose crown still commands the dead beneath the desert.
 
 ### AP-CG-002 — Asterion, Labyrinth Warden
@@ -29,7 +29,7 @@
 - **Rarity:** Epic
 - **ATK / DEF:** 1050 / 1260
 - **Summon:** Normal or Special; **AP cost:** 20
-- **Effect:** While in Defense Position, the first time each turn an opponent's Monster attacks another Monster you control, you may redirect that attack to Asterion. If Asterion survives that battle, gain 4 AP.
+- **Effect:** While in Defense Position, the first time each turn an opponent's Monster attacks another Monster you control, you may redirect that attack to Asterion. If Asterion survives that battle, gain 100 AP.
 - **Lore:** The maze does not imprison him; it protects the world from him.
 
 ### AP-CG-003 — Cinderwing Hatchling
@@ -47,7 +47,7 @@
 - **Rarity:** Epic
 - **ATK / DEF:** 870 / 900
 - **Summon:** Normal or Special; **AP cost:** 17
-- **Effect:** When Special Summoned, you may pay 5 AP to give another face-up Monster you control 180 DEF until the End Phase. If this card destroys a Monster by battle, gain 3 AP.
+- **Effect:** When Special Summoned, you may pay 125 AP to give another face-up Monster you control 180 DEF until the End Phase. If this card destroys a Monster by battle, gain 75 AP.
 - **Lore:** She chooses the fallen who still have one promise left to keep.
 
 ### AP-CG-005 — The Hollow Bell-Ringer
@@ -56,7 +56,7 @@
 - **Rarity:** Rare
 - **ATK / DEF:** 660 / 840
 - **Summon:** Normal or Special; **AP cost:** 12
-- **Effect:** Once per turn, pay 4 AP: one opposing face-up Monster loses 150 ATK until the End Phase. If that Monster is destroyed this turn, its controller loses 90 additional HP.
+- **Effect:** Once per turn, pay 100 AP: one opposing face-up Monster loses 150 ATK until the End Phase. If that Monster is destroyed this turn, its controller loses 90 additional HP.
 - **Lore:** Each toll removes a memory from the living.
 
 ### AP-CG-006 — Jade-Tusk Colossus
@@ -74,7 +74,7 @@
 - **Rarity:** Rare
 - **ATK / DEF:** 600 / 720
 - **Summon:** Normal or Special; **AP cost:** 11
-- **Effect:** Once per turn, pay 5 AP: look at the top 2 cards of your Deck. Return them in either order. You cannot reveal or move them to your hand with this effect.
+- **Effect:** Once per turn, pay 125 AP: look at the top 2 cards of your Deck. Return them in either order. You cannot reveal or move them to your hand with this effect.
 - **Lore:** She sees two possible futures and quietly hides the worse one.
 
 ### AP-CG-008 — Ironroot Duelist
@@ -83,7 +83,7 @@
 - **Rarity:** Common
 - **ATK / DEF:** 720 / 630
 - **Summon:** Normal or Special; **AP cost:** 11
-- **Effect:** If this card attacks a Monster with higher ATK, you may pay 4 AP before damage calculation; this card gains 150 ATK for that battle only.
+- **Effect:** If this card attacks a Monster with higher ATK, you may pay 100 AP before damage calculation; this card gains 150 ATK for that battle only.
 - **Lore:** A patient swordsman whose blade grows from the oldest tree.
 
 ### AP-CG-009 — Moth of the Unwritten Name
@@ -101,7 +101,7 @@
 - **Rarity:** Rare
 - **ATK / DEF:** 780 / 990
 - **Summon:** Normal or Special; **AP cost:** 16
-- **Effect:** Once per turn, you may pay 3 AP to prevent this card from being destroyed by a Spell effect. This does not prevent battle destruction.
+- **Effect:** Once per turn, you may pay 75 AP to prevent this card from being destroyed by a Spell effect. This does not prevent battle destruction.
 - **Lore:** An ancient machine that still follows the final order of a vanished alchemist.
 
 ### AP-CG-011 — Saint of the Quiet Flame
@@ -110,7 +110,7 @@
 - **Rarity:** Epic
 - **ATK / DEF:** 570 / 960
 - **Summon:** Normal or Special; **AP cost:** 15
-- **Effect:** Once per turn, pay 6 AP: restore 210 HP to yourself. You cannot activate this effect if your HP is already 3000.
+- **Effect:** Once per turn, pay 150 AP: restore 210 HP to yourself. You cannot activate this effect if your HP is already 3000.
 - **Lore:** Her flame burns only pain, never flesh.
 
 ### AP-CG-012 — Riftjaw Basilisk
@@ -128,7 +128,7 @@
 - **Rarity:** Common
 - **ATK / DEF:** 450 / 600
 - **Summon:** Normal or Special; **AP cost:** 8
-- **Effect:** When summoned, if you control another Ancient Egyptian card, gain 4 AP. This effect can be used only once per turn.
+- **Effect:** When summoned, if you control another Ancient Egyptian card, gain 100 AP. This effect can be used only once per turn.
 - **Lore:** It carries a new sunrise on a shell of gold.
 
 ### AP-CG-014 — Frostbound Jarl
@@ -137,7 +137,7 @@
 - **Rarity:** Rare
 - **ATK / DEF:** 840 / 930
 - **Summon:** Normal or Special; **AP cost:** 16
-- **Effect:** Once per turn, pay 5 AP: one opposing Monster loses 120 ATK and 120 DEF until the End Phase.
+- **Effect:** Once per turn, pay 125 AP: one opposing Monster loses 120 ATK and 120 DEF until the End Phase.
 - **Lore:** His oath is older than the glacier that entombed his kingdom.
 
 ### AP-CG-015 — The Candlewick Imp
@@ -155,7 +155,7 @@
 - **Rarity:** Epic
 - **ATK / DEF:** 750 / 1020
 - **Summon:** Normal or Special; **AP cost:** 17
-- **Effect:** Once per turn, pay 5 AP: switch one opposing face-up Monster's battle position. This effect cannot change a Monster that changed position this turn.
+- **Effect:** Once per turn, pay 125 AP: switch one opposing face-up Monster's battle position. This effect cannot change a Monster that changed position this turn.
 - **Lore:** The sea answers her questions with storms.
 
 ### AP-CG-017 — Grave-Market Broker
@@ -164,7 +164,7 @@
 - **Rarity:** Rare
 - **ATK / DEF:** 630 / 690
 - **Summon:** Normal or Special; **AP cost:** 12
-- **Effect:** Once per turn, pay 4 AP: choose one Monster in your Graveyard with an AP summon cost of 10 or less; place it on the bottom of your Deck.
+- **Effect:** Once per turn, pay 100 AP: choose one Monster in your Graveyard with an AP summon cost of 250 or less; place it on the bottom of your Deck.
 - **Lore:** Nothing is truly lost if someone is willing to name a price.
 
 ### AP-CG-018 — Starforged Chimera
@@ -173,7 +173,7 @@
 - **Rarity:** Legendary
 - **ATK / DEF:** 1170 / 1080
 - **Summon:** Fusion Summon using 2 different Beast Monsters you control; **AP cost:** 24
-- **Effect:** Once per turn, pay 8 AP: choose one opposing face-up Monster. It loses 180 ATK until the End Phase. If this card was Fusion Summoned, it may make one additional attack this turn by paying 10 AP.
+- **Effect:** Once per turn, pay 200 AP: choose one opposing face-up Monster. It loses 180 ATK until the End Phase. If this card was Fusion Summoned, it may make one additional attack this turn by paying 250 AP.
 - **Lore:** Three ancient instincts share one body beneath a sky of falling stars.
 
 ---
@@ -185,7 +185,7 @@
 - **Archetype:** Ancient Egyptian, Judgment
 - **Rarity:** Rare
 - **AP cost:** 9
-- **Effect:** Choose one face-up Monster on the field. Its controller must pay 5 AP. If they cannot, that Monster loses 240 ATK until the End Phase.
+- **Effect:** Choose one face-up Monster on the field. Its controller must pay 125 AP. If they cannot, that Monster loses 240 ATK until the End Phase.
 - **Flavor:** Every soul has a cost; not every soul can pay.
 
 ### AP-CG-020 — Labyrinth of Borrowed Steps
@@ -193,7 +193,7 @@
 - **Archetype:** Greek Mythology, Labyrinth, Illusion
 - **Rarity:** Epic
 - **AP cost:** 13
-- **Effect:** Once per turn, when an opponent's Monster changes battle position, you may pay 3 AP; that Monster cannot attack during its controller's next Battle Phase. Send this card to the Graveyard if you cannot pay an upkeep cost of 2 AP during your Upkeep Phase.
+- **Effect:** Once per turn, when an opponent's Monster changes battle position, you may pay 75 AP; that Monster cannot attack during its controller's next Battle Phase. Send this card to the Graveyard if you cannot pay an upkeep cost of 50 AP during your Upkeep Phase.
 - **Flavor:** Every exit leads to the room you just left.
 
 ### AP-CG-021 — Dragonwake Surge
@@ -299,7 +299,7 @@
 - **Rarity:** Rare
 - **AP cost:** 8
 - **Trigger:** When your opponent spends 10 or more AP to activate a single card or effect.
-- **Effect:** Your opponent loses 150 HP. You gain 3 AP.
+- **Effect:** Your opponent loses 150 HP. You gain 75 AP.
 - **Flavor:** Every extravagant purchase attracts attention.
 
 ### AP-CG-033 — A Door That Wasn't There
@@ -328,7 +328,7 @@
 - **Archetype:** Relic-Tech, Alchemy
 - **Rarity:** Common
 - **AP cost:** 0
-- **Effect:** Send this card from your hand to the Graveyard: gain 6 AP. You can activate only one Emergency AP Cell per turn.
+- **Effect:** Send this card from your hand to the Graveyard: gain 150 AP. You can activate only one Emergency AP Cell per turn.
 - **Flavor:** A little stored lightning for a very bad day.
 
 ### AP-CG-036 — Chronicle of Fallen Names
@@ -344,7 +344,7 @@
 - **Archetype:** Warrior, Military, Battle Relics
 - **Rarity:** Common
 - **AP cost:** 6
-- **Effect:** Activate this Relic in an open Spell/Trap/Relic Zone. While it remains face-up, once per turn you may pay 3 AP to give up to 2 face-up Warrior Monsters you control 90 ATK until the End Phase. If they share an archetype, each gains 60 additional ATK.
+- **Effect:** Activate this Relic in an open Spell/Trap/Relic Zone. While it remains face-up, once per turn you may pay 75 AP to give up to 2 face-up Warrior Monsters you control 90 ATK until the End Phase. If they share an archetype, each gains 60 additional ATK.
 - **Flavor:** Two blades are stronger when they march beneath one banner.
 
 ### AP-CG-038 — Dice of the Unquiet
@@ -352,7 +352,7 @@
 - **Archetype:** Fate, Cursed Relics
 - **Rarity:** Epic
 - **AP cost:** 8
-- **Effect:** After you roll your D40, you may activate this card to add or subtract 5 from that result before it is added to your AP pool. You cannot use this card to make the result lower than 1 or higher than 40.
+- **Effect:** After rolling your four 0–250 AP dice but before adding their total to your AP pool, you may activate this card to increase or decrease one die by 25. A die cannot be reduced below 0 or increased above 250.
 - **Flavor:** Fate can be nudged. It cannot be bribed twice.
 
 ### AP-CG-039 — Field Medic's Satchel
@@ -383,7 +383,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Rarity:** Legendary
 - **AP cost:** 12
 - **Equip:** Equip to one face-up Monster you control.
-- **Effect:** The equipped Monster gains 150 ATK and 240 DEF. Once per turn, when it destroys a Monster by battle, you may pay 4 AP to gain 120 HP. If this Relic leaves the field, destroy the equipped Monster only if its controller chooses to; otherwise unequip it.
+- **Effect:** The equipped Monster gains 150 ATK and 240 DEF. Once per turn, when it destroys a Monster by battle, you may pay 100 AP to gain 120 HP. If this Relic leaves the field, destroy the equipped Monster only if its controller chooses to; otherwise unequip it.
 - **Flavor:** The tide returns every crown, but never its rightful owner.
 
 ### AP-CG-042 — Aegis of the First Dawn
@@ -392,7 +392,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Rarity:** Epic
 - **AP cost:** 10
 - **Equip:** Equip to one face-up Monster you control.
-- **Effect:** The equipped Monster gains 120 DEF. Once per turn, when it would be destroyed by an opponent's card effect, you may pay 5 AP; prevent that destruction, then send this Relic to the Graveyard.
+- **Effect:** The equipped Monster gains 120 DEF. Once per turn, when it would be destroyed by an opponent's card effect, you may pay 125 AP; prevent that destruction, then send this Relic to the Graveyard.
 - **Flavor:** Its light has endured every darkness that thought itself eternal.
 
 ### AP-CG-043 — Emberheart Crucible
@@ -400,7 +400,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Archetype:** Alchemy, Dragon, Emberkin
 - **Rarity:** Rare
 - **AP cost:** 9
-- **Effect:** While face-up in your Relic Zone, once per turn you may pay 3 AP; one face-up Dragon or Emberkin Monster you control gains 150 ATK until the End Phase. During your Upkeep Phase, you may pay 2 AP to keep this card active; otherwise send it to the Graveyard.
+- **Effect:** While face-up in your Relic Zone, once per turn you may pay 75 AP; one face-up Dragon or Emberkin Monster you control gains 150 ATK until the End Phase. During your Upkeep Phase, you may pay 50 AP to keep this card active; otherwise send it to the Graveyard.
 - **Flavor:** A furnace that burns hotter when fed a little courage.
 
 ### AP-CG-044 — Atlas of Vanished Roads
@@ -426,7 +426,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Rarity:** Rare
 - **AP cost:** 8
 - **Equip:** Equip to one face-up Monster you control.
-- **Effect:** The equipped Monster gains 90 ATK. Once per turn, pay 4 AP: choose one opposing face-up Monster; it cannot change battle position until the End Phase.
+- **Effect:** The equipped Monster gains 90 ATK. Once per turn, pay 100 AP: choose one opposing face-up Monster; it cannot change battle position until the End Phase.
 - **Flavor:** A promise worn as jewelry can become a prison.
 
 ### AP-CG-047 — Pharaoh's Scale
@@ -434,7 +434,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Archetype:** Ancient Egyptian, Judgment, Royal Relics
 - **Rarity:** Epic
 - **AP cost:** 10
-- **Effect:** Choose one face-up Monster on the field. Until the End Phase, whenever its controller pays AP for a card or effect, that controller loses 30 HP for every 3 AP paid (rounded down). After resolution, send this card to the Graveyard.
+- **Effect:** Choose one face-up Monster on the field. Until the End Phase, whenever its controller pays AP for a card or effect, that controller loses 30 HP for every 75 AP paid (rounded down). After resolution, send this card to the Graveyard.
 - **Flavor:** The scales weigh more than gold; they weigh every choice.
 
 ### AP-CG-048 — Stormcaller Totem
@@ -442,7 +442,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Archetype:** Norse, Storm, Totem
 - **Rarity:** Rare
 - **AP cost:** 8
-- **Effect:** While face-up in your Relic Zone, once per turn when you summon a Norse or Storm Monster, you may pay 3 AP; that Monster gains 120 ATK until the End Phase. This effect cannot target a Monster that has already received this bonus this turn.
+- **Effect:** While face-up in your Relic Zone, once per turn when you summon a Norse or Storm Monster, you may pay 75 AP; that Monster gains 120 ATK until the End Phase. This effect cannot target a Monster that has already received this bonus this turn.
 - **Flavor:** The old gods still answer when the thunder is called by name.
 
 ### AP-CG-049 — Vessel of Borrowed Souls
@@ -450,7 +450,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Archetype:** Undead, Spirit, Graveyard
 - **Rarity:** Legendary
 - **AP cost:** 13
-- **Effect:** Choose one Monster in your Graveyard with an AP summon cost of 12 or less; return it to your hand. You cannot summon that Monster this turn. After resolution, send this card to the Graveyard.
+- **Effect:** Choose one Monster in your Graveyard with an AP summon cost of 300 or less; return it to your hand. You cannot summon that Monster this turn. After resolution, send this card to the Graveyard.
 - **Flavor:** No soul is kept forever; some are merely held until called.
 
 ### AP-CG-050 — The Unmaking Key
@@ -459,7 +459,7 @@ These ten Relics complete the 50-card ChatGPT submission. They are part of the s
 - **Rarity:** Legendary
 - **AP cost:** 14
 - **Activation:** You may activate this card in response to an opponent activating a Continuous Spell, Trap, or Relic.
-- **Effect:** Pay 5 additional AP; negate that card's effect until the End Phase. If the negated card is still face-up at the End Phase, its controller may pay 5 AP; if they do not, send it to the Graveyard. After resolution, send this card to the Graveyard.
+- **Effect:** Pay 5 additional AP; negate that card's effect until the End Phase. If the negated card is still face-up at the End Phase, its controller may pay 125 AP; if they do not, send it to the Graveyard. After resolution, send this card to the Graveyard.
 - **Flavor:** It opens locks, seals destinies, and leaves nothing unchanged.
 
 ## First-pass design notes
