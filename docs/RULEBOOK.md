@@ -151,6 +151,21 @@ Each method must state its materials, source locations, AP costs, and timing. Ma
 - Legendary or Forbidden status does not itself grant an ability; the card must state its actual effect.
 - Where a familiar Yu-Gi-Oh-style convention is useful and does not conflict with Ashen-Pact's four-dice/AP system, prefer the familiar convention over inventing an unnecessary new rule.
 
+## 13.1 Stored cards
+Some card effects may place cards beneath a face-up Relic in a **Stored** state. Stored cards are neither in the Graveyard nor banished. They retain their owner's identity, cannot be targeted or used by other effects, and are not treated as cards in any public pile. If the Relic leaves the field, all cards stored beneath it are sent to their owners' Graveyards.
+
+## 13.2 Frost Markers
+- A Monster can have at most 3 Frost Markers.
+- Each Frost Marker reduces that Monster's ATK by 100 (minimum 0); DEF is unchanged.
+- When a Monster receives its third Frost Marker, it becomes Frozen and cannot declare an attack during its controller's next Battle Phase.
+- At the end of that controller's next turn, remove all Frost Markers from it. If it leaves the field earlier, remove them immediately.
+- Further Frost Markers cannot be placed on a Frozen Monster. Frost Markers do not stack beyond 3.
+
+## 13.3 Fusion and Ritual procedure defaults
+- A Fusion Monster summoned by an effect is summoned from the location stated by that effect. If no other location is stated, it must be in its owner's hand. Materials must come from the zones named by the effect and are sent to their owners' Graveyards before the Fusion Monster is placed in an open Monster Zone.
+- A Ritual Summon must specify the Ritual Spell/condition, materials, source zones, combined printed ATK requirement (if any), material destination, and AP cost. Unless the card says otherwise, Ritual materials may come from the controller's hand and/or field and are sent to their owners' Graveyards.
+- A Fusion or Ritual Monster must have an open Monster Zone available before its summon can resolve.
+
 ## 15. Open items for the next rules pass
 - Tie procedure for deciding the first player.
 - Whether the first player may use non-attack effects on their first turn (baseline assumption: yes).
