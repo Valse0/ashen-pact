@@ -31,7 +31,7 @@ Monster 22, Spell 10, Trap 8, Relic 10 = 50
 *AI-003 Cinder Colossus* - Epic 700 AP Tribute 2400/2200 - Her Equipment +400 ATK
 *AI-004 Frostveil Sprite* - Common 125 AP 700/1300 - Frost Counter -400 ATK
 *AI-005 Frostveil Wallkeeper* - Rare 300 AP 600/2600 - Frost'lular saldıramaz
-*AI-006 Rime Queen Lysandra* - Legendary 950 AP Tribute 2100/2800 - Tüm rakip dondur + dört zar toplamı <250 AP ise 0
+*AI-006 Rime Queen Lysandra* - Legendary 950 AP Tribute 2100/2800 - Tüm rakip dondur + dört zar toplamı <250 AP ise rakibin o tur AP kazanımı 0
 *AI-007 Bone Drifter* - Common 100 AP 800/600 - Graveyard'a gidince 500 HP öde kart çek
 *AI-008 Gravebound Revenant* - Rare 250 AP Graveyard Special 1300/1000 - Rakip elinden atma
 *AI-009 Ashen Lich Marrow* - Epic Ritual 650 AP 2000/2000 - Her End Phase Graveyard'dan kart ekle
@@ -49,8 +49,8 @@ Monster 22, Spell 10, Trap 8, Relic 10 = 50
 *AI-021 Emberforged Warplate* - Rare Equipment 200 AP +600/+400 koruma
 *AI-022 Frostveil Crown* - Epic Equipment 300 AP +500 DEF + ATK azaltma
 *AI-023 Soul Lantern* - Rare Continuous Relic 250 AP - Banish ile draw
-*AI-024 Tome of Dawning* - Epic Continuous 450 AP Upkeep 4 - Fusion/Ritual +400, free Ritual/turn
-*AI-025 Pact Coin* - Common Quick Relic 50 AP - Rakip zarını reroll ettir
+*AI-024 Tome of Dawning* - Epic Continuous 450 AP Upkeep 100 AP - Fusion/Ritual +400, free Ritual/turn
+*AI-025 Pact Coin* - Common Quick Relic 50 AP - Rakibin dört zarından en yüksek olanı yeniden attırır; yeni sonuç kabul edilir
 *AI-026 Ashen Pact Scroll* - Rare Spell 500 AP Fusion - Void+Aetheric ise yok edilemez
 *AI-027 Ember Reforge* - Common Spell 225 AP - Graveyard'dan Equipment geri
 *AI-028 Frostveil Blizzard* - Rare Spell 375 AP - Mass Frost + face-down
@@ -75,7 +75,7 @@ Monster 22, Spell 10, Trap 8, Relic 10 = 50
 *AI-047 Celestial Arbiter Solen* - Legendary Ritual 1000 AP 2800/3000 - Equipment yok et heal + Special Summon 1/turn lock
 *AI-048 Rite of Celestial Judgment* - Epic Ritual Spell 700 AP - Solen için, 3000 altıysa -200 AP
 *AI-049 Void Eye* - Common Continuous Relic 150 AP - El sayısına göre draw veya AP
-*AI-050 Ashen Pact Core* - Legendary Continuous Relic 625 AP - İlk four 0–250 dice'a +125 AP, reroll hakkı 2'ye çıkar, yok olunca herkes 250 AP
+*AI-050 Ashen Pact Core* - Legendary Continuous Relic 625 AP - İlk dört zar toplamına +125 AP verir, düello başına ek reroll hakkı sağlar, yok olunca her oyuncu 250 AP kaybeder
 
 5. Kombinasyonlar
 Smith+Squire+Aegis = 1900 ATK koruma draw
