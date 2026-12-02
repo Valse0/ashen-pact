@@ -7,8 +7,8 @@ An original fantasy card-dueling game built around familiar trading-card-game co
 
 ## Core identity
 - Two-player fantasy card duels.
-- A D40 roll contributes to the AP available each turn.
-- Unspent AP carries over, up to a 60 AP cap.
+- Four independent 0–250 dice are rolled together each turn (0–1000 total; 500 average).
+- Unspent AP carries over, up to a finalized 1500 AP cap.
 - Each player uses a 20-card deck drawn from a larger shared collection.
 - Archetypes, mythology, legendary creatures, historical inspiration, and memorable card identities are central to player appeal.
 
