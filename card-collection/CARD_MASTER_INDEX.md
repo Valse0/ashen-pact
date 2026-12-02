@@ -1,6 +1,6 @@
 # Ashen-Pact — Card Master Index
 
-**Status:** 100-card random selection recorded; card-level review pending.  
+**Status:** 300-card static audit completed; 11 cards excluded from active pool; revision queue opened.  
 **Current verified pool:** 300 candidates across six completed contributors.  
 **Placement status:** 100 cards placed in the provisional Core Set candidate pool by the project owner's random draw; none marked final-playable until review.
 
@@ -10,11 +10,11 @@
 |---|---:|---:|
 | Core Set candidate pool | 100 | 100 (review pending) |
 | Future Pool | 200 | 0 |
-| Revision | As needed | 0 |
-| Owner-approved exclusion | Owner decision only | 0 |
+| Revision | As needed | See `REVISION/REVISION_QUEUE.md` |
+| Audit-excluded from active pool | Authorized by owner | 11 |
 | **Candidate inventory** | **300** | **300; ID prefixes normalized and selected 100 mapped** |
 
-The 100/200 split is a planning target. It does not authorize automatic selection or exclusion.
+The original 100/200 selection split is preserved. The 11 audit exclusions remove cards from the active candidate pool only; original source files remain untouched.
 
 ## Contributor inventory
 
@@ -27,7 +27,7 @@ The 100/200 split is a planning target. It does not authorize automatic selectio
 | DeepSeek | 50 | `card-candidates/deepseek/` | Reported complete |
 | Qwen | 50 | `card-candidates/qwen/` | Reported complete |
 | Grok | 0 | `card-candidates/grok/` | No submission included in the 300-card total |
-| **Total** | **300** | Six completed contributors | Detailed ID-level audit pending |
+| **Total** | **300** | Six completed contributors | All 300 unique IDs verified; full-text completeness varies by source |
 
 This summary reflects the latest known inventory. The first audit phase must verify every source file, card ID, count, and version before individual evaluation begins.
 
@@ -43,7 +43,7 @@ The following 100 cards were mapped from the owner's random-number draw. This is
 | `AP-CG-006` | Jade-Tusk Colossus | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `AP-CG-009` | Moth of the Unwritten Name | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `AP-CG-017` | Grave-Market Broker | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
-| `AP-CG-018` | Starforged Chimera | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
+| `AP-CG-018` | Starforged Chimera | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Revision required: Fusion Monster source/placement is unspecified | Owner approval pending |
 | `AP-CG-020` | Labyrinth of Borrowed Steps | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `AP-CG-022` | Verdant Reclamation | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `AP-CG-030` | Tomb-Seal Protocol | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
@@ -52,16 +52,16 @@ The following 100 cards were mapped from the owner's random-number draw. This is
 | `AP-CG-041` | Crown of the Drowned King | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `AP-CG-043` | Emberheart Crucible | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `AP-CG-044` | Atlas of Vanished Roads | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
-| `AP-CG-047` | Pharaoh's Scale | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
+| `AP-CG-047` | Pharaoh's Scale | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Balance review required: 900 HP loss per 75 AP paid | Owner approval pending |
 | `AP-CG-050` | The Unmaking Key | ChatGPT | `card-candidates/chatgpt/40_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `CL-005` | Ashen Regent Malvorath | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `CL-010` | Sandwrapped Sentinel | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `CL-015` | Ankh of the Second Breath | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
-| `CL-016` | Rimewhisker Lynx | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
-| `CL-017` | Glacier Mammoth | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
-| `CL-018` | Winter's Reckoner | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
-| `CL-019` | Auroral Empress Vyrnholt | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
-| `CL-020` | Permafrost Snare | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
+| `CL-016` | Rimewhisker Lynx | Claude | `card-candidates/claude/50_CARDS.md` | Rules revision required: Frost Marker mechanic undefined | Owner approval pending |
+| `CL-017` | Glacier Mammoth | Claude | `card-candidates/claude/50_CARDS.md` | Rules revision required: Frost Marker mechanic undefined | Owner approval pending |
+| `CL-018` | Winter's Reckoner | Claude | `card-candidates/claude/50_CARDS.md` | Rules revision required: Frost Marker mechanic undefined | Owner approval pending |
+| `CL-019` | Auroral Empress Vyrnholt | Claude | `card-candidates/claude/50_CARDS.md` | Rules revision required: Frost Marker mechanic undefined | Owner approval pending |
+| `CL-020` | Permafrost Snare | Claude | `card-candidates/claude/50_CARDS.md` | Rules revision required: Frost Marker mechanic undefined | Owner approval pending |
 | `CL-022` | Rimeheart Shard | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `CL-024` | Rootweaver Dryad | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
 | `CL-027` | Briar Snare | Claude | `card-candidates/claude/50_CARDS.md` | Randomly selected; review pending | Owner approval pending |
@@ -89,7 +89,7 @@ The following 100 cards were mapped from the owner's random-number draw. This is
 | `DS-042` | Emberfang Blade | DeepSeek | `card-candidates/deepseek/deepseek_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `DS-046` | Thornmantle | DeepSeek | `card-candidates/deepseek/deepseek_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `DS-050` | Forgeheart Gear | DeepSeek | `card-candidates/deepseek/deepseek_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `GEM-006` | Molten Confluence | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
+| `GEM-006` | Molten Confluence | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Excluded from active pool: title-only source entry | Owner approval pending |
 | `GEM-008` | Kindle the Pyre | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `GEM-011` | Brazier of Rekindling | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `GEM-017` | Bulwark Formation | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
@@ -100,25 +100,25 @@ The following 100 cards were mapped from the owner's random-number draw. This is
 | `GEM-034` | Starlight Conduit | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `GEM-035` | Aurelia, Oracle of the Astrolabe | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `GEM-036` | Codex of Celestial Alignment | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `GEM-037` | Alchemical Transmutation | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
+| `GEM-037` | Alchemical Transmutation | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Excluded from active pool: title-only source entry | Owner approval pending |
 | `GEM-039` | Temporal Paradox | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `GEM-044` | Hexblade Phantom | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `GEM-046` | Briar Snare | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
 | `GEM-048` | Mirror of Shattered Pacts | Gemini | `card-candidates/gemini/gemini50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-001` | Ember Squire | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-005` | Frostveil Wallkeeper | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-009` | Ashen Lich Marrow | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-010` | Aetheric Acolyte | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-014` | Pactbound Scholar | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-016` | Ashen Drake Whelp | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-018` | Gravebound Ferryman | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-020` | Void Hound | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-026` | Ashen Pact Scroll | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-032` | Void Bargain | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-034` | Shatter Relic | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-038` | Aetheric Counter Seal | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-046` | Grave Titan | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
-| `MA-048` | Rite of Celestial Judgment | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Randomly selected; review pending | Owner approval pending |
+| `MA-001` | Ember Squire | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-005` | Frostveil Wallkeeper | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-009` | Ashen Lich Marrow | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-010` | Aetheric Acolyte | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-014` | Pactbound Scholar | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-016` | Ashen Drake Whelp | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-018` | Gravebound Ferryman | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-020` | Void Hound | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-026` | Ashen Pact Scroll | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-032` | Void Bargain | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-034` | Shatter Relic | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-038` | Aetheric Counter Seal | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-046` | Grave Titan | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
+| `MA-048` | Rite of Celestial Judgment | Meta AI | `card-candidates/meta-ai/metaai50card_AP1000_V2.md` | Incomplete source: summary only; not playtest-ready | Owner approval pending |
 | `QW-005` | Ashborn Ember Pact | Qwen | `card-candidates/qwen/qwen50.md` | Randomly selected; review pending | Owner approval pending |
 | `QW-007` | Ashen Crown | Qwen | `card-candidates/qwen/qwen50.md` | Randomly selected; review pending | Owner approval pending |
 | `QW-010` | Voidweaver Eclipse Serpent | Qwen | `card-candidates/qwen/qwen50.md` | Randomly selected; review pending | Owner approval pending |
