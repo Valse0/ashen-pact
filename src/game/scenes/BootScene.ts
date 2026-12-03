@@ -4,6 +4,7 @@ import { advancePhase, confirmHandoff, createDuel, rerollActionDice } from "../d
 import { seededRandom } from "../domain/random";
 import type { BattlePosition, CardInstance, DuelState, PlayerState } from "../domain/types";
 import { GAME_HEIGHT, GAME_WIDTH } from "../config";
+import { getLanguage, setLanguage, t } from "../../i18n";
 
 const palette = {
   ink: "#eee3cc", muted: "#ab9d83", gold: "#ddb66d",
@@ -25,12 +26,13 @@ export class BootScene extends Phaser.Scene {
   private attackMode = false;
   private rolling = false;
   private winSoundPlayed = false;
-  private overlay: "card" | "deck" | "graveyard" | "exile" | null = null;
+  private overlay: "card" | "deck" | "graveyard" | "exile" | "settings" | "credits" | null = null;
   private selectedOverlayCard: CardInstance | null = null;
 
   constructor() { super("BootScene"); }
 
   preload(): void {
+    this.load.image("main-menu", "/assets/main-menu.png");
     this.load.image("title-frame", "/assets/dark-fantasy-ui/title_screen_frame.png");
     this.load.image("dark-panel", "/assets/dark-fantasy-ui/panel_iron_dark.png");
     this.load.image("well-panel", "/assets/dark-fantasy-ui/panel_recessed_well.png");
@@ -89,7 +91,7 @@ export class BootScene extends Phaser.Scene {
   }
 
   private label(x: number, y: number, text: string, size = 18, color = palette.ink, originX = 0.5): Phaser.GameObjects.Text {
-    return this.add.text(x, y, text, {
+    return this.add.text(x, y, t(text), {
       color, fontFamily: size > 20 ? "Cinzel, Georgia, serif" : "Crimson, Georgia, serif", fontSize: `${size}px`,
       fontStyle: size > 20 ? "bold" : "normal", align: "left",
       wordWrap: { width: 430, useAdvancedWrap: true },
@@ -98,7 +100,7 @@ export class BootScene extends Phaser.Scene {
 
   private button(x: number, y: number, width: number, text: string, callback: () => void, enabled = true): void {
     const image = this.add.image(x, y, "btn-primary").setDisplaySize(width, 48).setAlpha(enabled ? 1 : 0.38);
-    this.add.text(x, y, text, { color: enabled ? "#f4e8d0" : "#877d6c", fontFamily: "Crimson, Georgia, serif", fontSize: "15px", fontStyle: "bold" }).setOrigin(0.5);
+    this.add.text(x, y, t(text), { color: enabled ? "#f4e8d0" : "#877d6c", fontFamily: "Crimson, Georgia, serif", fontSize: "15px", fontStyle: "bold" }).setOrigin(0.5);
     if (enabled) {
       image.setInteractive({ useHandCursor: true });
       image.on("pointerover", () => image.setTint(0xe8ce9a));
@@ -108,29 +110,52 @@ export class BootScene extends Phaser.Scene {
   }
 
   private renderStart(): void {
-    this.clear(); this.background();
-    this.add.image(800, 448, "title-frame").setDisplaySize(1450, 800).setAlpha(0.96);
-    this.add.image(468, 640, "gold-divider").setDisplaySize(590, 30).setAlpha(0.9);
-    this.add.image(1125, 438, "well-panel").setDisplaySize(440, 480).setAlpha(0.9);
-    this.add.image(1125, 438, "gold-divider").setDisplaySize(350, 25).setAngle(90).setAlpha(0.7);
-    this.label(480, 260, "ASHEN PACT", 69, palette.gold);
-    this.label(480, 326, "THE TABLE IS SET. THE DICE DECIDE.", 19, palette.muted);
-    this.add.image(1125, 357, "emblem-attack").setDisplaySize(72, 72).setAlpha(0.95);
-    this.add.image(1125, 505, "die-red").setDisplaySize(132, 132).setAngle(-8);
-    this.add.image(1045, 520, "die-black").setDisplaySize(82, 82).setAngle(-18).setAlpha(0.95);
-    this.add.image(1203, 520, "die-black").setDisplaySize(82, 82).setAngle(12).setAlpha(0.95);
-    this.label(1125, 621, "ROLL FOR INITIATIVE", 16, palette.gold);
-    this.label(480, 430, "A LOCAL DUEL FOR TWO", 25, palette.ink);
-    this.label(480, 478, "Build your opening hand, command the action dice,\nand claim the field one card at a time.", 21, palette.muted);
-    ["98 ACTIVE CARDS", "3,000 LIFE EACH", "FOUR ACTION DICE"].forEach((fact, index) => {
-      const x = 240 + index * 250;
-      this.add.image(x, 575, "well-panel").setDisplaySize(220, 58).setAlpha(0.8);
-      this.label(x, 575, fact, 15, palette.ink);
-    });
-    this.button(468, 704, 360, "ROLL FOR INITIATIVE", () => this.rollToStart());
-    this.label(468, 756, "Click or tap to begin your duel", 16, palette.muted);
-    const seal = this.add.rectangle(468, 704, 380, 78, 0xffffff, 0).setInteractive({ useHandCursor: true });
-    seal.on("pointerdown", () => this.rollToStart());
+    this.clear();
+    this.add.image(800, 450, "main-menu").setDisplaySize(GAME_WIDTH, GAME_HEIGHT);
+    // The supplied artwork has English labels baked into its four menu plaques.
+    // These small translucent plates replace only the words and retain the original art.
+    const entries: Array<[number, string, () => void]> = [
+      [500, "PLAY", () => this.rollToStart()],
+      [570, "SETTINGS", () => { this.overlay = "settings"; this.renderMenuOverlay(); }],
+      [640, "CREDITS", () => { this.overlay = "credits"; this.renderMenuOverlay(); }],
+      [710, "QUIT", () => { this.message = "You can close this tab to leave the game."; this.renderStart(); }],
+    ];
+    for (const [y, text, action] of entries) {
+      this.add.rectangle(398, y, 250, 39, 0x100d16, 0.72);
+      this.label(398, y, text, 24, palette.ink);
+      const hitArea = this.add.rectangle(398, y, 378, 52, 0xffffff, 0).setInteractive({ useHandCursor: true });
+      hitArea.on("pointerover", () => hitArea.setFillStyle(0xd8b66f, 0.1));
+      hitArea.on("pointerout", () => hitArea.setFillStyle(0xffffff, 0));
+      hitArea.on("pointerdown", action);
+    }
+    if (this.message) this.label(398, 774, this.message, 16, palette.ink);
+  }
+
+  private renderMenuOverlay(): void {
+    this.clear();
+    this.add.image(800, 450, "main-menu").setDisplaySize(GAME_WIDTH, GAME_HEIGHT);
+    this.add.rectangle(800, 450, 1600, 900, 0x080711, 0.76);
+    this.add.image(800, 450, "dark-panel").setDisplaySize(760, 500).setAlpha(0.98);
+    this.add.image(800, 450, "well-panel").setDisplaySize(730, 470).setAlpha(0.88);
+    const close = (): void => { this.overlay = null; this.renderStart(); };
+    if (this.overlay === "settings") {
+      this.label(800, 290, "SETTINGS", 40, palette.gold);
+      this.add.image(800, 335, "gold-divider").setDisplaySize(430, 24);
+      this.label(800, 390, "SELECT LANGUAGE", 24, palette.ink);
+      const selected = getLanguage();
+      this.button(800, 458, 390, "TURKISH", () => { setLanguage("tr"); this.message = "Turkish language selected."; this.renderMenuOverlay(); });
+      this.button(800, 520, 390, "ENGLISH", () => { setLanguage("en"); this.message = "English language selected."; this.renderMenuOverlay(); });
+      this.button(800, 582, 390, "SPANISH", () => { setLanguage("es"); this.message = "Spanish language selected."; this.renderMenuOverlay(); });
+      this.label(800, 625, `${t("LANGUAGE")} · ${t(selected === "tr" ? "TURKISH" : selected === "es" ? "SPANISH" : "ENGLISH")}`, 18, palette.gold);
+      this.button(800, 650, 220, "BACK", close);
+      if (this.message) this.label(800, 676, this.message, 15, palette.gold);
+    } else {
+      this.label(800, 315, "CREDITS", 40, palette.gold);
+      this.add.image(800, 360, "gold-divider").setDisplaySize(430, 24);
+      this.label(800, 425, "ASHEN PACT", 27, palette.ink);
+      this.label(800, 470, "A local card duel · Built with Phaser", 21, palette.muted);
+      this.button(800, 620, 220, "BACK", close);
+    }
   }
 
   private rollToStart(): void {
@@ -316,6 +341,7 @@ export class BootScene extends Phaser.Scene {
     this.add.image(800, 450, "well-panel").setDisplaySize(1500, 780).setAlpha(0.8);
     this.add.image(800, 448, "gold-divider").setDisplaySize(660, 34).setAlpha(0.72);
     this.label(GAME_WIDTH / 2, 48, "ASHEN PACT", 24, palette.gold);
+    this.button(1470, 48, 180, "SETTINGS", () => { this.overlay = "settings"; this.renderBoard(); });
     this.renderZones(); this.renderHud(); this.renderHand(); this.renderOpponentHand(); this.renderLog();
     if (this.state.handoffPending) this.renderHandoff();
     if (this.state.winner !== null) this.renderWinner();
@@ -339,6 +365,19 @@ export class BootScene extends Phaser.Scene {
     this.add.image(800, 450, "dark-panel").setDisplaySize(900, 720).setAlpha(0.99);
     this.add.image(800, 450, "well-panel").setDisplaySize(872, 692).setAlpha(0.65);
     const close = (): void => { this.overlay = null; this.selectedOverlayCard = null; this.renderBoard(); };
+    if (overlay === "settings") {
+      this.label(800, 240, "SETTINGS", 38, palette.gold);
+      this.add.image(800, 290, "gold-divider").setDisplaySize(450, 24);
+      this.label(800, 355, "SELECT LANGUAGE", 24, palette.ink);
+      const selected = getLanguage();
+      this.button(800, 425, 380, "TURKISH", () => { setLanguage("tr"); this.renderBoard(); });
+      this.button(800, 485, 380, "ENGLISH", () => { setLanguage("en"); this.renderBoard(); });
+      this.button(800, 545, 380, "SPANISH", () => { setLanguage("es"); this.renderBoard(); });
+      this.label(800, 585, `${t("LANGUAGE")} · ${t(selected === "tr" ? "TURKISH" : selected === "es" ? "SPANISH" : "ENGLISH")}`, 18, palette.gold);
+      this.button(800, 640, 200, "CLOSE", close);
+      return;
+    }
+    if (overlay === "credits") return;
     if (overlay === "card" && this.selectedOverlayCard) {
       const card = this.selectedOverlayCard;
       const definition = card.definition;

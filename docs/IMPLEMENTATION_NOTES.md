@@ -128,3 +128,31 @@ No card data, rules, balance values, simulation files, source archives, or runti
 
 - The title and footer have been adjusted at the approved 1600×900 logical size. Narrow landscape scaling and touch target feel still need a visual runtime pass.
 - Next step: preview the menu and duel at desktop and Android landscape sizes, then tune any clipping or legibility issues found.
+
+## Main menu and language support — 2026-12-03
+
+### Implemented
+
+- Added Spanish alongside the existing English and Turkish options in the shared translation helper, with language selection persisted in local storage.
+- Added Spanish selection to both the title menu settings and in-duel settings. The selected language is shown in the settings view, and title-menu selection feedback is visible.
+- Kept the supplied main-menu artwork as the title background and made each menu plaque a pointer target with hover feedback; Play starts the initiative roll, Settings and Credits open their panels, and Quit displays browser-tab exit guidance.
+- Expanded translation coverage for the title menu, settings, board labels and common duel controls.
+
+### Changed paths
+
+- `src/i18n.ts`
+- `src/game/scenes/BootScene.ts`
+- `docs/IMPLEMENTATION_NOTES.md`
+
+### Verification
+
+- `npm run typecheck`: passed.
+- `npm test`: passed, 1 test file / 15 tests.
+- `npm run build`: passed; Vite reports the existing large JavaScript chunk advisory (1,627.14 kB minified, 380.23 kB gzip).
+- `git diff --check`: passed.
+
+### Limitations and next step
+
+- Some dynamically composed event and card content remains in its source language; translation covers fixed interface strings and common phases/actions.
+- Browser tab closing is controlled by the browser, so Quit provides guidance instead of forcibly closing the page.
+- Next step: complete the production build and visually inspect the title menu and language panel at desktop and mobile-landscape sizes.
