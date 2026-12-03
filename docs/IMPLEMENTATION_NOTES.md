@@ -34,3 +34,34 @@
 ### Next step
 
 Restore npm registry access, run dependency installation to create `package-lock.json`, then run and fix the three required web checks before proceeding to more card-effect families.
+
+## Visual and asset pass — 2026-12-02
+
+### Implemented
+
+- Inspected source archive inventories and available license/readme documents without modifying source material under `assets/`. Added `docs/ASSET_PACK_CLASSIFICATION.md` with fit decisions for every archive and loose asset found at the asset root.
+- Reworked the menu to use the dark-fantasy title frame and a click/tap `ROLL FOR INITIATIVE` entry with dice motion before deterministic duel setup. Board panels, dividers, controls, life emblems and fonts use the matching Classic Dark Fantasy UI family.
+- Replaced plain hand rectangles with separate AshenDeck Monster/support frames. Cards show data-backed name, type, a rules-text excerpt and AP cost; Monsters also show ATK/DEF. Selected-card details show the longer raw/revised effect text and coverage status. The opponent's opening hand is represented by hidden card backs.
+- Added four action-dice visual slots, roll values and a total/reserve readout. Integrated card selection, placement, AP, combat and victory audio cues from the card battle sound pack.
+- Extracted only selected assets listed in `public/assets/ASSET_MANIFEST.md`; source archives remain untouched. Dice archive licensing remains unknown. No unrelated painterly card faces were used because their baked-in names, stats, costs and text do not belong to Ashen Pact.
+
+### Limitations
+
+- The DICE archive's included readme did not provide license terms. License status needs confirmation before distribution.
+- Dice GIFs are visual dice. Numeric values shown in play come from deterministic game rules; they are not read from image frames. The opening motion presents the existing first-player roll.
+- Card frame art is generic; no verified Ashen Pact-specific illustration mapping was found. Effects remain unsupported as documented above.
+
+### Changed paths in this pass
+
+- `src/game/scenes/BootScene.ts`, `src/styles.css`
+- `public/assets/ASSET_MANIFEST.md`, `public/assets/dark-fantasy-ui/`, `public/assets/ashen-deck/`, `public/assets/dice/`, `public/assets/audio/`
+- `docs/ASSET_PACK_CLASSIFICATION.md`, `docs/IMPLEMENTATION_NOTES.md`
+
+### Verification
+
+- `npm run typecheck`: exit 127, `tsc: not found`.
+- `npm test`: exit 127, `vitest: not found`.
+- `npm run build`: exit 127, `tsc: not found`.
+- Retried `npm install` with approved network access; it exited 146 after npm reported `ETIMEDOUT` while reading from the registry. No `node_modules/` or `package-lock.json` was produced, so the three code checks remain unverified in this environment.
+- `git diff --check` passed. A runtime asset path check confirmed all 25 manifest-listed files are present.
+- Android packaging/device verification remains unavailable and was not attempted in this visual pass.
