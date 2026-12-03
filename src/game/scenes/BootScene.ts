@@ -32,7 +32,9 @@ export class BootScene extends Phaser.Scene {
   constructor() { super("BootScene"); }
 
   preload(): void {
-    this.load.image("main-menu", "/assets/main-menu.png");
+    this.load.image("main-menu-landscape", "/assets/main-menu-landscape.png");
+    this.load.image("main-menu-logo", "/assets/main-menu-logo.png");
+    this.load.spritesheet("main-menu-buttons", "/assets/main-menu-buttons.png", { frameWidth: 420, frameHeight: 84 });
     this.load.image("title-frame", "/assets/dark-fantasy-ui/title_screen_frame.png");
     this.load.image("dark-panel", "/assets/dark-fantasy-ui/panel_iron_dark.png");
     this.load.image("well-panel", "/assets/dark-fantasy-ui/panel_recessed_well.png");
@@ -100,7 +102,7 @@ export class BootScene extends Phaser.Scene {
 
   private button(x: number, y: number, width: number, text: string, callback: () => void, enabled = true): void {
     const image = this.add.image(x, y, "btn-primary").setDisplaySize(width, 48).setAlpha(enabled ? 1 : 0.38);
-    this.add.text(x, y, t(text), { color: enabled ? "#f4e8d0" : "#877d6c", fontFamily: "Crimson, Georgia, serif", fontSize: "15px", fontStyle: "bold" }).setOrigin(0.5);
+    this.add.text(x, y, t(text), { color: enabled ? "#f4e8d0" : "#877d6c", fontFamily: "Cinzel, Georgia, serif", fontSize: "15px", fontStyle: "bold" }).setOrigin(0.5);
     if (enabled) {
       image.setInteractive({ useHandCursor: true });
       image.on("pointerover", () => image.setTint(0xe8ce9a));
@@ -111,29 +113,28 @@ export class BootScene extends Phaser.Scene {
 
   private renderStart(): void {
     this.clear();
-    this.add.image(800, 450, "main-menu").setDisplaySize(GAME_WIDTH, GAME_HEIGHT);
-    // The supplied artwork has English labels baked into its four menu plaques.
-    // These small translucent plates replace only the words and retain the original art.
+    this.add.image(800, 450, "main-menu-landscape").setDisplaySize(GAME_WIDTH, GAME_HEIGHT);
+    this.add.image(400, 270, "main-menu-logo").setDisplaySize(500, 294);
     const entries: Array<[number, string, () => void]> = [
-      [500, "PLAY", () => this.rollToStart()],
-      [570, "SETTINGS", () => { this.overlay = "settings"; this.renderMenuOverlay(); }],
-      [640, "CREDITS", () => { this.overlay = "credits"; this.renderMenuOverlay(); }],
-      [710, "QUIT", () => { this.message = "You can close this tab to leave the game."; this.renderStart(); }],
+      [492, "PLAY", () => this.rollToStart()],
+      [558, "SETTINGS", () => { this.overlay = "settings"; this.renderMenuOverlay(); }],
+      [624, "CREDITS", () => { this.overlay = "credits"; this.renderMenuOverlay(); }],
+      [690, "QUIT", () => { this.message = "You can close this tab to leave the game."; this.renderStart(); }],
     ];
     for (const [y, text, action] of entries) {
-      this.add.rectangle(398, y, 250, 39, 0x100d16, 0.72);
-      this.label(398, y, text, 24, palette.ink);
-      const hitArea = this.add.rectangle(398, y, 378, 52, 0xffffff, 0).setInteractive({ useHandCursor: true });
-      hitArea.on("pointerover", () => hitArea.setFillStyle(0xd8b66f, 0.1));
-      hitArea.on("pointerout", () => hitArea.setFillStyle(0xffffff, 0));
-      hitArea.on("pointerdown", action);
+      const button = this.add.image(400, y, "main-menu-buttons", 0).setDisplaySize(390, 54).setInteractive({ useHandCursor: true });
+      this.add.text(400, y, t(text), { color: "#f1dfbe", fontFamily: "Cinzel, Georgia, serif", fontSize: "20px", fontStyle: "bold", stroke: "#25131c", strokeThickness: 2 }).setOrigin(0.5);
+      button.on("pointerover", () => button.setFrame(1));
+      button.on("pointerout", () => button.setFrame(0));
+      button.on("pointerdown", action);
+      button.on("pointerup", () => { if (button.active) button.setFrame(1); });
     }
-    if (this.message) this.label(398, 774, this.message, 16, palette.ink);
+    if (this.message) this.label(400, 770, this.message, 16, palette.ink);
   }
 
   private renderMenuOverlay(): void {
     this.clear();
-    this.add.image(800, 450, "main-menu").setDisplaySize(GAME_WIDTH, GAME_HEIGHT);
+    this.add.image(800, 450, "main-menu-landscape").setDisplaySize(GAME_WIDTH, GAME_HEIGHT);
     this.add.rectangle(800, 450, 1600, 900, 0x080711, 0.76);
     this.add.image(800, 450, "dark-panel").setDisplaySize(760, 500).setAlpha(0.98);
     this.add.image(800, 450, "well-panel").setDisplaySize(730, 470).setAlpha(0.88);

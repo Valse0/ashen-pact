@@ -135,7 +135,7 @@ No card data, rules, balance values, simulation files, source archives, or runti
 
 - Added Spanish alongside the existing English and Turkish options in the shared translation helper, with language selection persisted in local storage.
 - Added Spanish selection to both the title menu settings and in-duel settings. The selected language is shown in the settings view, and title-menu selection feedback is visible.
-- Kept the supplied main-menu artwork as the title background and made each menu plaque a pointer target with hover feedback; Play starts the initiative roll, Settings and Credits open their panels, and Quit displays browser-tab exit guidance.
+- Initially kept the supplied combined menu artwork as the title background; this was replaced in the follow-up asset correction below.
 - Expanded translation coverage for the title menu, settings, board labels and common duel controls.
 
 ### Changed paths
@@ -155,4 +155,40 @@ No card data, rules, balance values, simulation files, source archives, or runti
 
 - Some dynamically composed event and card content remains in its source language; translation covers fixed interface strings and common phases/actions.
 - Browser tab closing is controlled by the browser, so Quit provides guidance instead of forcibly closing the page.
-- Next step: complete the production build and visually inspect the title menu and language panel at desktop and mobile-landscape sizes.
+- Next step at that checkpoint: inspect the title menu and language panel at desktop and mobile-landscape sizes.
+
+## Layered title menu correction — 2026-12-03
+
+### Implemented
+
+- Replaced the combined title image as the active background with a newly generated 16:9 pixel-art landscape showing a ruined gothic castle, crimson moon, storm sky and misty terrain. The new background contains no text, logo, buttons, UI or foreground character.
+- Extracted the supplied Ashen Pact wordmark to its own transparent PNG layer and kept the original combined image unchanged.
+- Created a transparent three-frame menu-button sprite sheet for normal, hover and pressed states. The title screen uses those frames as clickable controls instead of painting black bars or backing rectangles in Phaser.
+- Rendered the localized menu labels in Cinzel and wired the sprite sheet into the existing Play, Settings, Credits and Quit actions.
+- Added all three menu assets to the runtime asset manifest with source and license notes.
+
+### Changed paths
+
+- `src/game/scenes/BootScene.ts`
+- `public/assets/main-menu-landscape.png`
+- `public/assets/main-menu-logo.png`
+- `public/assets/main-menu-buttons.png`
+- `public/assets/ASSET_MANIFEST.md`
+- `docs/IMPLEMENTATION_NOTES.md`
+
+### Assets and limitations
+
+- The background was generated with PixelLab (one generation credit; job `7b47a418-a537-40c0-a6e9-37caa11665ef`). PixelLab's current terms should be checked before commercial distribution.
+- The logo layer was extracted from the user-provided combined artwork. Its source license was not included, so preserve any rights/attribution requirements supplied with that image.
+- The new title layout has not yet been inspected in a running browser at desktop or mobile-landscape sizes.
+
+### Verification
+
+- `npm run typecheck`: passed.
+- `npm test`: passed, 1 test file / 15 tests.
+- `npm run build`: passed; Vite reports the JavaScript chunk advisory (1,627.55 kB minified, 380.31 kB gzip).
+- `git diff --check`: passed.
+
+### Next step
+
+- Visually inspect the new title layout in a running browser at desktop and mobile-landscape sizes, then adjust positions if needed.
