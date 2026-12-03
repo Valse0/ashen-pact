@@ -4,10 +4,6 @@ import { attackDirect, attackMonster, changeBattlePosition, summonMonster } from
 import { advancePhase, confirmHandoff, createDuel, drawCard, payAP, rerollActionDice, rollActionDice } from "../src/game/domain/duel";
 import { seededRandom } from "../src/game/domain/random";
 
-function monsterIndex(state: ReturnType<typeof createDuel>, owner: 0 | 1, id: string): number {
-  return state.players[owner].monsters.findIndex((card) => card?.definition.id === id);
-}
-
 function definition(id: string) {
   const found = CARD_DEFINITIONS.find((card) => card.id === id);
   if (!found) throw new Error(`Missing test card ${id}`);
