@@ -103,3 +103,28 @@ No card data, rules, balance values, simulation files, source archives, or runti
 - Card effects remain unsupported as in the existing implementation; UI messaging does not imply they execute. Spell/Relic activation remains unavailable, and Exile has no current movement mechanic, so the real area is shown empty unless domain state contains cards.
 - The detail view supports wheel scrolling on desktop and touch scroll interaction via the game pointer input still needs device verification.
 - Next step: run the board in desktop and Android landscape at target and narrow landscape aspect ratios, confirm the detail/list interactions with mouse and touch, then address any measured layout defects.
+
+## Menu and footer redesign — 2026-12-03
+
+### Implemented
+
+- Rebalanced the title screen into a left information/action column and a right dice vignette using the existing title frame, recessed panel, dice, emblems, button and divider assets. The three game facts now sit in their own compact panels.
+- Reworked the duel footer into three clear areas: active-player summary on the left, a narrower centered hand rail, and deck/graveyard/exile access on the right. This removes the previous overlap between the player summary, hand cards and resource controls.
+- Reduced hand card rendering to fit the available central rail while retaining the pack's card frames, emblems, stat badges and cost badges. Enlarged the shared button hit area for easier mouse and touch use.
+
+### Changed paths
+
+- `src/game/scenes/BootScene.ts`
+- `docs/IMPLEMENTATION_NOTES.md`
+
+### Verification
+
+- `npm run typecheck`: passed.
+- `npm test`: passed, 1 test file / 15 tests.
+- `npm run build`: passed; Vite reports the existing large JavaScript chunk advisory (1,619.40 kB minified, 377.31 kB gzip).
+- No runtime screenshot/device preview was available in the editing environment.
+
+### Limitations and next step
+
+- The title and footer have been adjusted at the approved 1600×900 logical size. Narrow landscape scaling and touch target feel still need a visual runtime pass.
+- Next step: preview the menu and duel at desktop and Android landscape sizes, then tune any clipping or legibility issues found.

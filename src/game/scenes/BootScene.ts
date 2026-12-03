@@ -97,7 +97,7 @@ export class BootScene extends Phaser.Scene {
   }
 
   private button(x: number, y: number, width: number, text: string, callback: () => void, enabled = true): void {
-    const image = this.add.image(x, y, "btn-primary").setDisplaySize(width, 40).setAlpha(enabled ? 1 : 0.38);
+    const image = this.add.image(x, y, "btn-primary").setDisplaySize(width, 48).setAlpha(enabled ? 1 : 0.38);
     this.add.text(x, y, text, { color: enabled ? "#f4e8d0" : "#877d6c", fontFamily: "Crimson, Georgia, serif", fontSize: "15px", fontStyle: "bold" }).setOrigin(0.5);
     if (enabled) {
       image.setInteractive({ useHandCursor: true });
@@ -109,19 +109,27 @@ export class BootScene extends Phaser.Scene {
 
   private renderStart(): void {
     this.clear(); this.background();
-    this.add.image(800, 448, "title-frame").setDisplaySize(1420, 790).setAlpha(0.96);
-    this.add.image(800, 735, "gold-divider").setDisplaySize(540, 36).setAlpha(0.9);
-    this.label(800, 230, "ASHEN PACT", 76, palette.gold);
-    this.label(800, 302, "A DUEL WRITTEN IN ASH", 23, palette.muted);
-    const emblem = this.add.image(800, 440, "die-red").setDisplaySize(136, 136);
-    this.tweens.add({ targets: emblem, angle: 360, duration: 18000, repeat: -1, ease: "Linear" });
-    this.add.image(710, 458, "die-black").setDisplaySize(90, 90).setAngle(-15).setAlpha(0.95);
-    this.add.image(890, 458, "die-black").setDisplaySize(90, 90).setAngle(15).setAlpha(0.95);
-    this.label(800, 567, "TWO DUELISTS  ·  FOUR DICE  ·  ONE PACT", 19, palette.ink);
-    this.label(800, 610, "98 active cards     /     3,000 life     /     local hot-seat", 17, palette.muted);
-    this.button(800, 700, 330, "ROLL FOR INITIATIVE", () => this.rollToStart());
-    this.label(800, 770, "Tap or click the seal to cast the opening roll", 17, palette.muted);
-    const seal = this.add.rectangle(800, 700, 350, 70, 0xffffff, 0).setInteractive({ useHandCursor: true });
+    this.add.image(800, 448, "title-frame").setDisplaySize(1450, 800).setAlpha(0.96);
+    this.add.image(468, 640, "gold-divider").setDisplaySize(590, 30).setAlpha(0.9);
+    this.add.image(1125, 438, "well-panel").setDisplaySize(440, 480).setAlpha(0.9);
+    this.add.image(1125, 438, "gold-divider").setDisplaySize(350, 25).setAngle(90).setAlpha(0.7);
+    this.label(480, 260, "ASHEN PACT", 69, palette.gold);
+    this.label(480, 326, "THE TABLE IS SET. THE DICE DECIDE.", 19, palette.muted);
+    this.add.image(1125, 357, "emblem-attack").setDisplaySize(72, 72).setAlpha(0.95);
+    this.add.image(1125, 505, "die-red").setDisplaySize(132, 132).setAngle(-8);
+    this.add.image(1045, 520, "die-black").setDisplaySize(82, 82).setAngle(-18).setAlpha(0.95);
+    this.add.image(1203, 520, "die-black").setDisplaySize(82, 82).setAngle(12).setAlpha(0.95);
+    this.label(1125, 621, "ROLL FOR INITIATIVE", 16, palette.gold);
+    this.label(480, 430, "A LOCAL DUEL FOR TWO", 25, palette.ink);
+    this.label(480, 478, "Build your opening hand, command the action dice,\nand claim the field one card at a time.", 21, palette.muted);
+    ["98 ACTIVE CARDS", "3,000 LIFE EACH", "FOUR ACTION DICE"].forEach((fact, index) => {
+      const x = 240 + index * 250;
+      this.add.image(x, 575, "well-panel").setDisplaySize(220, 58).setAlpha(0.8);
+      this.label(x, 575, fact, 15, palette.ink);
+    });
+    this.button(468, 704, 360, "ROLL FOR INITIATIVE", () => this.rollToStart());
+    this.label(468, 756, "Click or tap to begin your duel", 16, palette.muted);
+    const seal = this.add.rectangle(468, 704, 380, 78, 0xffffff, 0).setInteractive({ useHandCursor: true });
     seal.on("pointerdown", () => this.rollToStart());
   }
 
@@ -207,36 +215,37 @@ export class BootScene extends Phaser.Scene {
   private renderHand(): void {
     const state = this.state; if (!state) return;
     const hand = this.active().hand;
-    this.label(800, 713, `${this.active().name}  ·  HAND ${hand.length} / 7  ·  TAP AGAIN TO INSPECT`, 13, palette.gold);
-    this.add.image(800, 810, "dark-panel").setDisplaySize(1510, 166).setAlpha(0.88);
-    const cardWidth = Math.min(112, 1120 / Math.max(hand.length, 1));
-    const gap = cardWidth + 8;
+    this.label(800, 732, `YOUR HAND  ·  ${hand.length} / 7  ·  TAP A CARD TO SELECT, TAP AGAIN TO INSPECT`, 12, palette.gold);
+    this.add.image(800, 814, "dark-panel").setDisplaySize(800, 164).setAlpha(0.92);
+    this.playerHud(this.active(), 814, true);
+    const cardWidth = Math.min(96, 700 / Math.max(hand.length, 1));
+    const gap = cardWidth + 5;
     hand.forEach((card, index) => {
       const x = GAME_WIDTH / 2 + (index - (hand.length - 1) / 2) * gap;
       const selected = card.instanceId === state.selectedInstanceId;
       const frame = card.definition.type === "Monster" ? "card-frame-monster" : "card-frame-support";
-      const cardY = selected ? 789 : 800;
+      const cardY = selected ? 805 : 814;
       const image = this.add.image(x, cardY, frame).setDisplaySize(cardWidth, cardWidth / 0.715).setInteractive({ useHandCursor: true });
       image.on("pointerdown", () => { this.sound.play("sfx-select", { volume: 0.35 }); if (selected) this.openCard(card); else this.selectCard(index); });
       if (selected) this.add.rectangle(x, cardY, cardWidth - 16, cardWidth / 0.715 - 14, 0xe8bc65, 0.08).setStrokeStyle(2, 0xe8bc65, 0.85);
       const name = card.definition.name.length > 13 ? `${card.definition.name.slice(0, 11)}…` : card.definition.name;
-      this.label(x, cardY - 51, name, 12, palette.ink);
+      this.label(x, cardY - 43, name, 11, palette.ink);
       const isMonster = card.definition.type === "Monster";
-      this.add.image(x - cardWidth / 2 + 19, cardY - 29, isMonster ? "emblem-attack" : "emblem-skill").setDisplaySize(17, 17);
-      this.label(x + 8, cardY - 29, card.definition.type.toUpperCase(), 10, palette.muted);
+      this.add.image(x - cardWidth / 2 + 16, cardY - 24, isMonster ? "emblem-attack" : "emblem-skill").setDisplaySize(14, 14);
+      this.label(x + 7, cardY - 24, card.definition.type.toUpperCase(), 9, palette.muted);
       const rulesText = cardDescription(card).replace(/\s+/g, " ").slice(0, 42);
       this.add.text(x - cardWidth / 2 + 13, cardY - 14, rulesText, {
-        color: "#dfd2b8", fontFamily: "Crimson, Georgia, serif", fontSize: "9px", lineSpacing: -2,
-        wordWrap: { width: cardWidth - 26, useAdvancedWrap: true },
+        color: "#dfd2b8", fontFamily: "Crimson, Georgia, serif", fontSize: "8px", lineSpacing: -2,
+        wordWrap: { width: cardWidth - 20, useAdvancedWrap: true },
       }).setDepth(1);
       if (card.definition.type === "Monster") {
-        this.add.image(x - 31, cardY + 40, "card-stat").setDisplaySize(43, 34);
-        this.add.image(x + 31, cardY + 40, "card-stat").setDisplaySize(43, 34);
-        this.label(x - 31, cardY + 40, `${card.definition.attack ?? "?"}`, 12, palette.ink);
-        this.label(x + 31, cardY + 40, `${card.definition.defense ?? "?"}`, 12, palette.ink);
+        this.add.image(x - 25, cardY + 28, "card-stat").setDisplaySize(36, 28);
+        this.add.image(x + 25, cardY + 28, "card-stat").setDisplaySize(36, 28);
+        this.label(x - 25, cardY + 28, `${card.definition.attack ?? "?"}`, 10, palette.ink);
+        this.label(x + 25, cardY + 28, `${card.definition.defense ?? "?"}`, 10, palette.ink);
       }
-      this.add.image(x, cardY + 66, "card-cost").setDisplaySize(38, 30);
-      this.label(x, cardY + 66, `${card.definition.apCost ?? "?"} AP`, 10, palette.ink);
+      this.add.image(x, cardY + 51, "card-cost").setDisplaySize(32, 26);
+      this.label(x, cardY + 51, `${card.definition.apCost ?? "?"} AP`, 9, palette.ink);
     });
   }
 
@@ -244,7 +253,7 @@ export class BootScene extends Phaser.Scene {
     if (!this.state) return;
     const state = this.state;
     this.playerHud(this.opponent(), 91, false);
-    this.playerHud(this.active(), 741, true);
+    // The active player's summary is rendered in the left footer rail beside the hand.
     this.add.rectangle(800, 432, 1460, 2, 0x94794c, 0.62);
     const nextPhase = state.phase === "End" ? "Opponent's Draw" : ({ Draw: "AP", AP: "Upkeep", Upkeep: "Main 1", "Main 1": "Battle", Battle: "Main 2", "Main 2": "End" } as const)[state.phase];
     this.label(800, 378, `TURN ${state.turn}  ·  ${state.phase.toUpperCase()} PHASE`, 18, palette.gold);
@@ -279,9 +288,9 @@ export class BootScene extends Phaser.Scene {
     this.button(1156, 455, 180, state.phase === "End" ? "END TURN" : "NEXT PHASE", () => {
       advancePhase(state, this.random); this.message = ""; this.renderBoard();
     }, state.winner === null && !state.handoffPending);
-    this.button(1290, 741, 108, `DECK ${this.active().deck.length}`, () => { this.overlay = "deck"; this.renderBoard(); });
-    this.button(1408, 741, 108, `GRAVE ${this.active().graveyard.length}`, () => { this.overlay = "graveyard"; this.renderBoard(); });
-    this.button(1520, 741, 96, `EXILE ${this.active().exile.length}`, () => { this.overlay = "exile"; this.renderBoard(); });
+    this.button(1290, 814, 108, `DECK ${this.active().deck.length}`, () => { this.overlay = "deck"; this.renderBoard(); });
+    this.button(1408, 814, 108, `GRAVE ${this.active().graveyard.length}`, () => { this.overlay = "graveyard"; this.renderBoard(); });
+    this.button(1520, 814, 96, `EXILE ${this.active().exile.length}`, () => { this.overlay = "exile"; this.renderBoard(); });
   }
 
   private renderLog(): void {
