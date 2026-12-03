@@ -65,3 +65,41 @@ Restore npm registry access, run dependency installation to create `package-lock
 - Retried `npm install` with approved network access; it exited 146 after npm reported `ETIMEDOUT` while reading from the registry. No `node_modules/` or `package-lock.json` was produced, so the three code checks remain unverified in this environment.
 - `git diff --check` passed. A runtime asset path check confirmed all 25 manifest-listed files are present.
 - Android packaging/device verification remains unavailable and was not attempted in this visual pass.
+
+## Board UI/UX pass — 2026-12-03
+
+### Implemented
+
+- Repositioned the duel into distinct rival, center-control, and active-player bands. Opponent and active Monster Zones remain five each; their shared support rows remain three each. Dice and action controls stay in the center strip between the rows.
+- Improved zone wells with inner surfaces and state borders, added compact zone labels, and kept the player summaries and hand away from the center controls.
+- Reworked the hand presentation to show evenly spaced, selected cards with data-backed type, AP, Monster stats, and a short rules excerpt. Tapping a selected card opens a larger detail view; long text can be read by scrolling. The detail view strips lottery/source/provenance and revision metadata and states honestly when the effect is unsupported.
+- Replaced one-line deck/grave/exile messages with inspectable card lists. Selecting a listed card opens the same full detail view. Clicking occupied active support zones opens the card detail; empty support zones still accept legal set/play intents.
+- Added phase/next-phase text, current AP and dice total/reserve, and consistent hover/press/disabled button states. The once-per-duel reroll remains the existing full four-die reroll. No individual die-change rule exists in the current domain.
+- Adjusted the existing domain test fixture so the empty-deck loss assertion performs a required draw with room in hand. This aligns the test with the existing hand-cap behavior and does not change game rules.
+- Scoped Vitest's include pattern to `tests/**/*.test.ts`, so the read-only legacy CommonJS suite under `simulation/` is not incorrectly loaded by Vitest in this ESM app.
+
+### Changed paths
+
+- `src/game/scenes/BootScene.ts`
+- `vite.config.ts`
+- `tests/domain.test.ts`
+- `package.json`
+- `package-lock.json`
+- `docs/IMPLEMENTATION_NOTES.md`
+
+No card data, rules, balance values, simulation files, source archives, or runtime assets were changed in this pass.
+
+### Verification
+
+- `npm install`: completed; produced `package-lock.json`. npm reported 7 audit findings (3 moderate, 2 high, 2 critical); no automatic dependency changes were applied.
+- `npm run typecheck`: passed.
+- `npm test`: passed, 1 test file / 15 tests.
+- `npm run build`: passed. Vite reports a 1.62 MB minified JavaScript chunk (377 kB gzip) over its 500 kB advisory threshold.
+- `git diff --check`: passed.
+- The board retains the 1600×900 Phaser `Scale.FIT` configuration. No browser screenshot, alternate viewport, physical Android device, touch interaction, card overlay interaction, or Vercel deployment was available for runtime verification. Android orientation/package verification remains outstanding.
+
+### Limitations and next step
+
+- Card effects remain unsupported as in the existing implementation; UI messaging does not imply they execute. Spell/Relic activation remains unavailable, and Exile has no current movement mechanic, so the real area is shown empty unless domain state contains cards.
+- The detail view supports wheel scrolling on desktop and touch scroll interaction via the game pointer input still needs device verification.
+- Next step: run the board in desktop and Android landscape at target and narrow landscape aspect ratios, confirm the detail/list interactions with mouse and touch, then address any measured layout defects.

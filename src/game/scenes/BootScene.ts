@@ -9,6 +9,14 @@ const palette = {
   ink: "#eee3cc", muted: "#ab9d83", gold: "#ddb66d",
 };
 
+function cardDescription(card: CardInstance): string {
+  const source = card.definition.revisedText ?? card.definition.rawText;
+  return source.split("\n")
+    .filter((line) => !/^\s*###\s|lottery number|source:|contributor:|provenance:|^\s*[-*]?\s*\*\*(?:type|archetype|rarity|atk\s*\/\s*def|summon(?: method)?|ap cost|revision):/i.test(line))
+    .map((line) => line.replace(/^\s*>\s*/, "").replace(/^\s*[-*]\s*/, "").replace(/\*\*/g, "").replace(/`/g, ""))
+    .filter(Boolean).join("\n");
+}
+
 export class BootScene extends Phaser.Scene {
   private state: DuelState | null = null;
   private random = seededRandom(1);
@@ -17,6 +25,8 @@ export class BootScene extends Phaser.Scene {
   private attackMode = false;
   private rolling = false;
   private winSoundPlayed = false;
+  private overlay: "card" | "deck" | "graveyard" | "exile" | null = null;
+  private selectedOverlayCard: CardInstance | null = null;
 
   constructor() { super("BootScene"); }
 
@@ -65,7 +75,7 @@ export class BootScene extends Phaser.Scene {
     this.renderStart();
   }
 
-  private clear(): void { this.children.removeAll(true); }
+  private clear(): void { this.input.off("wheel"); this.children.removeAll(true); }
 
   private background(): void {
     const g = this.add.graphics();
@@ -87,10 +97,14 @@ export class BootScene extends Phaser.Scene {
   }
 
   private button(x: number, y: number, width: number, text: string, callback: () => void, enabled = true): void {
-    const image = this.add.image(x, y, enabled ? "btn-primary" : "btn-crimson")
-      .setDisplaySize(width, 40).setAlpha(enabled ? 1 : 0.55).setInteractive({ useHandCursor: true });
-    this.add.text(x, y, text, { color: enabled ? "#f4e8d0" : "#c0b298", fontFamily: "Georgia, serif", fontSize: "16px", fontStyle: "bold" }).setOrigin(0.5);
-    image.on("pointerdown", () => { if (enabled) callback(); });
+    const image = this.add.image(x, y, "btn-primary").setDisplaySize(width, 40).setAlpha(enabled ? 1 : 0.38);
+    this.add.text(x, y, text, { color: enabled ? "#f4e8d0" : "#877d6c", fontFamily: "Crimson, Georgia, serif", fontSize: "15px", fontStyle: "bold" }).setOrigin(0.5);
+    if (enabled) {
+      image.setInteractive({ useHandCursor: true });
+      image.on("pointerover", () => image.setTint(0xe8ce9a));
+      image.on("pointerout", () => image.clearTint());
+      image.on("pointerdown", () => { image.setTint(0xc89b56); callback(); });
+    }
   }
 
   private renderStart(): void {
@@ -130,8 +144,6 @@ export class BootScene extends Phaser.Scene {
     this.renderBoard();
   }
 
-  private showMessage(message: string): void { this.message = message; this.renderBoard(); }
-
   private active(): PlayerState {
     if (!this.state) throw new Error("Duel not started.");
     return this.state.players[this.state.activePlayer];
@@ -143,15 +155,16 @@ export class BootScene extends Phaser.Scene {
   }
 
   private playerHud(player: PlayerState, y: number, active: boolean): void {
-    this.add.image(210, y, "dark-panel").setDisplaySize(390, 60).setAlpha(0.96);
-    this.add.image(90, y, player.id === 0 ? "hp-red" : "hp-blue").setDisplaySize(37, 37);
-    this.add.image(90, y, "hp-bezel").setDisplaySize(49, 49);
-    this.label(124, y - 12, `${player.name}${active ? "  ·  ACTIVE" : ""}`, 16, active ? palette.gold : palette.muted, 0);
-    this.label(124, y + 12, `LIFE ${player.hp}    AP ${player.ap}    DECK ${player.deck.length}    GY ${player.graveyard.length}`, 13, palette.ink, 0);
+    this.add.image(210, y, "dark-panel").setDisplaySize(350, 54).setAlpha(0.96);
+    this.add.image(82, y, player.id === 0 ? "hp-red" : "hp-blue").setDisplaySize(33, 33);
+    this.add.image(82, y, "hp-bezel").setDisplaySize(45, 45);
+    this.label(112, y - 12, `${player.name}${active ? "  ·  ACTIVE" : ""}`, 15, active ? palette.gold : palette.muted, 0);
+    this.label(112, y + 11, `LIFE ${player.hp} / 3000   ·   AP ${player.ap}   ·   DECK ${player.deck.length}  GY ${player.graveyard.length}  EX ${player.exile.length}`, 12, palette.ink, 0);
   }
 
   private zone(x: number, y: number, width: number, height: number, card: CardInstance | null, hidden: boolean, click: () => void, selected = false): void {
     this.add.image(x, y, "well-panel").setDisplaySize(width, height).setTint(selected ? 0xe5c37d : 0xffffff);
+    this.add.rectangle(x, y, width - 8, height - 8, card ? 0x30271c : 0x171612, card ? 0.5 : 0.26).setStrokeStyle(selected ? 2 : 1, selected ? 0xe5c37d : 0x8e754e, selected ? 0.95 : 0.55);
     const target = this.add.rectangle(x, y, width, height, 0xffffff, 0).setInteractive({ useHandCursor: true });
     target.on("pointerdown", click);
     if (selected) this.add.rectangle(x, y, width - 5, height - 5, 0xffffff, 0).setStrokeStyle(2, 0xe5c37d, 0.95);
@@ -164,7 +177,7 @@ export class BootScene extends Phaser.Scene {
     const isDown = card.position === "set-defense" || (card.definition.type === "Trap" && card.setTurn !== null);
     this.add.rectangle(x, y, width - 10, height - 10, isDown ? 0x282b32 : 0x32291f).setStrokeStyle(2, card.attacksThisTurn > 0 ? 0x75634c : 0xd4ae66);
     const shortName = card.definition.name.length > 20 ? `${card.definition.name.slice(0, 18)}…` : card.definition.name;
-    this.label(x, y - 25, isDown ? "FACE DOWN" : shortName, 14, isDown ? palette.muted : palette.ink);
+    this.label(x, y - 25, isDown ? "FACE DOWN" : shortName, 13, isDown ? palette.muted : palette.ink);
     if (card.definition.type === "Monster" && !isDown) {
       this.label(x, y + 4, `${card.position === "attack" ? "ATK" : "DEF"} ${card.position === "attack" ? card.definition.attack ?? "?" : card.definition.defense ?? "?"}`, 14, palette.gold);
     } else this.label(x, y + 6, isDown ? "" : card.definition.type.toUpperCase(), 12, palette.muted);
@@ -176,40 +189,44 @@ export class BootScene extends Phaser.Scene {
     if (!this.state) return;
     const active = this.active(); const opponent = this.opponent();
     for (let index = 0; index < 5; index += 1) {
-      const x = this.slotX(index, 5, 165);
-      this.zone(x, 228, 155, 96, opponent.monsters[index], Boolean(opponent.monsters[index]?.position === "set-defense"), () => this.clickOpponentMonster(index));
-      this.zone(x, 646, 155, 96, active.monsters[index], false, () => this.clickActiveMonster(index), active.monsters[index]?.instanceId === this.state?.selectedInstanceId);
+      const x = this.slotX(index, 5, 166);
+      this.zone(x, 218, 152, 88, opponent.monsters[index], Boolean(opponent.monsters[index]?.position === "set-defense"), () => this.clickOpponentMonster(index));
+      this.zone(x, 633, 152, 88, active.monsters[index], false, () => this.clickActiveMonster(index), active.monsters[index]?.instanceId === this.state?.selectedInstanceId);
     }
     for (let index = 0; index < 3; index += 1) {
       const x = this.slotX(index, 3, 172);
-      this.zone(x, 337, 155, 52, opponent.supports[index], Boolean(opponent.supports[index]?.definition.type === "Trap"), () => {});
-      this.zone(x, 535, 155, 52, active.supports[index], Boolean(active.supports[index]?.definition.type === "Trap"), () => this.clickSupportZone(index));
+      this.zone(x, 316, 154, 50, opponent.supports[index], Boolean(opponent.supports[index]?.definition.type === "Trap"), () => this.inspectZoneCard(opponent.supports[index]));
+      this.zone(x, 538, 154, 50, active.supports[index], Boolean(active.supports[index]?.definition.type === "Trap"), () => this.clickSupportZone(index), active.supports[index]?.instanceId === this.state?.selectedInstanceId);
     }
+    this.label(800, 165, "RIVAL MONSTERS", 11, palette.muted);
+    this.label(800, 278, "RIVAL SUPPORT", 10, palette.muted);
+    this.label(1060, 513, "YOUR SUPPORT", 10, palette.muted);
+    this.label(800, 686, "YOUR MONSTERS", 11, palette.muted);
   }
 
   private renderHand(): void {
     const state = this.state; if (!state) return;
     const hand = this.active().hand;
-    this.label(800, 704, `${this.active().name}  /  HAND ${hand.length} OF 7`, 15, palette.gold);
-    this.add.image(800, 814, "dark-panel").setDisplaySize(1510, 158).setAlpha(0.88);
-    const cardWidth = Math.min(128, 1160 / Math.max(hand.length, 1));
-    const gap = cardWidth + 12;
+    this.label(800, 713, `${this.active().name}  ·  HAND ${hand.length} / 7  ·  TAP AGAIN TO INSPECT`, 13, palette.gold);
+    this.add.image(800, 810, "dark-panel").setDisplaySize(1510, 166).setAlpha(0.88);
+    const cardWidth = Math.min(112, 1120 / Math.max(hand.length, 1));
+    const gap = cardWidth + 8;
     hand.forEach((card, index) => {
       const x = GAME_WIDTH / 2 + (index - (hand.length - 1) / 2) * gap;
       const selected = card.instanceId === state.selectedInstanceId;
       const frame = card.definition.type === "Monster" ? "card-frame-monster" : "card-frame-support";
-      const cardY = selected ? 796 : 809;
+      const cardY = selected ? 789 : 800;
       const image = this.add.image(x, cardY, frame).setDisplaySize(cardWidth, cardWidth / 0.715).setInteractive({ useHandCursor: true });
-      image.on("pointerdown", () => { this.sound.play("sfx-select", { volume: 0.35 }); this.selectCard(index); });
+      image.on("pointerdown", () => { this.sound.play("sfx-select", { volume: 0.35 }); if (selected) this.openCard(card); else this.selectCard(index); });
       if (selected) this.add.rectangle(x, cardY, cardWidth - 16, cardWidth / 0.715 - 14, 0xe8bc65, 0.08).setStrokeStyle(2, 0xe8bc65, 0.85);
-      const name = card.definition.name.length > 15 ? `${card.definition.name.slice(0, 13)}…` : card.definition.name;
+      const name = card.definition.name.length > 13 ? `${card.definition.name.slice(0, 11)}…` : card.definition.name;
       this.label(x, cardY - 51, name, 12, palette.ink);
       const isMonster = card.definition.type === "Monster";
       this.add.image(x - cardWidth / 2 + 19, cardY - 29, isMonster ? "emblem-attack" : "emblem-skill").setDisplaySize(17, 17);
       this.label(x + 8, cardY - 29, card.definition.type.toUpperCase(), 10, palette.muted);
-      const rulesText = (card.definition.revisedText ?? card.definition.rawText).replace(/\s+/g, " ").slice(0, 64);
+      const rulesText = cardDescription(card).replace(/\s+/g, " ").slice(0, 42);
       this.add.text(x - cardWidth / 2 + 13, cardY - 14, rulesText, {
-        color: "#dfd2b8", fontFamily: "Crimson, Georgia, serif", fontSize: "10px", lineSpacing: -2,
+        color: "#dfd2b8", fontFamily: "Crimson, Georgia, serif", fontSize: "9px", lineSpacing: -2,
         wordWrap: { width: cardWidth - 26, useAdvancedWrap: true },
       }).setDepth(1);
       if (card.definition.type === "Monster") {
@@ -226,52 +243,45 @@ export class BootScene extends Phaser.Scene {
   private renderHud(): void {
     if (!this.state) return;
     const state = this.state;
-    this.playerHud(this.opponent(), 99, false);
-    this.playerHud(this.active(), 680, true);
-    this.add.rectangle(800, 448, 1460, 3, 0x94794c, 0.7);
-    this.label(800, 420, `TURN ${state.turn}  ·  ${state.phase.toUpperCase()} PHASE`, 20, palette.gold);
-    this.add.image(800, 462, "dark-panel").setDisplaySize(495, 112).setAlpha(0.95);
-    this.label(800, 422, "ACTION DICE  ·  0–250 EACH", 13, palette.muted);
+    this.playerHud(this.opponent(), 91, false);
+    this.playerHud(this.active(), 741, true);
+    this.add.rectangle(800, 432, 1460, 2, 0x94794c, 0.62);
+    const nextPhase = state.phase === "End" ? "Opponent's Draw" : ({ Draw: "AP", AP: "Upkeep", Upkeep: "Main 1", "Main 1": "Battle", Battle: "Main 2", "Main 2": "End" } as const)[state.phase];
+    this.label(800, 378, `TURN ${state.turn}  ·  ${state.phase.toUpperCase()} PHASE`, 18, palette.gold);
+    this.label(800, 399, `NEXT  ${nextPhase.toUpperCase()}`, 12, palette.muted);
+    this.add.image(800, 455, "dark-panel").setDisplaySize(520, 98).setAlpha(0.95);
+    this.label(800, 416, "ACTION DICE  ·  FOUR INDEPENDENT ROLLS", 11, palette.muted);
     if (state.dice) {
       state.dice.forEach((value, index) => {
-        const x = 680 + index * 80;
-        this.add.image(x, 462, index % 2 === 0 ? "die-black" : "die-red").setDisplaySize(51, 51);
-        this.label(x, 462, `${value}`, 12, palette.ink);
+        const x = 680 + index * 78;
+        this.add.image(x, 450, index % 2 === 0 ? "die-black" : "die-red").setDisplaySize(43, 43);
+        this.label(x, 450, `${value}`, 12, palette.ink);
       });
     } else {
-      for (let index = 0; index < 4; index += 1) this.add.image(680 + index * 80, 462, index % 2 === 0 ? "die-black" : "die-red").setDisplaySize(48, 48).setAlpha(0.42);
+      for (let index = 0; index < 4; index += 1) this.add.image(680 + index * 78, 450, index % 2 === 0 ? "die-black" : "die-red").setDisplaySize(43, 43).setAlpha(0.42);
     }
-    this.label(800, 503, `TOTAL ${state.dice?.reduce((sum, value) => sum + value, 0) ?? "—"} AP   ·   RESERVE ${this.active().ap} / 1500`, 13, palette.gold);
-    if (state.selectedInstanceId) {
-      const card = [...this.active().hand, ...this.active().monsters.filter((item): item is CardInstance => Boolean(item))]
-        .find((item) => item.instanceId === state.selectedInstanceId);
-      if (card) {
-        this.label(1450, 432, `${card.definition.name} · ${card.definition.effectStatus.toUpperCase()}`, 14, palette.gold, 1);
-        const excerpt = (card.definition.revisedText ?? card.definition.rawText).replace(/\s+/g, " ").slice(0, 115);
-        this.add.text(1125, 455, excerpt, { color: palette.muted, fontFamily: "Arial, sans-serif", fontSize: "12px", wordWrap: { width: 340 } });
-      }
-    }
-    this.label(800, 515, this.message, 13, palette.muted);
-    this.button(135, 448, 180, "ATTACK MODE", () => { this.attackMode = !this.attackMode; this.message = this.attackMode ? "Choose your attacking Monster, then an opponent target." : "Attack mode off."; this.renderBoard(); }, state.phase === "Battle");
+    this.label(800, 479, `TOTAL ${state.dice?.reduce((sum, value) => sum + value, 0) ?? "—"} AP   ·   RESERVE ${this.active().ap} / 1500`, 12, palette.gold);
+    this.label(800, 496, this.message, 11, palette.muted);
+    this.button(118, 455, 154, this.attackMode ? "CANCEL ATTACK" : "ATTACK MODE", () => { this.attackMode = !this.attackMode; this.message = this.attackMode ? "Choose your attacking Monster, then a rival target." : "Attack mode off."; this.renderBoard(); }, state.phase === "Battle");
     const positionLabel = this.chosenPosition === "attack" ? "SUMMON: ATTACK" : this.chosenPosition === "defense" ? "SUMMON: DEFENSE" : "SUMMON: SET";
-    this.button(340, 448, 180, positionLabel, () => {
+    this.button(302, 455, 168, positionLabel, () => {
       this.chosenPosition = this.chosenPosition === "attack" ? "defense" : this.chosenPosition === "defense" ? "set-defense" : "attack";
       this.message = this.chosenPosition === "set-defense" ? "New Monsters will be set face-down in Defense Position." : `New Monsters will enter in ${this.chosenPosition} Position.`; this.renderBoard();
-    }, state.phase === "Main 1" || state.phase === "Main 2");
-    this.button(565, 448, 150, "REROLL DICE", () => {
-      if (rerollActionDice(state, this.random)) this.sound.play("sfx-mana", { volume: 0.45 }); this.message = "The second dice result is final."; this.renderBoard();
-    }, state.phase === "AP" && !this.active().hasUsedReroll);
-    this.button(860, 448, 145, "CHANGE STANCE", () => {
+    }, (state.phase === "Main 1" || state.phase === "Main 2") && state.winner === null);
+    this.button(485, 455, 148, "REROLL DICE", () => {
+      if (rerollActionDice(state, this.random)) { this.sound.play("sfx-mana", { volume: 0.45 }); this.message = "Second dice result accepted."; } this.renderBoard();
+    }, state.phase === "AP" && !this.active().hasUsedReroll && state.winner === null);
+    this.button(968, 455, 154, "CHANGE STANCE", () => {
       const zone = this.active().monsters.findIndex((card) => card?.instanceId === state.selectedInstanceId);
       const result = changeBattlePosition(state, zone);
       this.message = result.message; this.renderBoard();
-    }, state.phase === "Main 1" || state.phase === "Main 2");
-    this.button(1050, 448, 190, state.phase === "End" ? "END TURN" : "NEXT PHASE", () => {
+    }, (state.phase === "Main 1" || state.phase === "Main 2") && state.winner === null && this.active().monsters.some((card) => card?.instanceId === state.selectedInstanceId));
+    this.button(1156, 455, 180, state.phase === "End" ? "END TURN" : "NEXT PHASE", () => {
       advancePhase(state, this.random); this.message = ""; this.renderBoard();
     }, state.winner === null && !state.handoffPending);
-    this.button(1220, 680, 120, "DECK TOP", () => this.showMessage(`Top card: ${this.active().deck.at(-1)?.definition.name ?? "deck empty"}.`));
-    this.button(1370, 680, 125, "MY GRAVE", () => this.showMessage(`Your Graveyard: ${this.active().graveyard.map((card) => card.definition.name).join(", ") || "empty"}.`));
-    this.button(1510, 680, 135, "EXILE", () => this.showMessage(`Exile: ${this.active().exile.map((card) => card.definition.name).join(", ") || "empty"}.`));
+    this.button(1290, 741, 108, `DECK ${this.active().deck.length}`, () => { this.overlay = "deck"; this.renderBoard(); });
+    this.button(1408, 741, 108, `GRAVE ${this.active().graveyard.length}`, () => { this.overlay = "graveyard"; this.renderBoard(); });
+    this.button(1520, 741, 96, `EXILE ${this.active().exile.length}`, () => { this.overlay = "exile"; this.renderBoard(); });
   }
 
   private renderLog(): void {
@@ -300,6 +310,64 @@ export class BootScene extends Phaser.Scene {
     this.renderZones(); this.renderHud(); this.renderHand(); this.renderOpponentHand(); this.renderLog();
     if (this.state.handoffPending) this.renderHandoff();
     if (this.state.winner !== null) this.renderWinner();
+    if (this.overlay) this.renderOverlay();
+  }
+
+  private openCard(card: CardInstance): void {
+    this.selectedOverlayCard = card;
+    this.overlay = "card";
+    this.renderBoard();
+  }
+
+  private inspectZoneCard(card: CardInstance | null): void {
+    if (card && card.position !== "set-defense" && !(card.definition.type === "Trap" && card.setTurn !== null)) this.openCard(card);
+  }
+
+  private renderOverlay(): void {
+    if (!this.overlay || !this.state) return;
+    const overlay = this.overlay;
+    this.add.rectangle(800, 450, 1600, 900, 0x080706, 0.78).setInteractive();
+    this.add.image(800, 450, "dark-panel").setDisplaySize(900, 720).setAlpha(0.99);
+    this.add.image(800, 450, "well-panel").setDisplaySize(872, 692).setAlpha(0.65);
+    const close = (): void => { this.overlay = null; this.selectedOverlayCard = null; this.renderBoard(); };
+    if (overlay === "card" && this.selectedOverlayCard) {
+      const card = this.selectedOverlayCard;
+      const definition = card.definition;
+      this.label(800, 150, definition.name, 34, palette.gold);
+      this.add.image(800, 190, "gold-divider").setDisplaySize(480, 24);
+      this.label(800, 224, `${definition.type.toUpperCase()}   ·   ${definition.apCost ?? "—"} AP   ·   EFFECT ${definition.effectStatus.toUpperCase()}`, 17, palette.ink);
+      if (definition.type === "Monster") this.label(800, 264, `ATK  ${definition.attack ?? "—"}     /     DEF  ${definition.defense ?? "—"}`, 22, palette.gold);
+      const text = cardDescription(card);
+      const body = this.add.text(430, 310, text, { color: "#e6dac5", fontFamily: "Crimson, Georgia, serif", fontSize: "20px", lineSpacing: 5, wordWrap: { width: 740, useAdvancedWrap: true } }).setOrigin(0, 0);
+      const visibleHeight = 420;
+      const maskShape = this.add.graphics({ x: 420, y: 300 }).setAlpha(0);
+      maskShape.fillRect(0, 0, 760, visibleHeight);
+      body.setMask(maskShape.createGeometryMask());
+      if (body.height > visibleHeight) this.label(800, 742, "Scroll to read the full card text.", 13, palette.muted);
+      this.input.on("wheel", (_pointer: Phaser.Input.Pointer, _objects: Phaser.GameObjects.GameObject[], _dx: number, dy: number) => {
+        if (this.overlay === "card") body.y = Phaser.Math.Clamp(body.y - dy * 0.5, 310 - (body.height - visibleHeight), 310);
+      });
+      this.label(800, 760, definition.effectStatus === "unsupported" ? "This card's effect is not available in this build." : "Effect support is partial.", 15, palette.muted);
+      this.button(800, 805, 180, "CLOSE", close);
+      return;
+    }
+    if (overlay === "deck" || overlay === "graveyard" || overlay === "exile") {
+      const title = overlay === "deck" ? "DECK CONTENTS" : overlay === "graveyard" ? "GRAVEYARD" : "EXILE";
+      const cards = overlay === "deck" ? [...this.active().deck].reverse() : this.active()[overlay];
+      this.label(800, 130, `${title}  ·  ${cards.length} CARDS`, 28, palette.gold);
+      if (cards.length === 0) this.label(800, 260, "This area is empty.", 20, palette.muted);
+      cards.slice(0, 20).forEach((card, index) => {
+        const column = Math.floor(index / 10); const row = index % 10;
+        const x = 590 + column * 430; const y = 190 + row * 48;
+        this.add.image(x, y, "well-panel").setDisplaySize(390, 40).setAlpha(0.8);
+        this.label(x - 170, y, `${String(index + 1).padStart(2, "0")}  ${card.definition.name}`, 15, palette.ink, 0);
+        this.label(x + 170, y, `${card.definition.type}  ·  ${card.definition.apCost ?? "—"} AP`, 12, palette.muted, 1);
+        const hit = this.add.rectangle(x, y, 390, 40, 0xffffff, 0).setInteractive({ useHandCursor: true });
+        hit.on("pointerdown", () => this.openCard(card));
+      });
+      this.label(800, 700, "Select a card to read its full text and stats.", 14, palette.muted);
+      this.button(800, 780, 180, "CLOSE", close);
+    }
   }
 
   private renderHandoff(): void {
@@ -325,8 +393,7 @@ export class BootScene extends Phaser.Scene {
     const state = this.state; if (!state) return;
     const card = this.active().hand[index]; if (!card) return;
     state.selectedInstanceId = card.instanceId;
-    const summary = (card.definition.revisedText ?? card.definition.rawText).replace(/\s+/g, " ").slice(0, 100);
-    this.message = `${card.definition.name} · ${card.definition.effectStatus}: ${summary}`;
+    this.message = `${card.definition.name} selected. Choose a legal zone to play or set it; tap again to inspect.`;
     this.renderBoard();
   }
 
@@ -363,7 +430,9 @@ export class BootScene extends Phaser.Scene {
 
   private clickSupportZone(index: number): void {
     const state = this.state; if (!state) return;
-    const selected = this.selectedHand(); if (!selected) return;
+    const selected = this.selectedHand();
+    if (!selected && this.active().supports[index]) { this.openCard(this.active().supports[index]!); return; }
+    if (!selected) return;
     const type = selected.card.definition.type;
     const result = type === "Trap" ? setTrap(state, selected.index, index) : playSupportCard(state, selected.index, index);
     this.message = result.message; if (result.ok) this.sound.play("sfx-slam", { volume: 0.5 }); this.renderBoard();

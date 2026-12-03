@@ -50,6 +50,7 @@ describe("duel foundations", () => {
     const player = state.players[state.activePlayer];
     while (player.hand.length < 7) expect(drawCard(state, player.id)).toBe(true);
     expect(drawCard(state, player.id)).toBe(false);
+    player.hand = [];
     player.deck = [];
     expect(drawCard(state, player.id)).toBe(false);
     expect(state.winner).toBe(player.id === 0 ? 1 : 0);
